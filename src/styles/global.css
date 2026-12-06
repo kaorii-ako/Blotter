@@ -33,7 +33,7 @@ a { color: inherit; }
 .wrap { max-width: 1240px; margin: 0 auto; padding: 0 24px; }
 
 .masthead { border-bottom: 1px solid var(--line); }
-.masthead .wrap { display: flex; align-items: baseline; gap: 32px; height: 52px; }
+.masthead .wrap { display: flex; align-items: center; gap: 32px; height: 52px; }
 .wordmark { font: 500 13px var(--mono); letter-spacing: 0.18em; text-transform: uppercase; text-decoration: none; color: var(--text); }
 .wordmark span { color: var(--brass); }
 .nav { display: flex; gap: 22px; font: 13px var(--mono); }

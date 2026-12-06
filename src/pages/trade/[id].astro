@@ -1,0 +1,119 @@
+---
+import Base from "../../layouts/Base.astro";
+import PriceChart from "../../components/PriceChart.tsx";
+import { fmtTs, linkify, ordered, prices, sortDate, tradeDates, type Trade } from "../../lib/data";
+import "../../styles/trade.css";
+
+export function getStaticPaths() {
+  return ordered.map((t, i) => ({ params: { id: t.id }, props: { t, newer: ordered[i - 1]?.id ?? null, older: ordered[i + 1]?.id ?? null } }));
+}
+const { t, newer, older } = Astro.props as { t: Trade; newer: string | null; older: string | null };
+const base = import.meta.env.BASE_URL;
+const tk = t.ticker || "UNKNOWN";
+const all = prices[tk] ?? [];
+const ds = tradeDates(t).sort();
+const shift = (d: string, n: number) => { const x = new Date(d); x.setDate(x.getDate() + n); return x.toISOString().slice(0, 10); };
+const bars = ds.length ? all.filter((b) => b.time >= shift(ds[0], -75) && b.time <= shift(ds[ds.length - 1], 30)) : [];
+const lo = Math.min(...bars.map((b) => b.low)), hi = Math.max(...bars.map((b) => b.high));
+const inRange = (p: number | null) => typeof p === "number" && p >= lo * 0.8 && p <= hi * 1.2;
+const levels = [["entry", t.entryPrice], ["stop", t.stopPrice], ["trigger", t.triggerLevel]]
+  .filter(([, p]) => inRange(p as number | null)).map(([label, price]) => ({ label: label as string, price: price as number }));
+const offScale = [t.entryPrice, t.stopPrice, t.triggerLevel].some((p) => typeof p === "number" && bars.length && !inRange(p));
+const marks = [
+  ...(t.entryDate ? [{ date: t.entryDate, kind: "entry" as const, text: t.status === "taken" ? "in" : t.status }] : []),
+  ...t.exits.filter((e) => e.date).map((e) => ({ date: e.date!, kind: "exit" as const, text: "out" })),
+];
+const num = (v: unknown) => (v === null || v === undefined || v === "" ? null : String(v));
+const facts: [string, string | null][] = [
+  ["Side", t.direction], ["Status", t.trader === "example" ? `${t.status}, example` : t.status],
+  ["Entry date", t.entryDate], ["Entry", num(t.entryPrice)], ["Stop", num(t.stopPrice)], ["Trigger", num(t.triggerLevel)],
+  ["Size", num(t.positionSize)], ["Risk", t.riskPercent != null ? `${t.riskPercent}%` : null], ["R", num(t.rMultiple)], ["P&L", num(t.pnlStated)],
+  ["Confidence", t.confidence],
+];
+const groupsBy = new Map<string, { title?: string; date?: string; ts: { s: number; url: string }[] }>();
+for (const s of t.sources) {
+  const g = groupsBy.get(s.videoId) ?? { title: s.videoTitle, date: s.date, ts: [] };
+  g.ts.push({ s: s.timestampSeconds, url: s.url });
+  groupsBy.set(s.videoId, g);
+}
+const srcGroups = [...groupsBy.values()].map((g) => ({ ...g, ts: g.ts.sort((a, b) => a.s - b.s) }));
+const oc = !t.outcomeStated ? "faint" : t.outcome === "win" ? "win" : t.outcome === "loss" ? "loss" : "";
+---
+<Base title={`${tk} ${t.direction} ${sortDate(t)} · Blotter`} page="trade" description={t.thesis || t.setup || undefined}>
+  <Fragment slot="keys"><kbd>j</kbd> older <kbd>k</kbd> newer <kbd>esc</kbd> back</Fragment>
+  <article class="wrap trade" data-base={base} data-newer={newer} data-older={older}>
+    <a class="back mono" href={base} id="back">← log</a>
+    <header>
+      <h1><span class="mono tick">{tk === "UNKNOWN" ? "Ticker unclear" : tk}</span> <span class="side">{t.direction}</span></h1>
+      <p class="mono line">
+        <span class={oc}>{t.outcome}</span><span class="faint">{t.outcomeStated ? " · stated by him" : " · result not stated"}</span>
+        <span class="faint"> · {sortDate(t) || "undated"}</span>
+      </p>
+      {t.setup && <p class="setupline">{t.setup}</p>}
+    </header>
+
+    <div class="cols">
+      <div class="main">
+        {bars.length > 0 ? (
+          <figure>
+            <PriceChart client:visible bars={bars} marks={marks} levels={levels} side={t.direction} />
+            <figcaption class="mono faint">
+              Daily {tk}, Yahoo Finance. Arrow marks entry, circle marks exit, by date only.
+              {offScale && " His stated prices don't fit this chart's scale (likely a split or a different listing), so they aren't drawn."}
+            </figcaption>
+          </figure>
+        ) : (
+          <p class="mono faint nochart">{tk === "UNKNOWN" ? "No chart: ticker unclear." : ds.length ? `No price data for ${tk}.` : "No chart: no dates given."}</p>
+        )}
+
+        {t.thesis && (<section><h2>Thesis</h2><p>{t.thesis}</p></section>)}
+        {t.notes && (
+          <section><h2>Notes</h2>
+            <p>{linkify(t.notes).map((p) => (p.url ? <a class="ts" href={p.url} target="_blank" rel="noreferrer">{p.text}</a> : p.text))}</p>
+          </section>
+        )}
+        {t.exits.length > 0 && (
+          <section><h2>Exits</h2>
+            <table class="exits mono">
+              <thead><tr><th>Date</th><th>Price</th><th>Size</th><th>Reason</th></tr></thead>
+              <tbody>{t.exits.map((e) => (
+                <tr><td>{e.date ?? "n.d."}</td><td>{e.price ?? ""}</td><td>{e.sizeFraction != null ? `${Math.round(e.sizeFraction * 100)}%` : "some"}</td><td class="reason">{e.reason}</td></tr>
+              ))}</tbody>
+            </table>
+          </section>
+        )}
+      </div>
+
+      <aside>
+        <dl class="facts mono">
+          {facts.filter(([, v]) => v).map(([k, v]) => (<><dt>{k}</dt><dd>{v}</dd></>))}
+        </dl>
+        <h2>Sources</h2>
+        <ol class="sources">
+          {srcGroups.map((g) => (
+            <li>
+              <span class="vt">{g.title}</span>
+              <span class="tss mono">{g.ts.map((x) => <a href={x.url} target="_blank" rel="noreferrer">{fmtTs(x.s)}</a>)}</span>
+            </li>
+          ))}
+        </ol>
+        <nav class="pn mono">
+          {newer ? <a href={`${base}trade/${newer}/`}>← newer</a> : <span />}
+          {older ? <a href={`${base}trade/${older}/`}>older →</a> : <span />}
+        </nav>
+      </aside>
+    </div>
+  </article>
+  <script>
+    const el = document.querySelector<HTMLElement>(".trade")!;
+    const { base, newer, older } = el.dataset;
+    const back = () => { location.href = sessionStorage.getItem("blotter:log") || base!; };
+    document.getElementById("back")!.addEventListener("click", (e) => { e.preventDefault(); back(); });
+    addEventListener("keydown", (e) => {
+      if (e.metaKey || e.ctrlKey || e.altKey) return;
+      if (e.key === "Escape") back();
+      else if (e.key === "j" && older) { sessionStorage.setItem("blotter:last", older); location.href = `${base}trade/${older}/`; }
+      else if (e.key === "k" && newer) { sessionStorage.setItem("blotter:last", newer); location.href = `${base}trade/${newer}/`; }
+    });
+  </script>
+</Base>

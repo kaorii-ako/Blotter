@@ -3,7 +3,7 @@ import "../styles/global.css";
 interface Props { title: string; page?: string; description?: string }
 const { title, page, description = "Every trade Martin Luk took, planned or reviewed on his YouTube streams." } = Astro.props;
 const base = import.meta.env.BASE_URL;
-const links = [["log", "Log", base]];
+const links = [["log", "Log", base], ["stats", "Stats", `${base}stats/`], ["videos", "Videos", `${base}videos/`], ["method", "Method", `${base}method/`]];
 ---
 <!doctype html>
 <html lang="en">

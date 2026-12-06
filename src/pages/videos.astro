@@ -1,0 +1,35 @@
+---
+import Base from "../layouts/Base.astro";
+import { trades } from "../lib/data";
+import rawVideos from "../../data/videos.json";
+import "../styles/pages.css";
+const base = import.meta.env.BASE_URL;
+type V = { id: string; title: string; uploadDate: string; duration: number; url: string; transcriptSource: string };
+const vids = (rawVideos as unknown as V[]).slice().sort((a, b) => b.uploadDate.localeCompare(a.uploadDate));
+const per = new Map<string, Set<string>>();
+for (const t of trades) for (const s of t.sources) { if (!per.has(s.videoId)) per.set(s.videoId, new Set()); per.get(s.videoId)!.add(t.id); }
+const dur = (s: number) => `${Math.floor(s / 3600)}h${String(Math.floor((s % 3600) / 60)).padStart(2, "0")}`;
+const missing = vids.filter((v) => v.transcriptSource === "none").length;
+const title = (t: string) => t.replace(/\s*\|\s*\d{1,2} \w{3} \d{4}$/, "");
+---
+<Base title="Blotter · videos" page="videos">
+  <section class="wrap page">
+    <h1>Videos</h1>
+    <p class="lede">{vids.length} videos on the channel. {missing} have no usable captions yet and haven't been read for trades.</p>
+    <table class="plain">
+      <thead><tr><th>Date</th><th>Title</th><th class="r">Length</th><th class="r">Trades</th><th>Status</th></tr></thead>
+      <tbody>{vids.map((v) => {
+        const n = per.get(v.id)?.size ?? 0;
+        return (
+          <tr>
+            <td>{v.uploadDate}</td>
+            <td class="prose"><a href={v.url} target="_blank" rel="noreferrer">{title(v.title)}</a></td>
+            <td class="r faint">{v.duration ? dur(v.duration) : ""}</td>
+            <td class="r">{n ? <a href={`${base}?v=${v.id}`}>{n}</a> : <span class="faint">0</span>}</td>
+            <td class={v.transcriptSource === "none" ? "faint" : "muted"}>{v.transcriptSource === "none" ? "awaiting transcript" : "read"}</td>
+          </tr>
+        );
+      })}</tbody>
+    </table>
+  </section>
+</Base>

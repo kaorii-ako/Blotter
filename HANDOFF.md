@@ -4,7 +4,7 @@ Unofficial archive of every trade Martin Luk takes, plans or reviews on YouTube 
 
 ## Current phase
 
-Phase 3 done for the 98 captioned videos (25 Nov 2025 to 30 Nov 2026): 445 trades (386 taken, 36 planned, 23 reviewed), data/stats.json written. Still to do: the 18 videos without captions, once the user runs Whisper on their PC (`scripts/transcribe_missing.py`); `python3 scripts/trade_ops.py todo` lists them after their transcripts land. Next is Phase 4, starting with the trade log page, shown to the user before the other pages.
+Phase 3 done for the 98 captioned videos (25 Nov 2025 to 30 Nov 2026): 445 trades (386 taken, 36 planned, 23 reviewed), data/stats.json written. Still to do: the 18 videos without captions, once the user runs Whisper on their PC (`scripts/transcribe_missing.py`); `python3 scripts/trade_ops.py todo` lists them after their transcripts land. Phase 4 site is built (Astro in src/): trade log at `/`, a detail page per trade at `/trade/<id>/` with a daily chart, `/stats/`, `/videos/` and `/method/`. Deploy is `.github/workflows/deploy.yml` (GitHub Pages from `main`, base path `/Blotter/`). To go live: merge the branch into main, then in repo Settings > Pages set Source to "GitHub Actions".
 
 ## Decisions (Phase 0)
 
@@ -50,6 +50,19 @@ python scripts/build_stats.py        # writes data/stats.json from taken trades 
 ```
 
 `update.py` runs fetch, normalize and stats in one go. Extraction itself still happens in a Claude Code session between fetch and stats.
+
+## Site
+
+```
+npm ci
+npm run dev        # http://localhost:4321/Blotter/
+npm run build      # static output in dist/
+```
+
+- Data comes straight from data/*.json at build time; prices from data/prices/<TICKER>.json (`scripts/fetch_prices.py`, daily bars from Yahoo, not split-adjusted to his quotes, so chart markers go by date only and his prices are drawn only when they fit the chart's range).
+- Log filters live in the URL (`q`, `v` for video id, `status`, `side`, `outcome`, `conf`, `sort`). The log URL and last opened trade are kept in sessionStorage so Esc on a trade page returns to the same filtered view.
+- TanStack Table is pinned to v8; v9 changed the API.
+- No R equity curve yet: he almost never states R multiples, so there is nothing to plot.
 
 ## Rerun the pipeline
 

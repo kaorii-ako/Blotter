@@ -1,0 +1,33 @@
+.page { padding: 36px 24px 0; }
+.page h1 { margin-bottom: 10px; }
+.lede { color: var(--muted); max-width: 70ch; margin: 0 0 28px; }
+.page h2 { font: 11px var(--mono); text-transform: uppercase; letter-spacing: 0.1em; color: var(--faint); margin: 40px 0 12px; font-weight: 400; border-bottom: 1px solid var(--line); padding-bottom: 8px; }
+.figs { display: flex; flex-wrap: wrap; border: 1px solid var(--line); background: var(--panel); }
+.fig { padding: 16px 22px; border-right: 1px solid var(--line); min-width: 140px; }
+.fig:last-child { border-right: 0; }
+.fig .v { font: 500 26px var(--mono); }
+.fig .k { font: 11px var(--mono); color: var(--faint); text-transform: uppercase; letter-spacing: 0.08em; margin-top: 2px; }
+.caveat { border-left: 2px solid var(--brass); padding: 10px 16px; margin: 14px 0 0; background: var(--panel); color: var(--text); max-width: 80ch; font-size: 13px; }
+.bar { display: flex; height: 10px; margin: 10px 0 6px; border: 1px solid var(--line); }
+.bar span { display: block; height: 100%; }
+.legend { display: flex; gap: 18px; flex-wrap: wrap; font: 12px var(--mono); color: var(--muted); }
+.legend i { display: inline-block; width: 9px; height: 9px; margin-right: 6px; vertical-align: -1px; }
+table.plain { width: 100%; border-collapse: collapse; font: 13px var(--mono); }
+table.plain th { text-align: left; font-weight: 400; font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--faint); border-bottom: 1px solid var(--line-strong); padding: 6px 12px 6px 0; }
+table.plain td { padding: 7px 12px 7px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+table.plain td.prose { font-family: var(--sans); color: var(--muted); max-width: 640px; }
+table.plain td.r { text-align: right; }
+table.plain th.r { text-align: right; }
+table.plain a { color: var(--brass); text-decoration: none; }
+table.plain a:hover { text-decoration: underline; }
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+.heat { overflow-x: auto; }
+.heat svg { display: block; }
+.heat text { font: 10px var(--mono); fill: var(--faint); }
+.method { max-width: 72ch; }
+.method p, .method li { font: 16px/1.7 var(--serif); color: var(--text); }
+.method li { margin-bottom: 6px; }
+.method code { font: 13px var(--mono); color: var(--brass); }
+.method a { color: var(--brass); }
+.notice { font: 13px/1.6 var(--sans) !important; color: var(--muted) !important; border: 1px solid var(--line); padding: 14px 18px; background: var(--panel); }
+@media (max-width: 860px) { .two { grid-template-columns: 1fr; } }

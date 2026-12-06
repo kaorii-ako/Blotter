@@ -18,12 +18,12 @@ type Filters = Record<Key, string[]>;
 
 const empty: Filters = { status: [], side: [], outcome: [], conf: [] };
 
-function readUrl(): { q: string; f: Filters; sort: SortingState } {
+function readUrl(): { q: string; v: string; f: Filters; sort: SortingState } {
   const p = new URLSearchParams(window.location.search);
   const f = { ...empty };
   (Object.keys(groups) as Key[]).forEach((k) => { f[k] = p.get(k)?.split(",").filter(Boolean) ?? []; });
   const s = p.get("sort");
-  return { q: p.get("q") ?? "", f, sort: s ? [{ id: s.replace(/^-/, ""), desc: s.startsWith("-") }] : [{ id: "date", desc: true }] };
+  return { q: p.get("q") ?? "", v: p.get("v") ?? "", f, sort: s ? [{ id: s.replace(/^-/, ""), desc: s.startsWith("-") }] : [{ id: "date", desc: true }] };
 }
 
 function outcomeClass(r: Row) {
@@ -31,8 +31,9 @@ function outcomeClass(r: Row) {
   return r.outcome === "win" ? "win" : r.outcome === "loss" ? "loss" : "";
 }
 
-export default function TradeLog({ rows, base }: { rows: Row[]; base: string }) {
+export default function TradeLog({ rows, base, videoTitles }: { rows: Row[]; base: string; videoTitles: Record<string, string> }) {
   const [q, setQ] = useState("");
+  const [vid, setVid] = useState("");
   const [f, setF] = useState<Filters>(empty);
   const [sorting, setSorting] = useState<SortingState>([{ id: "date", desc: true }]);
   const [active, setActive] = useState(-1);
@@ -42,16 +43,16 @@ export default function TradeLog({ rows, base }: { rows: Row[]; base: string }) 
 
   useEffect(() => {
     const u = readUrl();
-    setQ(u.q); setF(u.f); setSorting(u.sort);
+    setQ(u.q); setVid(u.v); setF(u.f); setSorting(u.sort);
     const last = sessionStorage.getItem("blotter:last");
     if (last) setActive(-2);
     setReady(true);
   }, []);
 
-  const data = useMemo(() => rows.filter((r) => (Object.keys(groups) as Key[]).every((k) => {
+  const data = useMemo(() => rows.filter((r) => (!vid || r.vids.includes(vid)) && (Object.keys(groups) as Key[]).every((k) => {
     const sel = f[k]; if (!sel.length) return true;
     return sel.includes(String(r[k as keyof Row]));
-  })), [rows, f]);
+  })), [rows, f, vid]);
 
   const columns = useMemo(() => [
     col.accessor("date", {
@@ -85,12 +86,13 @@ export default function TradeLog({ rows, base }: { rows: Row[]; base: string }) 
     if (!ready) return;
     const p = new URLSearchParams();
     if (q) p.set("q", q);
+    if (vid) p.set("v", vid);
     (Object.keys(groups) as Key[]).forEach((k) => { if (f[k].length) p.set(k, f[k].join(",")); });
     const s = sorting[0];
     if (s && !(s.id === "date" && s.desc)) p.set("sort", (s.desc ? "-" : "") + s.id);
     const qs = p.toString();
     history.replaceState(null, "", qs ? `?${qs}` : window.location.pathname);
-  }, [q, f, sorting, ready]);
+  }, [q, vid, f, sorting, ready]);
 
   useEffect(() => {
     if (active !== -2) return;
@@ -106,6 +108,7 @@ export default function TradeLog({ rows, base }: { rows: Row[]; base: string }) 
 
   const open = (id: string) => {
     sessionStorage.setItem("blotter:last", id);
+    sessionStorage.setItem("blotter:log", window.location.pathname + window.location.search);
     window.location.href = `${base}trade/${id}/`;
   };
 
@@ -116,7 +119,7 @@ export default function TradeLog({ rows, base }: { rows: Row[]; base: string }) 
       if (e.key === "Escape") {
         if (typing) { search.current?.blur(); if (!q) setActive(-1); }
         else if (active >= 0) setActive(-1);
-        else { setQ(""); setF(empty); }
+        else { setQ(""); setVid(""); setF(empty); }
         return;
       }
       if (typing && e.key !== "Enter" && e.key !== "ArrowDown") return;
@@ -136,7 +139,7 @@ export default function TradeLog({ rows, base }: { rows: Row[]; base: string }) 
     setF((cur) => ({ ...cur, [k]: cur[k].includes(v) ? cur[k].filter((x) => x !== v) : [...cur[k], v] }));
   };
   const count = (k: Key, v: string) => rows.filter((r) => String(r[k as keyof Row]) === v).length;
-  const dirty = q || (Object.keys(groups) as Key[]).some((k) => f[k].length);
+  const dirty = q || vid || (Object.keys(groups) as Key[]).some((k) => f[k].length);
 
   return (
     <div className="log">
@@ -158,7 +161,8 @@ export default function TradeLog({ rows, base }: { rows: Row[]; base: string }) 
       </div>
       <div className="meta">
         <span><span className="brass">{visible.length}</span> of {rows.length} rows</span>
-        {dirty && <button className="clear" onClick={() => { setQ(""); setF(empty); setActive(-1); }}>clear filters</button>}
+        {vid && <span>video: <span className="tk">{videoTitles[vid] ?? vid}</span> <button className="clear" onClick={() => setVid("")}>remove</button></span>}
+        {dirty && <button className="clear" onClick={() => { setQ(""); setVid(""); setF(empty); setActive(-1); }}>clear filters</button>}
         <span className="faint">Muted outcome: he didn't state the result. Grey date: no entry date given.</span>
       </div>
       <div className="tablewrap">
