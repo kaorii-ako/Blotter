@@ -4,7 +4,7 @@ Unofficial archive of every trade Martin Luk takes, plans or reviews on YouTube 
 
 ## Current phase
 
-Phase 1 done except 18 videos without usable English captions. Waiting on a decision before Phase 2.
+Phase 2 pilot done (3 streams, 25 trades). Waiting for sign-off before the Phase 3 full run.
 
 ## Decisions (Phase 0)
 
@@ -23,11 +23,25 @@ Phase 1 done except 18 videos without usable English captions. Waiting on a deci
 
 ## Open questions
 
+- Pilot rules waiting for sign-off: added `outcomeStated` (true only when he says the result for that trade; stats use only these); repeated attempts on the same day are separate records when he describes them separately; 'missed setups' he points out without a trader are not recorded.
 - 18 of 116 videos have no usable English captions:
   - 15 have no auto-captions at all: 7NKlKaRIW9g, FZkEYHznIKM, LcGmyo5ASt4, j-aVxAC5bWo, DkTMrA2_9Ts, 5bvxZzfFS3Q, f6w0PgDU8Rk, 0txFOZX96Hg, oaftA_3Hsu4, DaHgSqj8AWA, G3oc-Dv6Izs, EhTGyU44w9M, ghIBr65FY_I, I8QnaZwg7Qw, D6QDpPb2Pvg.
   - 3 were captioned in the wrong language because YouTube misdetected his speech: cxh5np47P9w (Filipino), soTk48wKouE and xZ5LigAsWec (Russian).
   - Fixing them means transcribing the audio (e.g. Whisper). Audio comes from *.googlevideo.com, which the cloud environment cannot allow (no wildcards), so that would run on a home machine.
 - Cookies are at .secrets/cookies.txt (gitignored, this container only). Fetching worked with them; untested without.
+
+## Pilot (Phase 2)
+
+Videos: 56ECvN_79n0 (Oct trades, 25 Nov 2025), oxkdLQZoef0 (CAR short, 8 Apr 2026), px4qapfqQ9E (CAR absolute cinema, 21 Apr 2026).
+
+## Trade extraction
+
+Trades are written by hand in a Claude Code session into data/trades.json. Sources only need videoId and timestampSeconds. Then:
+
+```
+python scripts/normalize_trades.py   # validates, fills video title/type/date/url, sorts
+python scripts/check_prices.py       # flags entry/exit prices outside the day's high-low (0.5% tolerance)
+```
 
 ## Rerun the pipeline
 
@@ -38,6 +52,13 @@ python scripts/update.py                     # list channel, fetch anything new
 python scripts/update.py --limit 5           # try a few first
 python scripts/update.py --only <videoId>    # refetch one video
 python scripts/update.py --retry-missing     # retry videos that had no subtitles
+```
+
+Missing transcripts (home machine with a GPU or patience):
+
+```
+pip install -r scripts/requirements-whisper.txt
+python scripts/transcribe_missing.py
 ```
 
 Cookies: put the file at .secrets/cookies.txt or set BLOTTER_COOKIES=/path/to/cookies.txt. yt-dlp uses Node as its JS runtime.

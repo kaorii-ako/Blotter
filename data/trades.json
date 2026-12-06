@@ -1,0 +1,1107 @@
+[
+  {
+    "id": "2025-10-01-ACHR-long",
+    "ticker": "ACHR",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2025-10-01",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": null,
+        "price": null,
+        "sizeFraction": null,
+        "reason": "Sold some into strength around 12:50"
+      },
+      {
+        "date": null,
+        "price": null,
+        "sizeFraction": null,
+        "reason": "Closed the rest early because the market looked extended, before a close below the 9 EMA"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Breakout of the prior 1-hour bar high",
+    "thesis": "One of the longs he opened on 1 Oct as the market turned up. Stop at the day low, about 1.5% away.",
+    "outcome": "win",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "56ECvN_79n0",
+        "timestampSeconds": 2195,
+        "videoTitle": "Oct trades | 25 Nov 2025",
+        "videoType": "stream",
+        "date": "2025-11-25",
+        "url": "https://www.youtube.com/watch?v=56ECvN_79n0&t=2195s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "Captions say 'ACHL'. Read as ACHR (Archer Aviation): ACHL is not a liquid name and he only trades stocks above $100M daily dollar volume. Win implied by '80% of my October profits are from the longs' entered on 1 Oct, not stated for this trade. Stop distance stated as about 1.5%.",
+    "priceCheck": null
+  },
+  {
+    "id": "2025-10-01-AMD-long",
+    "ticker": "AMD",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2025-10-01",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2025-10-10",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Closed"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Breakout of the prior day high or prior 1-hour bar high",
+    "thesis": "Long AMD through a 2x leveraged ETF on 1 Oct. It then gapped up about 30% premarket while he held it.",
+    "outcome": "win",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "56ECvN_79n0",
+        "timestampSeconds": 2335,
+        "videoTitle": "Oct trades | 25 Nov 2025",
+        "videoType": "stream",
+        "date": "2025-11-25",
+        "url": "https://www.youtube.com/watch?v=56ECvN_79n0&t=2335s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "Traded via a 2x long AMD ETF; he does not name the fund. Unsure whether the trigger was the prior day high or the prior 1-hour high. Called it 'a really really good trade'.",
+    "priceCheck": null
+  },
+  {
+    "id": "2025-10-01-ASTS-long",
+    "ticker": "ASTS",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2025-10-01",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": null,
+        "price": null,
+        "sizeFraction": null,
+        "reason": "Sold some into strength"
+      },
+      {
+        "date": "2025-10-10",
+        "price": null,
+        "sizeFraction": null,
+        "reason": "Closed the rest on the 10 Oct sell-off, about 15% above the 9 EMA"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Gap and fade pullback ('handshake entry') to the anchored VWAP, 5-minute candle high breakout",
+    "thesis": "Three-month base, a leg up, then a pullback to the rising 9 EMA. It gapped up and faded into the anchored VWAP from the prior swing high and the old base highs; he bought the 5-minute breakout.",
+    "outcome": "win",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "56ECvN_79n0",
+        "timestampSeconds": 2515,
+        "videoTitle": "Oct trades | 25 Nov 2025",
+        "videoType": "stream",
+        "date": "2025-11-25",
+        "url": "https://www.youtube.com/watch?v=56ECvN_79n0&t=2515s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "Stop at the 5-minute bar low, about 1.25%, 'definitely less than 2%'. Win implied by the 1 Oct longs comment, not stated for this trade.",
+    "priceCheck": null
+  },
+  {
+    "id": "2025-10-02-RGTI-long",
+    "ticker": "RGTI",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2025-10-02",
+    "entryPrice": 30.9,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": null,
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Sold all into strength"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Opening range high breakout, high tight flag",
+    "thesis": "Quantum names were running in September and early October; he bought RGTI's opening range high to catch the momentum.",
+    "outcome": "win",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "56ECvN_79n0",
+        "timestampSeconds": 2748,
+        "videoTitle": "Oct trades | 25 Nov 2025",
+        "videoType": "stream",
+        "date": "2025-11-25",
+        "url": "https://www.youtube.com/watch?v=56ECvN_79n0&t=2748s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "Entry stated as '30.90 something'. Closed into strength, so likely a win, but no result stated.",
+    "priceCheck": [
+      {
+        "field": "entry",
+        "date": "2025-10-02",
+        "price": 30.9,
+        "low": 30.46,
+        "high": 35.81,
+        "ok": true
+      }
+    ]
+  },
+  {
+    "id": "2025-10-03-RCAT-long",
+    "ticker": "RCAT",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2025-10-03",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": null,
+        "price": null,
+        "sizeFraction": null,
+        "reason": "Sold some into strength"
+      },
+      {
+        "date": null,
+        "price": null,
+        "sizeFraction": null,
+        "reason": "Closed the rest, possibly on a 9 EMA break (captions unclear)"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Opening range high breakout on a gap-up, treated as an EP",
+    "thesis": "Missed the 2 Oct move, then chased the 3 Oct gap-up when it reclaimed and broke the opening range high around 12:30.",
+    "outcome": "unknown",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "56ECvN_79n0",
+        "timestampSeconds": 2843,
+        "videoTitle": "Oct trades | 25 Nov 2025",
+        "videoType": "stream",
+        "date": "2025-11-25",
+        "url": "https://www.youtube.com/watch?v=56ECvN_79n0&t=2843s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "He first says 2 Oct, then corrects to 3 Oct. Calls it 'a mediocre trade'. Captions read 'it stopped me at around a 20%', which is unclear. 'Close it on the ninth' may mean 9 Oct or the 9 EMA.",
+    "priceCheck": null
+  },
+  {
+    "id": "2025-10-20-DUST-long-1",
+    "ticker": "DUST",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2025-10-20",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2025-10-20",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out quickly"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Short the parabolic move (gold miners via inverse ETF)",
+    "thesis": "First attempt at shorting the gold miners at the top of gold's October run. It took him out quickly.",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "56ECvN_79n0",
+        "timestampSeconds": 3078,
+        "videoTitle": "Oct trades | 25 Nov 2025",
+        "videoType": "stream",
+        "date": "2025-11-25",
+        "url": "https://www.youtube.com/watch?v=56ECvN_79n0&t=3078s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "DUST is the 3x inverse gold miners ETF, so buying it is a bearish miners bet. He gives the timing as 'around 20th of October'; the exact date is inferred. Both attempts were on the same day.",
+    "priceCheck": null
+  },
+  {
+    "id": "2025-10-20-DUST-long-2",
+    "ticker": "DUST",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2025-10-20",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2025-10-28",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Closed"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Short the parabolic move (gold miners via inverse ETF)",
+    "thesis": "Gold went parabolic in mid-October, riding the 9 EMA and accelerating on rising weekly volume. After the first try wicked and fell back, he re-entered near the exact top and held the move down.",
+    "outcome": "win",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "56ECvN_79n0",
+        "timestampSeconds": 2963,
+        "videoTitle": "Oct trades | 25 Nov 2025",
+        "videoType": "stream",
+        "date": "2025-11-25",
+        "url": "https://www.youtube.com/watch?v=56ECvN_79n0&t=2963s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "Calls it one of his best trades of the year. He first says closed on the 24th, then corrects to the 28th. Entry date inferred from 'around 20th of October'.",
+    "priceCheck": null
+  },
+  {
+    "id": "2025-11-25-RIVN-long",
+    "ticker": "RIVN",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2025-11-25",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Pullback to the 5-minute 9 EMA",
+    "thesis": "Up about 45% in a few days after weeks of sideways action, liquid, and holding the rising EMAs while the indices fell. The weekly base is about two years long.",
+    "outcome": "open",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "56ECvN_79n0",
+        "timestampSeconds": 1963,
+        "videoTitle": "Oct trades | 25 Nov 2025",
+        "videoType": "stream",
+        "date": "2025-11-25",
+        "url": "https://www.youtube.com/watch?v=56ECvN_79n0&t=1963s"
+      },
+      {
+        "videoId": "56ECvN_79n0",
+        "timestampSeconds": 3998,
+        "videoTitle": "Oct trades | 25 Nov 2025",
+        "videoType": "stream",
+        "date": "2025-11-25",
+        "url": "https://www.youtube.com/watch?v=56ECvN_79n0&t=3998s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "Captions say 'RIF healing'. Planned as the main idea for the week, then filled the same day. Says he doesn't know the catalyst.",
+    "priceCheck": null
+  },
+  {
+    "id": "2025-11-25-TSLA-long-plan",
+    "ticker": "TSLA",
+    "market": "US",
+    "direction": "long",
+    "status": "planned",
+    "trader": "Martin Luk",
+    "entryDate": null,
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Weekly VCP breakout from a four-year base",
+    "thesis": "Sideways since November 2021 with higher lows on the weekly; pullbacks contract 75%, 53%, 23%, 17%. Still under the key daily moving averages.",
+    "outcome": "not-taken",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "56ECvN_79n0",
+        "timestampSeconds": 930,
+        "videoTitle": "Oct trades | 25 Nov 2025",
+        "videoType": "stream",
+        "date": "2025-11-25",
+        "url": "https://www.youtube.com/watch?v=56ECvN_79n0&t=930s"
+      },
+      {
+        "videoId": "56ECvN_79n0",
+        "timestampSeconds": 1758,
+        "videoTitle": "Oct trades | 25 Nov 2025",
+        "videoType": "stream",
+        "date": "2025-11-25",
+        "url": "https://www.youtube.com/watch?v=56ECvN_79n0&t=1758s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "Named as a main idea with Rivian, but no trigger level given.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-04-07-BMNR-long",
+    "ticker": "BMNR",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-04-07",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-04-17",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Sold: lagging other crypto names and the market looked extended"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": 0.3,
+    "setup": "Anticipation on a crypto 4-hour reclaim of the 50 EMA",
+    "thesis": "If Bitcoin and Ethereum were starting a new uptrend, they should hold the 50 EMA after the undercut and reclaim. A 1% stop kept the risk under 0.3% of the account.",
+    "outcome": "unknown",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "oxkdLQZoef0",
+        "timestampSeconds": 654,
+        "videoTitle": "Huge gap-up and CAR short | 8 Apr 2026",
+        "videoType": "stream",
+        "date": "2026-04-08",
+        "url": "https://www.youtube.com/watch?v=oxkdLQZoef0&t=654s"
+      },
+      {
+        "videoId": "oxkdLQZoef0",
+        "timestampSeconds": 4839,
+        "videoTitle": "Huge gap-up and CAR short | 8 Apr 2026",
+        "videoType": "stream",
+        "date": "2026-04-08",
+        "url": "https://www.youtube.com/watch?v=oxkdLQZoef0&t=4839s"
+      },
+      {
+        "videoId": "px4qapfqQ9E",
+        "timestampSeconds": 3200,
+        "videoTitle": "CAR absolute cinema | 21 Apr 2026",
+        "videoType": "stream",
+        "date": "2026-04-21",
+        "url": "https://www.youtube.com/watch?v=px4qapfqQ9E&t=3200s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "Captions say 'BMR'. The 0.3% risk is stated for the crypto pair (BMNR and COIN). Closed on Friday, which is 17 Apr given the 21 Apr stream date. He says the close was 'probably a mistake'.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-04-07-COIN-long",
+    "ticker": "COIN",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-04-07",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": 0.3,
+    "setup": "Anticipation on a crypto 4-hour reclaim of the 50 EMA",
+    "thesis": "Same idea as BMNR. On 8 Apr it came within about 0.1% of his stop.",
+    "outcome": "unknown",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "oxkdLQZoef0",
+        "timestampSeconds": 654,
+        "videoTitle": "Huge gap-up and CAR short | 8 Apr 2026",
+        "videoType": "stream",
+        "date": "2026-04-08",
+        "url": "https://www.youtube.com/watch?v=oxkdLQZoef0&t=654s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "On 21 Apr he says he entered COIN on Thursday (16 Apr). That may be a re-entry or this same position; kept as a separate record.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-04-07-NBIS-long",
+    "ticker": "NBIS",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-04-07",
+    "entryPrice": 113,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": 2,
+    "setup": "Intraday flat breakout (15-minute candle breakout)",
+    "thesis": "Had been on his radar since last Thursday's undercut and reclaim. He entered when oil printed a 15-minute reversal below its 9 EMA, using a tight intraday stop of about 1%.",
+    "outcome": "open",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "oxkdLQZoef0",
+        "timestampSeconds": 2790,
+        "videoTitle": "Huge gap-up and CAR short | 8 Apr 2026",
+        "videoType": "stream",
+        "date": "2026-04-08",
+        "url": "https://www.youtube.com/watch?v=oxkdLQZoef0&t=2790s"
+      },
+      {
+        "videoId": "oxkdLQZoef0",
+        "timestampSeconds": 2913,
+        "videoTitle": "Huge gap-up and CAR short | 8 Apr 2026",
+        "videoType": "stream",
+        "date": "2026-04-08",
+        "url": "https://www.youtube.com/watch?v=oxkdLQZoef0&t=2913s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "Captions say 'NBS', 'Nius' and 'napas'; read as NBIS (Nebius). Entry 'around 113 level', near 11:15. Risk given as 'maybe 2% of my account' with a 1% stop.",
+    "priceCheck": [
+      {
+        "field": "entry",
+        "date": "2026-04-07",
+        "price": 113,
+        "low": 110.28,
+        "high": 117.9,
+        "ok": true
+      }
+    ]
+  },
+  {
+    "id": "2026-04-07-UNKNOWN-long",
+    "ticker": null,
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-04-07",
+    "entryPrice": 117,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Pullback to the anchored VWAP and 9 EMA, 15-minute candle breakout",
+    "thesis": "Another 7 Apr pullback entry with the same trigger as NBIS.",
+    "outcome": "open",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "oxkdLQZoef0",
+        "timestampSeconds": 4704,
+        "videoTitle": "Huge gap-up and CAR short | 8 Apr 2026",
+        "videoType": "stream",
+        "date": "2026-04-08",
+        "url": "https://www.youtube.com/watch?v=oxkdLQZoef0&t=4704s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "Ticker unresolved: captions say 'Kill'. Entry 'around 117'.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-04-07-USO-short",
+    "ticker": "USO",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-04-07",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-04-08",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Covered premarket"
+      }
+    ],
+    "positionSize": "small",
+    "riskPercent": null,
+    "setup": "Failed breakout, close below the 9 EMA at the prior high",
+    "thesis": "Oil pushed into the prior high area, failed to break out and closed below the 9 EMA. He shorted a little via USO on a 5-minute candle.",
+    "outcome": "win",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "oxkdLQZoef0",
+        "timestampSeconds": 455,
+        "videoTitle": "Huge gap-up and CAR short | 8 Apr 2026",
+        "videoType": "stream",
+        "date": "2026-04-08",
+        "url": "https://www.youtube.com/watch?v=oxkdLQZoef0&t=455s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "Oil fell 5-9% right after the 7 Apr stream. He calls it 'super nice for just one day'. The 114-117 levels he mentions refer to oil, not a USO fill. Entry time is garbled ('around 1424. 40ish'). The 7 Apr stream ('WTI potential double top') is not in the pilot.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-04-07-UNKNOWN2-long",
+    "ticker": null,
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": null,
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": null,
+    "thesis": "A position about 2% from its stop on 8 Apr, mentioned alongside BMNR and COIN.",
+    "outcome": "unknown",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "oxkdLQZoef0",
+        "timestampSeconds": 654,
+        "videoTitle": "Huge gap-up and CAR short | 8 Apr 2026",
+        "videoType": "stream",
+        "date": "2026-04-08",
+        "url": "https://www.youtube.com/watch?v=oxkdLQZoef0&t=654s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "Ticker unresolved: captions say 'cube'.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-04-08-CAR-short-1",
+    "ticker": "CAR",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-04-08",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-04-08",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out three times in a row"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Parabolic short (exhaustion candle, failed push above the prior bar high)",
+    "thesis": "After a huge run, CAR printed the largest 5-minute volume since 2021 and tried to take out the prior bar high, like oil the day before. He wanted it to stretch to 280-300 first.",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "oxkdLQZoef0",
+        "timestampSeconds": 724,
+        "videoTitle": "Huge gap-up and CAR short | 8 Apr 2026",
+        "videoType": "stream",
+        "date": "2026-04-08",
+        "url": "https://www.youtube.com/watch?v=oxkdLQZoef0&t=724s"
+      },
+      {
+        "videoId": "oxkdLQZoef0",
+        "timestampSeconds": 1943,
+        "videoTitle": "Huge gap-up and CAR short | 8 Apr 2026",
+        "videoType": "stream",
+        "date": "2026-04-08",
+        "url": "https://www.youtube.com/watch?v=oxkdLQZoef0&t=1943s"
+      },
+      {
+        "videoId": "oxkdLQZoef0",
+        "timestampSeconds": 5389,
+        "videoTitle": "Huge gap-up and CAR short | 8 Apr 2026",
+        "videoType": "stream",
+        "date": "2026-04-08",
+        "url": "https://www.youtube.com/watch?v=oxkdLQZoef0&t=5389s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "Three separate stop-outs in the first 30 minutes; kept as one record because they are not described separately.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-04-08-CAR-short-2",
+    "ticker": "CAR",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-04-08",
+    "entryPrice": null,
+    "stopPrice": 300,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": null,
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out after the 8 Apr stream"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Parabolic short, retest of the anchored VWAP",
+    "thesis": "Re-shorted after the three stop-outs. Volume pointed to distribution, and it started losing the 9 EMA. He planned to cover if it broke out above the anchored VWAP, around the prior high of 264.",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "oxkdLQZoef0",
+        "timestampSeconds": 2551,
+        "videoTitle": "Huge gap-up and CAR short | 8 Apr 2026",
+        "videoType": "stream",
+        "date": "2026-04-08",
+        "url": "https://www.youtube.com/watch?v=oxkdLQZoef0&t=2551s"
+      },
+      {
+        "videoId": "oxkdLQZoef0",
+        "timestampSeconds": 5982,
+        "videoTitle": "Huge gap-up and CAR short | 8 Apr 2026",
+        "videoType": "stream",
+        "date": "2026-04-08",
+        "url": "https://www.youtube.com/watch?v=oxkdLQZoef0&t=5982s"
+      },
+      {
+        "videoId": "oxkdLQZoef0",
+        "timestampSeconds": 6881,
+        "videoTitle": "Huge gap-up and CAR short | 8 Apr 2026",
+        "videoType": "stream",
+        "date": "2026-04-08",
+        "url": "https://www.youtube.com/watch?v=oxkdLQZoef0&t=6881s"
+      },
+      {
+        "videoId": "px4qapfqQ9E",
+        "timestampSeconds": 318,
+        "videoTitle": "CAR absolute cinema | 21 Apr 2026",
+        "videoType": "stream",
+        "date": "2026-04-21",
+        "url": "https://www.youtube.com/watch?v=px4qapfqQ9E&t=318s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "Stop first referenced at 264 (prior high), then raised to 300 at the end of the stream, with a plan to raise it again if price reached 290. On 21 Apr he says he 'got stopped out', with CAR more than 100% higher since; exit date and price not stated. Linking that stop-out to this position is inferred. Daily data: 300 was first exceeded on 10 Apr (high 308); if he moved the stop to 330 after the 9 Apr high of 298, it would have been hit on 13 Apr. Exit date left null.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-04-08-FSLY-long-plan",
+    "ticker": "FSLY",
+    "market": "US",
+    "direction": "long",
+    "status": "planned",
+    "trader": "Martin Luk",
+    "entryDate": null,
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "15-minute range breakout",
+    "thesis": "Would have bought the 15-minute range breakout if the move had come a day earlier. Skipped it because of the 8 Apr gap-up.",
+    "outcome": "not-taken",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "oxkdLQZoef0",
+        "timestampSeconds": 6265,
+        "videoTitle": "Huge gap-up and CAR short | 8 Apr 2026",
+        "videoType": "stream",
+        "date": "2026-04-08",
+        "url": "https://www.youtube.com/watch?v=oxkdLQZoef0&t=6265s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "Captions say 'fastly'.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-04-08-QQQ-long-plan",
+    "ticker": "QQQ",
+    "market": "US",
+    "direction": "long",
+    "status": "planned",
+    "trader": "Martin Luk",
+    "entryDate": null,
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": 598.5,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Pullback buy to the anchored VWAP and 50 EMA",
+    "thesis": "After the gap-up he expects a pullback. The next buy area could be 598-599, between the anchored VWAP and the 50 EMA, with the hourly 9 EMA.",
+    "outcome": "not-taken",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "oxkdLQZoef0",
+        "timestampSeconds": 4238,
+        "videoTitle": "Huge gap-up and CAR short | 8 Apr 2026",
+        "videoType": "stream",
+        "date": "2026-04-08",
+        "url": "https://www.youtube.com/watch?v=oxkdLQZoef0&t=4238s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "The instrument isn't named in that sentence; QQQ inferred from the surrounding talk about 'the cues'. Trigger is the midpoint of '599 598'.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-04-AAOI-long",
+    "ticker": "AAOI",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": null,
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Pullback near the 9 EMA",
+    "thesis": "A fast mover at about 13% ADR and very liquid, which he sees as a potential new leader. It nearly stopped him out on Monday (6 Apr).",
+    "outcome": "open",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "oxkdLQZoef0",
+        "timestampSeconds": 5133,
+        "videoTitle": "Huge gap-up and CAR short | 8 Apr 2026",
+        "videoType": "stream",
+        "date": "2026-04-08",
+        "url": "https://www.youtube.com/watch?v=oxkdLQZoef0&t=5133s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "Captions say 'AOI'; read as AAOI (Applied Optoelectronics). Entry date not stated, but it was before 6 Apr.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-04-16-COIN-long",
+    "ticker": "COIN",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-04-16",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "5-minute candle entry (chased)",
+    "thesis": "Entered COIN on Thursday and says he probably chased it a little. Stop raised to break-even by 21 Apr.",
+    "outcome": "open",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "px4qapfqQ9E",
+        "timestampSeconds": 3200,
+        "videoTitle": "CAR absolute cinema | 21 Apr 2026",
+        "videoType": "stream",
+        "date": "2026-04-21",
+        "url": "https://www.youtube.com/watch?v=px4qapfqQ9E&t=3200s"
+      },
+      {
+        "videoId": "px4qapfqQ9E",
+        "timestampSeconds": 3243,
+        "videoTitle": "CAR absolute cinema | 21 Apr 2026",
+        "videoType": "stream",
+        "date": "2026-04-21",
+        "url": "https://www.youtube.com/watch?v=px4qapfqQ9E&t=3243s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "Date resolved from 'Thursday' relative to the 21 Apr stream. Could be the same position as 2026-04-07-COIN-long.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-04-20-NET-long",
+    "ticker": "NET",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-04-20",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Pullback to the 9 EMA with all EMAs clustered",
+    "thesis": "Bought the pullback to the 9 EMA where the moving averages were bunched together.",
+    "outcome": "open",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "px4qapfqQ9E",
+        "timestampSeconds": 453,
+        "videoTitle": "CAR absolute cinema | 21 Apr 2026",
+        "videoType": "stream",
+        "date": "2026-04-21",
+        "url": "https://www.youtube.com/watch?v=px4qapfqQ9E&t=453s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "Captions say 'Net'; read as NET (Cloudflare). The same sentence mentions a second entry at the hourly 50 EMA ('call with'), ticker unresolved and not recorded.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-04-21-CAR-short-1",
+    "ticker": "CAR",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-04-21",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-04-21",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Closed by a misclick on the buy button"
+      }
+    ],
+    "positionSize": "under 15% of account",
+    "riskPercent": null,
+    "setup": "Parabolic short on a huge-volume 5-minute candle",
+    "thesis": "CAR gapped up after weeks of steady grinding and accelerated on 5-minute candles above $100M in volume. He shorted using the candle high as the starter stop, added once, and targeted the hourly 50 EMA and then the daily 9 EMA.",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": "0.4% or 4% loss (captions unclear)",
+    "sources": [
+      {
+        "videoId": "px4qapfqQ9E",
+        "timestampSeconds": 1890,
+        "videoTitle": "CAR absolute cinema | 21 Apr 2026",
+        "videoType": "stream",
+        "date": "2026-04-21",
+        "url": "https://www.youtube.com/watch?v=px4qapfqQ9E&t=1890s"
+      },
+      {
+        "videoId": "px4qapfqQ9E",
+        "timestampSeconds": 1999,
+        "videoTitle": "CAR absolute cinema | 21 Apr 2026",
+        "videoType": "stream",
+        "date": "2026-04-21",
+        "url": "https://www.youtube.com/watch?v=px4qapfqQ9E&t=1999s"
+      },
+      {
+        "videoId": "px4qapfqQ9E",
+        "timestampSeconds": 4893,
+        "videoTitle": "CAR absolute cinema | 21 Apr 2026",
+        "videoType": "stream",
+        "date": "2026-04-21",
+        "url": "https://www.youtube.com/watch?v=px4qapfqQ9E&t=4893s"
+      },
+      {
+        "videoId": "px4qapfqQ9E",
+        "timestampSeconds": 4960,
+        "videoTitle": "CAR absolute cinema | 21 Apr 2026",
+        "videoType": "stream",
+        "date": "2026-04-21",
+        "url": "https://www.youtube.com/watch?v=px4qapfqQ9E&t=4960s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "Halts blocked his stop order at one point. Fills were small, so he couldn't build size. The 'I'm long, diamond hands' talk is a joke aimed at the algos; he stayed short. CAR traded 569-766 that day, so the 'pre-market highs at 120' in the captions is likely 720.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-04-21-CAR-short-2",
+    "ticker": "CAR",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-04-21",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-04-21",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Parabolic short",
+    "thesis": "Re-shorted right after the misclick close.",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "px4qapfqQ9E",
+        "timestampSeconds": 5049,
+        "videoTitle": "CAR absolute cinema | 21 Apr 2026",
+        "videoType": "stream",
+        "date": "2026-04-21",
+        "url": "https://www.youtube.com/watch?v=px4qapfqQ9E&t=5049s"
+      },
+      {
+        "videoId": "px4qapfqQ9E",
+        "timestampSeconds": 5392,
+        "videoTitle": "CAR absolute cinema | 21 Apr 2026",
+        "videoType": "stream",
+        "date": "2026-04-21",
+        "url": "https://www.youtube.com/watch?v=px4qapfqQ9E&t=5392s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-04-21-CAR-short-3",
+    "ticker": "CAR",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-04-21",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Parabolic short",
+    "thesis": "A last attempt once the indices started pulling back and CAR began building lower highs under the 9 EMA. Held into the end of the stream.",
+    "outcome": "open",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "px4qapfqQ9E",
+        "timestampSeconds": 6494,
+        "videoTitle": "CAR absolute cinema | 21 Apr 2026",
+        "videoType": "stream",
+        "date": "2026-04-21",
+        "url": "https://www.youtube.com/watch?v=px4qapfqQ9E&t=6494s"
+      },
+      {
+        "videoId": "px4qapfqQ9E",
+        "timestampSeconds": 7105,
+        "videoTitle": "CAR absolute cinema | 21 Apr 2026",
+        "videoType": "stream",
+        "date": "2026-04-21",
+        "url": "https://www.youtube.com/watch?v=px4qapfqQ9E&t=7105s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "He says 'trying this thing for the last time' without saying he filled. The end-of-stream jokes about being long suggest he was short and hiding it. Later streams should settle this.",
+    "priceCheck": null
+  }
+]
