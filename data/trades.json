@@ -7411,10 +7411,34 @@
         "videoType": "stream",
         "date": "2026-05-11",
         "url": "https://www.youtube.com/watch?v=NhlSoNsb5vg&t=3091s"
+      },
+      {
+        "videoId": "fGPCqWLQ-Qk",
+        "timestampSeconds": 4766,
+        "videoTitle": "Locking in profits | 28 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-28",
+        "url": "https://www.youtube.com/watch?v=fGPCqWLQ-Qk&t=4766s"
+      },
+      {
+        "videoId": "fGPCqWLQ-Qk",
+        "timestampSeconds": 4792,
+        "videoTitle": "Locking in profits | 28 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-28",
+        "url": "https://www.youtube.com/watch?v=fGPCqWLQ-Qk&t=4792s"
+      },
+      {
+        "videoId": "fGPCqWLQ-Qk",
+        "timestampSeconds": 4832,
+        "videoTitle": "Locking in profits | 28 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-28",
+        "url": "https://www.youtube.com/watch?v=fGPCqWLQ-Qk&t=4832s"
       }
     ],
     "confidence": "partial",
-    "notes": "Earnings were the Tuesday before (3 Mar). 'Dow' in some captions. On 1 Apr he still holds the full position from the 10 Mar entry and hasn't sold any, even after a few rough days, as practice at sitting through pullbacks and riding winners. Dell is breaking out of a two-year weekly base and he's now managing it on the weekly chart. 6 Apr: raised the stop the previous week to the low of a weekly bar just under the weekly 9 EMA, and will keep trailing it below each week's low as the weekly 9 rises. No profit taken yet. 9 Apr: hasn't sold any of his positions, practising holding winners with size coming out of a roughly 12% market correction. 22 Apr: held for about seven weeks without selling a share, one of the longest holds he's had, which he counts as one of his biggest improvements this year. Raised the stop a little. 28 Apr: he says he sold all his positions and went to cash the day before. This row is closed on that statement; the result isn't given. 11 May: he calls selling DELL at 215 one of his biggest mistakes this year. It accelerated right after, and holding through pullbacks would have worked better. Selling nearly everything that day was fear of extension, though it freed up buying power.",
+    "notes": "Earnings were the Tuesday before (3 Mar). 'Dow' in some captions. On 1 Apr he still holds the full position from the 10 Mar entry and hasn't sold any, even after a few rough days, as practice at sitting through pullbacks and riding winners. Dell is breaking out of a two-year weekly base and he's now managing it on the weekly chart. 6 Apr: raised the stop the previous week to the low of a weekly bar just under the weekly 9 EMA, and will keep trailing it below each week's low as the weekly 9 rises. No profit taken yet. 9 Apr: hasn't sold any of his positions, practising holding winners with size coming out of a roughly 12% market correction. 22 Apr: held for about seven weeks without selling a share, one of the longest holds he's had, which he counts as one of his biggest improvements this year. Raised the stop a little. 28 Apr: he says he sold all his positions and went to cash the day before. This row is closed on that statement; the result isn't given. 11 May: he calls selling DELL at 215 one of his biggest mistakes this year. It accelerated right after, and holding through pullbacks would have worked better. Selling nearly everything that day was fear of extension, though it freed up buying power. 28 Jul: looking back, he estimates this DELL trade at more than 15R, maybe 20-something, helped by trailing with the 21 EMA instead of the 9 while the market was volatile.",
     "priceCheck": [
       {
         "field": "exit1",
@@ -15852,13 +15876,19 @@
         "price": null,
         "sizeFraction": null,
         "reason": "Sold some into strength"
+      },
+      {
+        "date": "2026-07-07",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Sold the rest after a close below the 16-minute 9 EMA"
       }
     ],
     "positionSize": null,
     "riskPercent": null,
     "setup": "Failed breakdown on the 60-minute chart (the 'TACO' reversal), reclaiming the 9 and 21 EMA",
     "thesis": "Bought on 11 Jun with INTC on the same 60-minute candle, a failed breakdown that reclaimed the 9 and 21 EMA as the indices bounced. He really likes the entry and hopes to hold it for weeks or months.",
-    "outcome": "open",
+    "outcome": "unknown",
     "outcomeStated": false,
     "rMultiple": null,
     "pnlStated": null,
@@ -15894,10 +15924,26 @@
         "videoType": "stream",
         "date": "2026-07-02",
         "url": "https://www.youtube.com/watch?v=r2MFu0mC6jI&t=455s"
+      },
+      {
+        "videoId": "F_Xw70m9jeA",
+        "timestampSeconds": 398,
+        "videoTitle": "Declining breadth | 13 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-13",
+        "url": "https://www.youtube.com/watch?v=F_Xw70m9jeA&t=398s"
+      },
+      {
+        "videoId": "F_Xw70m9jeA",
+        "timestampSeconds": 419,
+        "videoTitle": "Declining breadth | 13 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-13",
+        "url": "https://www.youtube.com/watch?v=F_Xw70m9jeA&t=419s"
       }
     ],
     "confidence": "inferred",
-    "notes": "'boot' on 11 Jun and 'Hood' on 22 Jun in the captions; read as HOOD because on 23 Jun he lists HOOD ('food') with Intel as 1-minute ORB entries that worked. https://www.youtube.com/watch?v=HnKJ8ZCARwE&t=288s, 0:04:48: 'I bought uh boot and intel on the on this on the same 60-minute candle' unclear. 2 Jul: sold some into strength ('food' in the captions).",
+    "notes": "'boot' on 11 Jun and 'Hood' on 22 Jun in the captions; read as HOOD because on 23 Jun he lists HOOD ('food') with Intel as 1-minute ORB entries that worked. https://www.youtube.com/watch?v=HnKJ8ZCARwE&t=288s, 0:04:48: 'I bought uh boot and intel on the on this on the same 60-minute candle' unclear. 2 Jul: sold some into strength ('food' in the captions). Sold the rest Tuesday 7 Jul into strength after a close below the 16-minute 9 EMA; he didn't like crypto's Tuesday action after Monday's undercut and reclaim. https://www.youtube.com/watch?v=F_Xw70m9jeA&t=398s, 0:06:38: 'I closed put on Tuesday' unclear.",
     "priceCheck": null
   },
   {
@@ -16188,12 +16234,19 @@
     "entryPrice": null,
     "stopPrice": null,
     "triggerLevel": null,
-    "exits": [],
+    "exits": [
+      {
+        "date": "2026-07-10",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Sold after CRWD closed below the 9 EMA, on the first 60-minute candle"
+      }
+    ],
     "positionSize": null,
     "riskPercent": null,
     "setup": null,
     "thesis": "One of two new trades on Thursday 18 Jun. He hopes to hold it for weeks, but notes a fast mover like CRWD can pull back 20% from its peak.",
-    "outcome": "open",
+    "outcome": "unknown",
     "outcomeStated": false,
     "rMultiple": null,
     "pnlStated": null,
@@ -16213,10 +16266,26 @@
         "videoType": "stream",
         "date": "2026-06-22",
         "url": "https://www.youtube.com/watch?v=Q1Deuj_Rkso&t=4426s"
+      },
+      {
+        "videoId": "F_Xw70m9jeA",
+        "timestampSeconds": 524,
+        "videoTitle": "Declining breadth | 13 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-13",
+        "url": "https://www.youtube.com/watch?v=F_Xw70m9jeA&t=524s"
+      },
+      {
+        "videoId": "F_Xw70m9jeA",
+        "timestampSeconds": 544,
+        "videoTitle": "Declining breadth | 13 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-13",
+        "url": "https://www.youtube.com/watch?v=F_Xw70m9jeA&t=544s"
       }
     ],
     "confidence": "partial",
-    "notes": "'Crowd' in the captions.",
+    "notes": "'Crowd' in the captions. Sold Friday 10 Jul after CRWD closed below the 9 EMA.",
     "priceCheck": null
   },
   {
@@ -17030,12 +17099,19 @@
     "entryPrice": null,
     "stopPrice": null,
     "triggerLevel": null,
-    "exits": [],
+    "exits": [
+      {
+        "date": "2026-07-10",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Sold after CRWD closed below the 9 EMA, on the first 60-minute candle"
+      }
+    ],
     "positionSize": null,
     "riskPercent": null,
     "setup": "Pullback into rising EMAs during a sharp intraday flush",
     "thesis": "Named with FTNT among the 25 Jun buys.",
-    "outcome": "open",
+    "outcome": "unknown",
     "outcomeStated": false,
     "rMultiple": null,
     "pnlStated": null,
@@ -17047,10 +17123,26 @@
         "videoType": "stream",
         "date": "2026-06-25",
         "url": "https://www.youtube.com/watch?v=OBQEWy8PAck&t=3507s"
+      },
+      {
+        "videoId": "F_Xw70m9jeA",
+        "timestampSeconds": 524,
+        "videoTitle": "Declining breadth | 13 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-13",
+        "url": "https://www.youtube.com/watch?v=F_Xw70m9jeA&t=524s"
+      },
+      {
+        "videoId": "F_Xw70m9jeA",
+        "timestampSeconds": 544,
+        "videoTitle": "Declining breadth | 13 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-13",
+        "url": "https://www.youtube.com/watch?v=F_Xw70m9jeA&t=544s"
       }
     ],
     "confidence": "inferred",
-    "notes": "May be an add or a re-entry; the 18 Jun position isn't mentioned separately.",
+    "notes": "May be an add or a re-entry; the 18 Jun position isn't mentioned separately. Sold Friday 10 Jul.",
     "priceCheck": null
   },
   {
@@ -17154,12 +17246,19 @@
     "entryPrice": null,
     "stopPrice": null,
     "triggerLevel": null,
-    "exits": [],
+    "exits": [
+      {
+        "date": "2026-07-10",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Sold after CRWD closed below the 9 EMA, on the first 60-minute candle"
+      }
+    ],
     "positionSize": null,
     "riskPercent": null,
     "setup": "Pullback into rising EMAs during a sharp intraday flush",
     "thesis": "With the indices flushing toward the weekly 9 EMA, strong names were pulling back into rising EMAs and he bought into the weakness. FTNT is one of the five new positions that day.",
-    "outcome": "open",
+    "outcome": "unknown",
     "outcomeStated": false,
     "rMultiple": null,
     "pnlStated": null,
@@ -17203,10 +17302,18 @@
         "videoType": "stream",
         "date": "2026-06-25",
         "url": "https://www.youtube.com/watch?v=OBQEWy8PAck&t=3507s"
+      },
+      {
+        "videoId": "F_Xw70m9jeA",
+        "timestampSeconds": 524,
+        "videoTitle": "Declining breadth | 13 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-13",
+        "url": "https://www.youtube.com/watch?v=F_Xw70m9jeA&t=524s"
       }
     ],
     "confidence": "partial",
-    "notes": "",
+    "notes": "Sold Friday 10 Jul with CRWD and NET.",
     "priceCheck": null
   },
   {
@@ -17684,12 +17791,19 @@
     "entryPrice": null,
     "stopPrice": null,
     "triggerLevel": null,
-    "exits": [],
+    "exits": [
+      {
+        "date": "2026-07-07",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Covered into weakness with the quantum shorts"
+      }
+    ],
     "positionSize": null,
     "riskPercent": null,
     "setup": "Pullback short: rejection at the 9 EMA after a breakdown and retest",
     "thesis": "Flipped short QBTS the day after the long stopped out. Quantum names below the 50 EMA couldn't hold the 9 EMA on the bounce, a breakdown-and-retest trend continuation.",
-    "outcome": "open",
+    "outcome": "win",
     "outcomeStated": false,
     "rMultiple": null,
     "pnlStated": null,
@@ -17741,10 +17855,26 @@
         "videoType": "stream",
         "date": "2026-07-02",
         "url": "https://www.youtube.com/watch?v=r2MFu0mC6jI&t=5276s"
+      },
+      {
+        "videoId": "F_Xw70m9jeA",
+        "timestampSeconds": 618,
+        "videoTitle": "Declining breadth | 13 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-13",
+        "url": "https://www.youtube.com/watch?v=F_Xw70m9jeA&t=618s"
+      },
+      {
+        "videoId": "F_Xw70m9jeA",
+        "timestampSeconds": 721,
+        "videoTitle": "Declining breadth | 13 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-13",
+        "url": "https://www.youtube.com/watch?v=F_Xw70m9jeA&t=721s"
       }
     ],
     "confidence": "stated",
-    "notes": "",
+    "notes": "Probably covered Tuesday 7 Jul with the other quantum shorts, which he says worked well.",
     "priceCheck": null
   },
   {
@@ -17802,6 +17932,2400 @@
     ],
     "confidence": "inferred",
     "notes": "Tickers and count not given. Because of them he skipped a Rocket Lab short that would have worked. https://www.youtube.com/watch?v=r2MFu0mC6jI&t=3576s, 0:59:36: 'I have several losses uh in the first 15 15 minutes uh or 30 minutes after open' unclear.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-07-07-TSLA-long",
+    "ticker": "TSLA",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-07-07",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": null,
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "15-minute candle entry",
+    "thesis": "He tried a Tesla long on Tuesday the week before.",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "BRht1eWBAIY",
+        "timestampSeconds": 5387,
+        "videoTitle": "SKHY short and many takeaways | 15 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-15",
+        "url": "https://www.youtube.com/watch?v=BRht1eWBAIY&t=5387s"
+      },
+      {
+        "videoId": "BRht1eWBAIY",
+        "timestampSeconds": 5407,
+        "videoTitle": "SKHY short and many takeaways | 15 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-15",
+        "url": "https://www.youtube.com/watch?v=BRht1eWBAIY&t=5407s"
+      },
+      {
+        "videoId": "BRht1eWBAIY",
+        "timestampSeconds": 5427,
+        "videoTitle": "SKHY short and many takeaways | 15 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-15",
+        "url": "https://www.youtube.com/watch?v=BRht1eWBAIY&t=5427s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "Stopped out, after which he decided to focus on the short side.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-07-08-DELL-long",
+    "ticker": "DELL",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-07-08",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-07-09",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Sold the next day"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Breakout from a tiny 15-minute range after the first 60-minute fade",
+    "thesis": "Bought the Wednesday breakout after the first hour's fade.",
+    "outcome": "unknown",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "F_Xw70m9jeA",
+        "timestampSeconds": 2416,
+        "videoTitle": "Declining breadth | 13 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-13",
+        "url": "https://www.youtube.com/watch?v=F_Xw70m9jeA&t=2416s"
+      },
+      {
+        "videoId": "F_Xw70m9jeA",
+        "timestampSeconds": 2441,
+        "videoTitle": "Declining breadth | 13 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-13",
+        "url": "https://www.youtube.com/watch?v=F_Xw70m9jeA&t=2441s"
+      },
+      {
+        "videoId": "F_Xw70m9jeA",
+        "timestampSeconds": 2463,
+        "videoTitle": "Declining breadth | 13 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-13",
+        "url": "https://www.youtube.com/watch?v=F_Xw70m9jeA&t=2463s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "Sold Thursday, a quick swing; he then warned DELL looked like a failed breakout. Result not stated. https://www.youtube.com/watch?v=F_Xw70m9jeA&t=2395s, 0:39:55: 'this is really dangerous ... so it deli has um have a breakout on Wednesday' unclear.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-07-09-SEMI-short",
+    "ticker": "SOXL",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-07-09",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-07-17",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Covered most shorts on Friday 17 Jul near the weekly 21 EMA"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Short the semi sector after closing semi longs",
+    "thesis": "After he closed his semi longs, semis gapped down about 5% and fell nearly 8% intraday, with volatility rising and his long trades failing since mid June. He started shorts on the semiconductor ETF at the open on Thursday.",
+    "outcome": "unknown",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "F_Xw70m9jeA",
+        "timestampSeconds": 3120,
+        "videoTitle": "Declining breadth | 13 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-13",
+        "url": "https://www.youtube.com/watch?v=F_Xw70m9jeA&t=3120s"
+      },
+      {
+        "videoId": "F_Xw70m9jeA",
+        "timestampSeconds": 3145,
+        "videoTitle": "Declining breadth | 13 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-13",
+        "url": "https://www.youtube.com/watch?v=F_Xw70m9jeA&t=3145s"
+      },
+      {
+        "videoId": "F_Xw70m9jeA",
+        "timestampSeconds": 3304,
+        "videoTitle": "Declining breadth | 13 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-13",
+        "url": "https://www.youtube.com/watch?v=F_Xw70m9jeA&t=3304s"
+      },
+      {
+        "videoId": "F_Xw70m9jeA",
+        "timestampSeconds": 3326,
+        "videoTitle": "Declining breadth | 13 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-13",
+        "url": "https://www.youtube.com/watch?v=F_Xw70m9jeA&t=3326s"
+      },
+      {
+        "videoId": "F_Xw70m9jeA",
+        "timestampSeconds": 3347,
+        "videoTitle": "Declining breadth | 13 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-13",
+        "url": "https://www.youtube.com/watch?v=F_Xw70m9jeA&t=3347s"
+      },
+      {
+        "videoId": "F_Xw70m9jeA",
+        "timestampSeconds": 3374,
+        "videoTitle": "Declining breadth | 13 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-13",
+        "url": "https://www.youtube.com/watch?v=F_Xw70m9jeA&t=3374s"
+      },
+      {
+        "videoId": "F_Xw70m9jeA",
+        "timestampSeconds": 3439,
+        "videoTitle": "Declining breadth | 13 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-13",
+        "url": "https://www.youtube.com/watch?v=F_Xw70m9jeA&t=3439s"
+      },
+      {
+        "videoId": "F_Xw70m9jeA",
+        "timestampSeconds": 3463,
+        "videoTitle": "Declining breadth | 13 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-13",
+        "url": "https://www.youtube.com/watch?v=F_Xw70m9jeA&t=3463s"
+      },
+      {
+        "videoId": "BRht1eWBAIY",
+        "timestampSeconds": 4691,
+        "videoTitle": "SKHY short and many takeaways | 15 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-15",
+        "url": "https://www.youtube.com/watch?v=BRht1eWBAIY&t=4691s"
+      },
+      {
+        "videoId": "BRht1eWBAIY",
+        "timestampSeconds": 4715,
+        "videoTitle": "SKHY short and many takeaways | 15 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-15",
+        "url": "https://www.youtube.com/watch?v=BRht1eWBAIY&t=4715s"
+      },
+      {
+        "videoId": "BRht1eWBAIY",
+        "timestampSeconds": 4775,
+        "videoTitle": "SKHY short and many takeaways | 15 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-15",
+        "url": "https://www.youtube.com/watch?v=BRht1eWBAIY&t=4775s"
+      },
+      {
+        "videoId": "BRht1eWBAIY",
+        "timestampSeconds": 5013,
+        "videoTitle": "SKHY short and many takeaways | 15 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-15",
+        "url": "https://www.youtube.com/watch?v=BRht1eWBAIY&t=5013s"
+      },
+      {
+        "videoId": "BRht1eWBAIY",
+        "timestampSeconds": 5034,
+        "videoTitle": "SKHY short and many takeaways | 15 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-15",
+        "url": "https://www.youtube.com/watch?v=BRht1eWBAIY&t=5034s"
+      },
+      {
+        "videoId": "BRht1eWBAIY",
+        "timestampSeconds": 5056,
+        "videoTitle": "SKHY short and many takeaways | 15 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-15",
+        "url": "https://www.youtube.com/watch?v=BRht1eWBAIY&t=5056s"
+      },
+      {
+        "videoId": "oXZRlT1bh1k",
+        "timestampSeconds": 3810,
+        "videoTitle": "TACO again | 27 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-27",
+        "url": "https://www.youtube.com/watch?v=oXZRlT1bh1k&t=3810s"
+      },
+      {
+        "videoId": "oXZRlT1bh1k",
+        "timestampSeconds": 3831,
+        "videoTitle": "TACO again | 27 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-27",
+        "url": "https://www.youtube.com/watch?v=oXZRlT1bh1k&t=3831s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "Instrument not named; recorded as SOXL short because he said on 10 Jun he prefers shorting the leveraged long ETF to buying SOXS. https://www.youtube.com/watch?v=F_Xw70m9jeA&t=3120s, 0:52:00: 'this is also the the time that I started the shorts on the to send me ETF' unclear. 15 Jul: plans to cover some semi shorts if SOX drops to about 555, covering faster if the flush is fast. https://www.youtube.com/watch?v=BRht1eWBAIY&t=4769s, 1:19:29: 'I'll probably cover core re-uh at around maybe 70 473 72 level' unclear. On 27 Jul he says he covered most of his shorts on Friday 17 Jul, near the weekly 21 EMA, giving up the bigger potential move. Applied to this row as one of the semi shorts open then; result not stated.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-07-MU-short",
+    "ticker": "MU",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-07-09",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-07-17",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Covered most shorts on Friday 17 Jul near the weekly 21 EMA"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Short the weak semi sector",
+    "thesis": "Part of his semi shorts as the sector broke down.",
+    "outcome": "unknown",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "3ELOuIvRims",
+        "timestampSeconds": 1776,
+        "videoTitle": "Software strength and semi weakness | 14 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-14",
+        "url": "https://www.youtube.com/watch?v=3ELOuIvRims&t=1776s"
+      },
+      {
+        "videoId": "3ELOuIvRims",
+        "timestampSeconds": 1799,
+        "videoTitle": "Software strength and semi weakness | 14 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-14",
+        "url": "https://www.youtube.com/watch?v=3ELOuIvRims&t=1799s"
+      },
+      {
+        "videoId": "BRht1eWBAIY",
+        "timestampSeconds": 4850,
+        "videoTitle": "SKHY short and many takeaways | 15 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-15",
+        "url": "https://www.youtube.com/watch?v=BRht1eWBAIY&t=4850s"
+      },
+      {
+        "videoId": "BRht1eWBAIY",
+        "timestampSeconds": 4870,
+        "videoTitle": "SKHY short and many takeaways | 15 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-15",
+        "url": "https://www.youtube.com/watch?v=BRht1eWBAIY&t=4870s"
+      },
+      {
+        "videoId": "BRht1eWBAIY",
+        "timestampSeconds": 4890,
+        "videoTitle": "SKHY short and many takeaways | 15 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-15",
+        "url": "https://www.youtube.com/watch?v=BRht1eWBAIY&t=4890s"
+      },
+      {
+        "videoId": "oXZRlT1bh1k",
+        "timestampSeconds": 3810,
+        "videoTitle": "TACO again | 27 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-27",
+        "url": "https://www.youtube.com/watch?v=oXZRlT1bh1k&t=3810s"
+      },
+      {
+        "videoId": "oXZRlT1bh1k",
+        "timestampSeconds": 3831,
+        "videoTitle": "TACO again | 27 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-27",
+        "url": "https://www.youtube.com/watch?v=oXZRlT1bh1k&t=3831s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "Held on 14 Jul; he skipped a WDC short so as not to stack too much short exposure in memory. Entry not described. Opened Thursday 9 Jul on a 5-minute breakdown after a first-15-minute fakeout, on the bounce into the declining daily 9 and 21 EMA. On 27 Jul he says he covered most of his shorts on Friday 17 Jul, near the weekly 21 EMA, giving up the bigger potential move. Applied to this row as one of the semi shorts open then; result not stated.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-07-13-LITE-short",
+    "ticker": "LITE",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-07-13",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-07-13",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Rounding top: lower highs while the semi sector made higher highs",
+    "thesis": "The semis sector was getting weak and LITE was one of the weaker names: it topped midday and drifted with lower highs, possibly starting a stage four downtrend. He'd re-enter if it faded from 785 after a stop.",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "F_Xw70m9jeA",
+        "timestampSeconds": 1681,
+        "videoTitle": "Declining breadth | 13 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-13",
+        "url": "https://www.youtube.com/watch?v=F_Xw70m9jeA&t=1681s"
+      },
+      {
+        "videoId": "F_Xw70m9jeA",
+        "timestampSeconds": 1703,
+        "videoTitle": "Declining breadth | 13 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-13",
+        "url": "https://www.youtube.com/watch?v=F_Xw70m9jeA&t=1703s"
+      },
+      {
+        "videoId": "F_Xw70m9jeA",
+        "timestampSeconds": 1726,
+        "videoTitle": "Declining breadth | 13 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-13",
+        "url": "https://www.youtube.com/watch?v=F_Xw70m9jeA&t=1726s"
+      },
+      {
+        "videoId": "F_Xw70m9jeA",
+        "timestampSeconds": 2077,
+        "videoTitle": "Declining breadth | 13 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-13",
+        "url": "https://www.youtube.com/watch?v=F_Xw70m9jeA&t=2077s"
+      },
+      {
+        "videoId": "F_Xw70m9jeA",
+        "timestampSeconds": 2101,
+        "videoTitle": "Declining breadth | 13 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-13",
+        "url": "https://www.youtube.com/watch?v=F_Xw70m9jeA&t=2101s"
+      },
+      {
+        "videoId": "F_Xw70m9jeA",
+        "timestampSeconds": 2121,
+        "videoTitle": "Declining breadth | 13 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-13",
+        "url": "https://www.youtube.com/watch?v=F_Xw70m9jeA&t=2121s"
+      },
+      {
+        "videoId": "F_Xw70m9jeA",
+        "timestampSeconds": 2257,
+        "videoTitle": "Declining breadth | 13 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-13",
+        "url": "https://www.youtube.com/watch?v=F_Xw70m9jeA&t=2257s"
+      },
+      {
+        "videoId": "F_Xw70m9jeA",
+        "timestampSeconds": 2279,
+        "videoTitle": "Declining breadth | 13 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-13",
+        "url": "https://www.youtube.com/watch?v=F_Xw70m9jeA&t=2279s"
+      },
+      {
+        "videoId": "F_Xw70m9jeA",
+        "timestampSeconds": 7121,
+        "videoTitle": "Declining breadth | 13 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-13",
+        "url": "https://www.youtube.com/watch?v=F_Xw70m9jeA&t=7121s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "Stopped out at a poor moment late in the stream. 'light' and 'lights' in the captions.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-07-13-LITE-short-2",
+    "ticker": "LITE",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-07-13",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-07-14",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out at the open on a small gap up, about double the planned risk"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Re-entry short",
+    "thesis": "Re-entered LITE after the first stop on 13 Jul.",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "3ELOuIvRims",
+        "timestampSeconds": 3555,
+        "videoTitle": "Software strength and semi weakness | 14 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-14",
+        "url": "https://www.youtube.com/watch?v=3ELOuIvRims&t=3555s"
+      },
+      {
+        "videoId": "3ELOuIvRims",
+        "timestampSeconds": 4070,
+        "videoTitle": "Software strength and semi weakness | 14 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-14",
+        "url": "https://www.youtube.com/watch?v=3ELOuIvRims&t=4070s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "Stopped out at the 14 Jul open on a gap of about 1%. The re-entry itself isn't described.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-07-13-SQQQ-long",
+    "ticker": "SQQQ",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-07-13",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-07-13",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "QQQ short via SQQQ at the 5-minute 9 EMA",
+    "thesis": "Looking to short QQQ with the daily looking fine for it and SPY and IWM weakening; very tight stop.",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "F_Xw70m9jeA",
+        "timestampSeconds": 5444,
+        "videoTitle": "Declining breadth | 13 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-13",
+        "url": "https://www.youtube.com/watch?v=F_Xw70m9jeA&t=5444s"
+      },
+      {
+        "videoId": "F_Xw70m9jeA",
+        "timestampSeconds": 5490,
+        "videoTitle": "Declining breadth | 13 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-13",
+        "url": "https://www.youtube.com/watch?v=F_Xw70m9jeA&t=5490s"
+      },
+      {
+        "videoId": "F_Xw70m9jeA",
+        "timestampSeconds": 5736,
+        "videoTitle": "Declining breadth | 13 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-13",
+        "url": "https://www.youtube.com/watch?v=F_Xw70m9jeA&t=5736s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "Inverse ETF recorded as long; bearish on the Nasdaq. Barely stopped out.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-07-13-SQQQ-long-2",
+    "ticker": "SQQQ",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-07-13",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "QQQ short via SQQQ on a 15-minute 9 EMA retest",
+    "thesis": "A last attempt for the day, risking only about 0.15% of equity.",
+    "outcome": "unknown",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "F_Xw70m9jeA",
+        "timestampSeconds": 5836,
+        "videoTitle": "Declining breadth | 13 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-13",
+        "url": "https://www.youtube.com/watch?v=F_Xw70m9jeA&t=5836s"
+      },
+      {
+        "videoId": "F_Xw70m9jeA",
+        "timestampSeconds": 5928,
+        "videoTitle": "Declining breadth | 13 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-13",
+        "url": "https://www.youtube.com/watch?v=F_Xw70m9jeA&t=5928s"
+      },
+      {
+        "videoId": "F_Xw70m9jeA",
+        "timestampSeconds": 5959,
+        "videoTitle": "Declining breadth | 13 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-13",
+        "url": "https://www.youtube.com/watch?v=F_Xw70m9jeA&t=5959s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "Result not stated.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-07-IONQ-short",
+    "ticker": "IONQ",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": null,
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-07-07",
+        "price": 45,
+        "sizeFraction": 1,
+        "reason": "Covered into weakness near the weekly 50 EMA"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Quantum short",
+    "thesis": "Part of his quantum shorts while travelling; he counts their success as a sign the market was turning.",
+    "outcome": "win",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "F_Xw70m9jeA",
+        "timestampSeconds": 618,
+        "videoTitle": "Declining breadth | 13 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-13",
+        "url": "https://www.youtube.com/watch?v=F_Xw70m9jeA&t=618s"
+      },
+      {
+        "videoId": "F_Xw70m9jeA",
+        "timestampSeconds": 638,
+        "videoTitle": "Declining breadth | 13 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-13",
+        "url": "https://www.youtube.com/watch?v=F_Xw70m9jeA&t=638s"
+      },
+      {
+        "videoId": "F_Xw70m9jeA",
+        "timestampSeconds": 721,
+        "videoTitle": "Declining breadth | 13 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-13",
+        "url": "https://www.youtube.com/watch?v=F_Xw70m9jeA&t=721s"
+      },
+      {
+        "videoId": "F_Xw70m9jeA",
+        "timestampSeconds": 742,
+        "videoTitle": "Declining breadth | 13 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-13",
+        "url": "https://www.youtube.com/watch?v=F_Xw70m9jeA&t=742s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "Covered Tuesday 7 Jul after a gap down with follow-through, around 45 near the weekly 50 EMA. He tends to cover shorts into weakness rather than hold for the bigger move. 'IQ' in the captions.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-07-NET-long-2",
+    "ticker": "NET",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": null,
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-07-10",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Sold after CRWD closed below the 9 EMA, on the first 60-minute candle"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": null,
+    "thesis": "A NET long held into early July.",
+    "outcome": "unknown",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "F_Xw70m9jeA",
+        "timestampSeconds": 524,
+        "videoTitle": "Declining breadth | 13 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-13",
+        "url": "https://www.youtube.com/watch?v=F_Xw70m9jeA&t=524s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "Sold Friday 10 Jul with CRWD and FTNT. Entry not described in the captioned streams.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-07-14-UNKNOWN-short",
+    "ticker": "UNKNOWN",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-07-14",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-07-14",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Short into declining EMAs after a gap up",
+    "thesis": "With stocks gapping up into declining EMAs, he kept trying a short he liked.",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "3ELOuIvRims",
+        "timestampSeconds": 605,
+        "videoTitle": "Software strength and semi weakness | 14 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-14",
+        "url": "https://www.youtube.com/watch?v=3ELOuIvRims&t=605s"
+      },
+      {
+        "videoId": "3ELOuIvRims",
+        "timestampSeconds": 628,
+        "videoTitle": "Software strength and semi weakness | 14 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-14",
+        "url": "https://www.youtube.com/watch?v=3ELOuIvRims&t=628s"
+      },
+      {
+        "videoId": "3ELOuIvRims",
+        "timestampSeconds": 1914,
+        "videoTitle": "Software strength and semi weakness | 14 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-14",
+        "url": "https://www.youtube.com/watch?v=3ELOuIvRims&t=1914s"
+      },
+      {
+        "videoId": "3ELOuIvRims",
+        "timestampSeconds": 2008,
+        "videoTitle": "Software strength and semi weakness | 14 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-14",
+        "url": "https://www.youtube.com/watch?v=3ELOuIvRims&t=2008s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "Stopped out again; he says he'll keep trying to see how many times it stops him. https://www.youtube.com/watch?v=3ELOuIvRims&t=1914s, 0:31:54: 'stops me again on this' unclear.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-07-NBIS-short",
+    "ticker": "NBIS",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": null,
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-07-14",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out at the open on a small gap up, about double the planned risk"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Short a fast-moving semi/AI name",
+    "thesis": "He shorts NBIS shares directly rather than a 2x inverse ETF: the ETF is illiquid, NBIS already moves fast, and tracking underlying charts for several inverse ETFs is a hassle.",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "3ELOuIvRims",
+        "timestampSeconds": 3810,
+        "videoTitle": "Software strength and semi weakness | 14 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-14",
+        "url": "https://www.youtube.com/watch?v=3ELOuIvRims&t=3810s"
+      },
+      {
+        "videoId": "3ELOuIvRims",
+        "timestampSeconds": 3835,
+        "videoTitle": "Software strength and semi weakness | 14 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-14",
+        "url": "https://www.youtube.com/watch?v=3ELOuIvRims&t=3835s"
+      },
+      {
+        "videoId": "3ELOuIvRims",
+        "timestampSeconds": 3876,
+        "videoTitle": "Software strength and semi weakness | 14 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-14",
+        "url": "https://www.youtube.com/watch?v=3ELOuIvRims&t=3876s"
+      },
+      {
+        "videoId": "3ELOuIvRims",
+        "timestampSeconds": 3895,
+        "videoTitle": "Software strength and semi weakness | 14 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-14",
+        "url": "https://www.youtube.com/watch?v=3ELOuIvRims&t=3895s"
+      },
+      {
+        "videoId": "3ELOuIvRims",
+        "timestampSeconds": 4070,
+        "videoTitle": "Software strength and semi weakness | 14 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-14",
+        "url": "https://www.youtube.com/watch?v=3ELOuIvRims&t=4070s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "Stopped out at the open on 14 Jul on a gap of about 1%. 'Naps' and 'FBS' in the captions. https://www.youtube.com/watch?v=3ELOuIvRims&t=3555s, 0:59:15: 'you can see how I got stopped out on um lights and FBS at the open' unclear.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-07-SNDK-short",
+    "ticker": "SNDK",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": null,
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-07-23",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Short the weak semi sector",
+    "thesis": "Part of his memory shorts with MU.",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "3ELOuIvRims",
+        "timestampSeconds": 1776,
+        "videoTitle": "Software strength and semi weakness | 14 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-14",
+        "url": "https://www.youtube.com/watch?v=3ELOuIvRims&t=1776s"
+      },
+      {
+        "videoId": "3ELOuIvRims",
+        "timestampSeconds": 1799,
+        "videoTitle": "Software strength and semi weakness | 14 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-14",
+        "url": "https://www.youtube.com/watch?v=3ELOuIvRims&t=1799s"
+      },
+      {
+        "videoId": "Oac266pBZMY",
+        "timestampSeconds": 280,
+        "videoTitle": "Verify with the market | 24 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-24",
+        "url": "https://www.youtube.com/watch?v=Oac266pBZMY&t=280s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "Held on 14 Jul. Entry not described. https://www.youtube.com/watch?v=3ELOuIvRims&t=1776s, 0:29:36: 'I've already got MUNS and DK' unclear. Stopped out by 23 Jul.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-07-15-SKHY-short",
+    "ticker": "SKHY",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-07-15",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-07-17",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Covered most shorts on Friday 17 Jul near the weekly 21 EMA"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "First bounce into the declining 50 and 9 EMA, 1-minute bounce into the anchored VWAP from the high of day",
+    "thesis": "The semi sector was weak. SK Hynix broke below the 50 EMA and gave its first bounce into the declining 50 and 9 EMA, at the prior swing lows of a bear flag and the declining weekly 9 EMA, with weekly distribution volume. Intraday he waited for the flush and the rally into the unfilled gap, then shorted a 1-minute bounce into the anchored VWAP, a technique he took from Kristjan's parabolic shorts.",
+    "outcome": "unknown",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "BRht1eWBAIY",
+        "timestampSeconds": 3119,
+        "videoTitle": "SKHY short and many takeaways | 15 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-15",
+        "url": "https://www.youtube.com/watch?v=BRht1eWBAIY&t=3119s"
+      },
+      {
+        "videoId": "BRht1eWBAIY",
+        "timestampSeconds": 3153,
+        "videoTitle": "SKHY short and many takeaways | 15 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-15",
+        "url": "https://www.youtube.com/watch?v=BRht1eWBAIY&t=3153s"
+      },
+      {
+        "videoId": "BRht1eWBAIY",
+        "timestampSeconds": 3175,
+        "videoTitle": "SKHY short and many takeaways | 15 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-15",
+        "url": "https://www.youtube.com/watch?v=BRht1eWBAIY&t=3175s"
+      },
+      {
+        "videoId": "BRht1eWBAIY",
+        "timestampSeconds": 3321,
+        "videoTitle": "SKHY short and many takeaways | 15 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-15",
+        "url": "https://www.youtube.com/watch?v=BRht1eWBAIY&t=3321s"
+      },
+      {
+        "videoId": "BRht1eWBAIY",
+        "timestampSeconds": 3346,
+        "videoTitle": "SKHY short and many takeaways | 15 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-15",
+        "url": "https://www.youtube.com/watch?v=BRht1eWBAIY&t=3346s"
+      },
+      {
+        "videoId": "BRht1eWBAIY",
+        "timestampSeconds": 3367,
+        "videoTitle": "SKHY short and many takeaways | 15 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-15",
+        "url": "https://www.youtube.com/watch?v=BRht1eWBAIY&t=3367s"
+      },
+      {
+        "videoId": "BRht1eWBAIY",
+        "timestampSeconds": 3389,
+        "videoTitle": "SKHY short and many takeaways | 15 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-15",
+        "url": "https://www.youtube.com/watch?v=BRht1eWBAIY&t=3389s"
+      },
+      {
+        "videoId": "BRht1eWBAIY",
+        "timestampSeconds": 3411,
+        "videoTitle": "SKHY short and many takeaways | 15 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-15",
+        "url": "https://www.youtube.com/watch?v=BRht1eWBAIY&t=3411s"
+      },
+      {
+        "videoId": "BRht1eWBAIY",
+        "timestampSeconds": 3534,
+        "videoTitle": "SKHY short and many takeaways | 15 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-15",
+        "url": "https://www.youtube.com/watch?v=BRht1eWBAIY&t=3534s"
+      },
+      {
+        "videoId": "BRht1eWBAIY",
+        "timestampSeconds": 3554,
+        "videoTitle": "SKHY short and many takeaways | 15 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-15",
+        "url": "https://www.youtube.com/watch?v=BRht1eWBAIY&t=3554s"
+      },
+      {
+        "videoId": "BRht1eWBAIY",
+        "timestampSeconds": 3576,
+        "videoTitle": "SKHY short and many takeaways | 15 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-15",
+        "url": "https://www.youtube.com/watch?v=BRht1eWBAIY&t=3576s"
+      },
+      {
+        "videoId": "BRht1eWBAIY",
+        "timestampSeconds": 3596,
+        "videoTitle": "SKHY short and many takeaways | 15 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-15",
+        "url": "https://www.youtube.com/watch?v=BRht1eWBAIY&t=3596s"
+      },
+      {
+        "videoId": "BRht1eWBAIY",
+        "timestampSeconds": 3618,
+        "videoTitle": "SKHY short and many takeaways | 15 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-15",
+        "url": "https://www.youtube.com/watch?v=BRht1eWBAIY&t=3618s"
+      },
+      {
+        "videoId": "BRht1eWBAIY",
+        "timestampSeconds": 3640,
+        "videoTitle": "SKHY short and many takeaways | 15 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-15",
+        "url": "https://www.youtube.com/watch?v=BRht1eWBAIY&t=3640s"
+      },
+      {
+        "videoId": "oXZRlT1bh1k",
+        "timestampSeconds": 3810,
+        "videoTitle": "TACO again | 27 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-27",
+        "url": "https://www.youtube.com/watch?v=oXZRlT1bh1k&t=3810s"
+      },
+      {
+        "videoId": "oXZRlT1bh1k",
+        "timestampSeconds": 3831,
+        "videoTitle": "TACO again | 27 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-27",
+        "url": "https://www.youtube.com/watch?v=oXZRlT1bh1k&t=3831s"
+      }
+    ],
+    "confidence": "stated",
+    "notes": "He calls it one of the best entries he's taken this year, with a tight stop (a 5-minute breakdown entry would have needed about 2%). He'd cover into weakness, likely around the anchored VWAP support. https://www.youtube.com/watch?v=BRht1eWBAIY&t=3119s, 0:51:59: 'I just sold a bit of SK Hynix' unclear. On 27 Jul he says he covered most of his shorts on Friday 17 Jul, near the weekly 21 EMA, giving up the bigger potential move. Applied to this row as one of the semi shorts open then; result not stated.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-07-20-BMNR-long",
+    "ticker": "BMNR",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-07-20",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-07-20",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Gap up, opening range buy",
+    "thesis": "During the weekend he noticed Bitcoin and Ethereum finding support on the rising 9 and 21 EMA, with the 9 just crossing the 21 and Ethereum building higher lows along the rising 9 for about four weeks.",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "OTJ1GjZ8rAc",
+        "timestampSeconds": 1597,
+        "videoTitle": "Study the charts | 22 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-22",
+        "url": "https://www.youtube.com/watch?v=OTJ1GjZ8rAc&t=1597s"
+      },
+      {
+        "videoId": "OTJ1GjZ8rAc",
+        "timestampSeconds": 4239,
+        "videoTitle": "Study the charts | 22 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-22",
+        "url": "https://www.youtube.com/watch?v=OTJ1GjZ8rAc&t=4239s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "Stopped out once that day. https://www.youtube.com/watch?v=OTJ1GjZ8rAc&t=4239s, 1:10:39: 'also bought BMR. I think I got stopped out on this one once' unclear.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-07-20-BMNR-long-2",
+    "ticker": "BMNR",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-07-20",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-07-22",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Closed all longs without waiting for the stops"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "5-minute breakout re-entry",
+    "thesis": "During the weekend he noticed Bitcoin and Ethereum finding support on the rising 9 and 21 EMA, with the 9 just crossing the 21 and Ethereum building higher lows along the rising 9 for about four weeks.",
+    "outcome": "unknown",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "OTJ1GjZ8rAc",
+        "timestampSeconds": 4239,
+        "videoTitle": "Study the charts | 22 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-22",
+        "url": "https://www.youtube.com/watch?v=OTJ1GjZ8rAc&t=4239s"
+      },
+      {
+        "videoId": "OTJ1GjZ8rAc",
+        "timestampSeconds": 4262,
+        "videoTitle": "Study the charts | 22 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-22",
+        "url": "https://www.youtube.com/watch?v=OTJ1GjZ8rAc&t=4262s"
+      },
+      {
+        "videoId": "0AZFeoV6ikY",
+        "timestampSeconds": 189,
+        "videoTitle": "Many losses at the open | 23 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-23",
+        "url": "https://www.youtube.com/watch?v=0AZFeoV6ikY&t=189s"
+      },
+      {
+        "videoId": "0AZFeoV6ikY",
+        "timestampSeconds": 636,
+        "videoTitle": "Many losses at the open | 23 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-23",
+        "url": "https://www.youtube.com/watch?v=0AZFeoV6ikY&t=636s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "Rebought after the first stop; he says it works okay. Closed on 22 Jul when he closed all his longs.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-07-20-COIN-long",
+    "ticker": "COIN",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-07-20",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-07-22",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Closed all longs without waiting for the stops"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "5-minute breakout",
+    "thesis": "During the weekend he noticed Bitcoin and Ethereum finding support on the rising 9 and 21 EMA, with the 9 just crossing the 21 and Ethereum building higher lows along the rising 9 for about four weeks. COIN's entry was similar to BMNR's, a little later.",
+    "outcome": "unknown",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "OTJ1GjZ8rAc",
+        "timestampSeconds": 1597,
+        "videoTitle": "Study the charts | 22 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-22",
+        "url": "https://www.youtube.com/watch?v=OTJ1GjZ8rAc&t=1597s"
+      },
+      {
+        "videoId": "OTJ1GjZ8rAc",
+        "timestampSeconds": 4262,
+        "videoTitle": "Study the charts | 22 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-22",
+        "url": "https://www.youtube.com/watch?v=OTJ1GjZ8rAc&t=4262s"
+      },
+      {
+        "videoId": "0AZFeoV6ikY",
+        "timestampSeconds": 189,
+        "videoTitle": "Many losses at the open | 23 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-23",
+        "url": "https://www.youtube.com/watch?v=0AZFeoV6ikY&t=189s"
+      },
+      {
+        "videoId": "0AZFeoV6ikY",
+        "timestampSeconds": 636,
+        "videoTitle": "Many losses at the open | 23 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-23",
+        "url": "https://www.youtube.com/watch?v=0AZFeoV6ikY&t=636s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "Closed on 22 Jul when he closed all his longs.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-07-20-MSTR-long",
+    "ticker": "MSTR",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-07-20",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-07-22",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Closed all longs without waiting for the stops"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Previous day high / opening range breakout",
+    "thesis": "During the weekend he noticed Bitcoin and Ethereum finding support on the rising 9 and 21 EMA, with the 9 just crossing the 21 and Ethereum building higher lows along the rising 9 for about four weeks. MSTR was the first crypto buy on Monday.",
+    "outcome": "unknown",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "OTJ1GjZ8rAc",
+        "timestampSeconds": 1597,
+        "videoTitle": "Study the charts | 22 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-22",
+        "url": "https://www.youtube.com/watch?v=OTJ1GjZ8rAc&t=1597s"
+      },
+      {
+        "videoId": "OTJ1GjZ8rAc",
+        "timestampSeconds": 3996,
+        "videoTitle": "Study the charts | 22 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-22",
+        "url": "https://www.youtube.com/watch?v=OTJ1GjZ8rAc&t=3996s"
+      },
+      {
+        "videoId": "OTJ1GjZ8rAc",
+        "timestampSeconds": 4016,
+        "videoTitle": "Study the charts | 22 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-22",
+        "url": "https://www.youtube.com/watch?v=OTJ1GjZ8rAc&t=4016s"
+      },
+      {
+        "videoId": "OTJ1GjZ8rAc",
+        "timestampSeconds": 4056,
+        "videoTitle": "Study the charts | 22 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-22",
+        "url": "https://www.youtube.com/watch?v=OTJ1GjZ8rAc&t=4056s"
+      },
+      {
+        "videoId": "OTJ1GjZ8rAc",
+        "timestampSeconds": 4076,
+        "videoTitle": "Study the charts | 22 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-22",
+        "url": "https://www.youtube.com/watch?v=OTJ1GjZ8rAc&t=4076s"
+      },
+      {
+        "videoId": "OTJ1GjZ8rAc",
+        "timestampSeconds": 4100,
+        "videoTitle": "Study the charts | 22 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-22",
+        "url": "https://www.youtube.com/watch?v=OTJ1GjZ8rAc&t=4100s"
+      },
+      {
+        "videoId": "OTJ1GjZ8rAc",
+        "timestampSeconds": 4218,
+        "videoTitle": "Study the charts | 22 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-22",
+        "url": "https://www.youtube.com/watch?v=OTJ1GjZ8rAc&t=4218s"
+      },
+      {
+        "videoId": "0AZFeoV6ikY",
+        "timestampSeconds": 189,
+        "videoTitle": "Many losses at the open | 23 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-23",
+        "url": "https://www.youtube.com/watch?v=0AZFeoV6ikY&t=189s"
+      },
+      {
+        "videoId": "0AZFeoV6ikY",
+        "timestampSeconds": 636,
+        "videoTitle": "Many losses at the open | 23 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-23",
+        "url": "https://www.youtube.com/watch?v=0AZFeoV6ikY&t=636s"
+      }
+    ],
+    "confidence": "stated",
+    "notes": "It nearly stopped him out intraday but held. Closed on 22 Jul when he closed all his longs.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-07-21-NET-long-4",
+    "ticker": "NET",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-07-21",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-07-22",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Closed all longs without waiting for the stops"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Re-entry",
+    "thesis": "Re-entered NET on 21 Jul right after the stop; it gapped up the next day while the market gapped down.",
+    "outcome": "unknown",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "OTJ1GjZ8rAc",
+        "timestampSeconds": 1555,
+        "videoTitle": "Study the charts | 22 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-22",
+        "url": "https://www.youtube.com/watch?v=OTJ1GjZ8rAc&t=1555s"
+      },
+      {
+        "videoId": "OTJ1GjZ8rAc",
+        "timestampSeconds": 1576,
+        "videoTitle": "Study the charts | 22 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-22",
+        "url": "https://www.youtube.com/watch?v=OTJ1GjZ8rAc&t=1576s"
+      },
+      {
+        "videoId": "OTJ1GjZ8rAc",
+        "timestampSeconds": 4919,
+        "videoTitle": "Study the charts | 22 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-22",
+        "url": "https://www.youtube.com/watch?v=OTJ1GjZ8rAc&t=4919s"
+      },
+      {
+        "videoId": "OTJ1GjZ8rAc",
+        "timestampSeconds": 4939,
+        "videoTitle": "Study the charts | 22 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-22",
+        "url": "https://www.youtube.com/watch?v=OTJ1GjZ8rAc&t=4939s"
+      },
+      {
+        "videoId": "0AZFeoV6ikY",
+        "timestampSeconds": 189,
+        "videoTitle": "Many losses at the open | 23 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-23",
+        "url": "https://www.youtube.com/watch?v=0AZFeoV6ikY&t=189s"
+      },
+      {
+        "videoId": "0AZFeoV6ikY",
+        "timestampSeconds": 636,
+        "videoTitle": "Many losses at the open | 23 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-23",
+        "url": "https://www.youtube.com/watch?v=0AZFeoV6ikY&t=636s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "He says he could add at the anchored VWAP from the distribution candle, where it found support at the 21 EMA. Closed on 22 Jul when he closed all his longs.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-07-21-PANW-long-2",
+    "ticker": "PANW",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-07-21",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-07-22",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Closed all longs without waiting for the stops"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Re-entry",
+    "thesis": "Re-entered PANW on 21 Jul; it gapped up the next day while the market gapped down.",
+    "outcome": "unknown",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "OTJ1GjZ8rAc",
+        "timestampSeconds": 1555,
+        "videoTitle": "Study the charts | 22 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-22",
+        "url": "https://www.youtube.com/watch?v=OTJ1GjZ8rAc&t=1555s"
+      },
+      {
+        "videoId": "OTJ1GjZ8rAc",
+        "timestampSeconds": 1576,
+        "videoTitle": "Study the charts | 22 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-22",
+        "url": "https://www.youtube.com/watch?v=OTJ1GjZ8rAc&t=1576s"
+      },
+      {
+        "videoId": "0AZFeoV6ikY",
+        "timestampSeconds": 189,
+        "videoTitle": "Many losses at the open | 23 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-23",
+        "url": "https://www.youtube.com/watch?v=0AZFeoV6ikY&t=189s"
+      },
+      {
+        "videoId": "0AZFeoV6ikY",
+        "timestampSeconds": 636,
+        "videoTitle": "Many losses at the open | 23 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-23",
+        "url": "https://www.youtube.com/watch?v=0AZFeoV6ikY&t=636s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "Closed on 22 Jul when he closed all his longs.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-07-22-HOOD-long",
+    "ticker": "HOOD",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-07-22",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-07-22",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Weekly breakout and retest",
+    "thesis": "HOOD looked like a really good weekly chart: a breakout and a retest.",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "OTJ1GjZ8rAc",
+        "timestampSeconds": 1643,
+        "videoTitle": "Study the charts | 22 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-22",
+        "url": "https://www.youtube.com/watch?v=OTJ1GjZ8rAc&t=1643s"
+      },
+      {
+        "videoId": "OTJ1GjZ8rAc",
+        "timestampSeconds": 4401,
+        "videoTitle": "Study the charts | 22 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-22",
+        "url": "https://www.youtube.com/watch?v=OTJ1GjZ8rAc&t=4401s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "Stopped out with QQQ and SPY still under the 9 EMA. He planned to keep trying new positions unless QQQ was rejected at the 9 EMA and closed weak.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-07-22-RIVN-long",
+    "ticker": "RIVN",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-07-22",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-07-22",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": null,
+    "thesis": "A long stopped out together with HOOD on 22 Jul.",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "OTJ1GjZ8rAc",
+        "timestampSeconds": 4401,
+        "videoTitle": "Study the charts | 22 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-22",
+        "url": "https://www.youtube.com/watch?v=OTJ1GjZ8rAc&t=4401s"
+      },
+      {
+        "videoId": "0AZFeoV6ikY",
+        "timestampSeconds": 501,
+        "videoTitle": "Many losses at the open | 23 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-23",
+        "url": "https://www.youtube.com/watch?v=0AZFeoV6ikY&t=501s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "Identified as Rivian on 23 Jul ('riffian'). Possibly RDDT or RIVN; he had talked about Rivian's base the week before. https://www.youtube.com/watch?v=OTJ1GjZ8rAc&t=4401s, 1:13:21: 'We just got stopped out from uh hood and radian' unclear.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-07-22-SKHY-short-2",
+    "ticker": "SKHY",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-07-22",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-07-28",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Covered into weakness"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": null,
+    "thesis": "Shorted SK Hynix again on 22 Jul after closing his longs.",
+    "outcome": "unknown",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "0AZFeoV6ikY",
+        "timestampSeconds": 189,
+        "videoTitle": "Many losses at the open | 23 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-23",
+        "url": "https://www.youtube.com/watch?v=0AZFeoV6ikY&t=189s"
+      },
+      {
+        "videoId": "0AZFeoV6ikY",
+        "timestampSeconds": 209,
+        "videoTitle": "Many losses at the open | 23 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-23",
+        "url": "https://www.youtube.com/watch?v=0AZFeoV6ikY&t=209s"
+      },
+      {
+        "videoId": "fGPCqWLQ-Qk",
+        "timestampSeconds": 1471,
+        "videoTitle": "Locking in profits | 28 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-28",
+        "url": "https://www.youtube.com/watch?v=fGPCqWLQ-Qk&t=1471s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "He expected it to stop him out at the 23 Jul open; not confirmed afterwards. Covered on 28 Jul, so it apparently didn't stop out at the 23 Jul open as he'd feared.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-07-NET-long-3",
+    "ticker": "NET",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": null,
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-07-21",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": null,
+    "thesis": "A NET long from the prior Thursday.",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "OTJ1GjZ8rAc",
+        "timestampSeconds": 1555,
+        "videoTitle": "Study the charts | 22 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-22",
+        "url": "https://www.youtube.com/watch?v=OTJ1GjZ8rAc&t=1555s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "Stopped out on 21 Jul.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-07-PANW-long",
+    "ticker": "PANW",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": null,
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-07-21",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": null,
+    "thesis": "A Palo Alto long from the prior Thursday.",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "OTJ1GjZ8rAc",
+        "timestampSeconds": 1555,
+        "videoTitle": "Study the charts | 22 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-22",
+        "url": "https://www.youtube.com/watch?v=OTJ1GjZ8rAc&t=1555s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "Stopped out on 21 Jul; the stop applies to both NET and PANW as he describes it. https://www.youtube.com/watch?v=OTJ1GjZ8rAc&t=1555s, 0:25:55: 'I got stopped out yesterday but I re-entered like I reentered on on net and uh this pan W yesterday' unclear.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-07-23-LITE-short",
+    "ticker": "LITE",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-07-23",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-07-28",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Covered into weakness"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Weak sector, bounce into prior highs resistance",
+    "thesis": "He shorted LITE mainly because the sector was weak and it was bouncing into the prior range high with heavy selling pressure.",
+    "outcome": "unknown",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "0AZFeoV6ikY",
+        "timestampSeconds": 5410,
+        "videoTitle": "Many losses at the open | 23 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-23",
+        "url": "https://www.youtube.com/watch?v=0AZFeoV6ikY&t=5410s"
+      },
+      {
+        "videoId": "0AZFeoV6ikY",
+        "timestampSeconds": 5458,
+        "videoTitle": "Many losses at the open | 23 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-23",
+        "url": "https://www.youtube.com/watch?v=0AZFeoV6ikY&t=5458s"
+      },
+      {
+        "videoId": "0AZFeoV6ikY",
+        "timestampSeconds": 5576,
+        "videoTitle": "Many losses at the open | 23 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-23",
+        "url": "https://www.youtube.com/watch?v=0AZFeoV6ikY&t=5576s"
+      },
+      {
+        "videoId": "0AZFeoV6ikY",
+        "timestampSeconds": 5596,
+        "videoTitle": "Many losses at the open | 23 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-23",
+        "url": "https://www.youtube.com/watch?v=0AZFeoV6ikY&t=5596s"
+      },
+      {
+        "videoId": "0AZFeoV6ikY",
+        "timestampSeconds": 7015,
+        "videoTitle": "Many losses at the open | 23 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-23",
+        "url": "https://www.youtube.com/watch?v=0AZFeoV6ikY&t=7015s"
+      },
+      {
+        "videoId": "fGPCqWLQ-Qk",
+        "timestampSeconds": 669,
+        "videoTitle": "Locking in profits | 28 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-28",
+        "url": "https://www.youtube.com/watch?v=fGPCqWLQ-Qk&t=669s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "A viewer asks about his profit target on the LITE short, so he appears to hold it. Entry inferred. Covered on 28 Jul with semis oversold into the weekly 21 and 50 EMA.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-07-23-MARA-short",
+    "ticker": "MARA",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-07-23",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-07-23",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": null,
+    "thesis": "A MARA short on 23 Jul.",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "Oac266pBZMY",
+        "timestampSeconds": 874,
+        "videoTitle": "Verify with the market | 24 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-24",
+        "url": "https://www.youtube.com/watch?v=Oac266pBZMY&t=874s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "Stopped out on 23 Jul; it then showed weakness the next day. https://www.youtube.com/watch?v=Oac266pBZMY&t=874s, 0:14:34: 'Mara stops me out yesterday' unclear.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-07-23-MU-short",
+    "ticker": "MU",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-07-23",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Short a rally into the anchored VWAP from the all-time high",
+    "thesis": "MU rallied into the anchored VWAP from the all-time high; a failed inside-day breakout there would trap buyers.",
+    "outcome": "unknown",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "0AZFeoV6ikY",
+        "timestampSeconds": 3982,
+        "videoTitle": "Many losses at the open | 23 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-23",
+        "url": "https://www.youtube.com/watch?v=0AZFeoV6ikY&t=3982s"
+      },
+      {
+        "videoId": "0AZFeoV6ikY",
+        "timestampSeconds": 4109,
+        "videoTitle": "Many losses at the open | 23 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-23",
+        "url": "https://www.youtube.com/watch?v=0AZFeoV6ikY&t=4109s"
+      },
+      {
+        "videoId": "0AZFeoV6ikY",
+        "timestampSeconds": 4129,
+        "videoTitle": "Many losses at the open | 23 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-23",
+        "url": "https://www.youtube.com/watch?v=0AZFeoV6ikY&t=4129s"
+      },
+      {
+        "videoId": "0AZFeoV6ikY",
+        "timestampSeconds": 4228,
+        "videoTitle": "Many losses at the open | 23 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-23",
+        "url": "https://www.youtube.com/watch?v=0AZFeoV6ikY&t=4228s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "Read from 'Can I short this thing? I think I can.' Entry not confirmed; he also expected SNDK to stop him out.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-07-23-SNDK-short-2",
+    "ticker": "SNDK",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-07-23",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-07-28",
+        "price": 1100,
+        "sizeFraction": 1,
+        "reason": "Covered below 1,100"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Re-entry at the daily 21 EMA and 60-minute 150 EMA",
+    "thesis": "After the earlier SNDK short stopped out, he re-shorted at the daily 21 EMA and 60-minute 150 EMA. He says shorting the day before was the best timing.",
+    "outcome": "unknown",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "Oac266pBZMY",
+        "timestampSeconds": 280,
+        "videoTitle": "Verify with the market | 24 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-24",
+        "url": "https://www.youtube.com/watch?v=Oac266pBZMY&t=280s"
+      },
+      {
+        "videoId": "Oac266pBZMY",
+        "timestampSeconds": 1605,
+        "videoTitle": "Verify with the market | 24 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-24",
+        "url": "https://www.youtube.com/watch?v=Oac266pBZMY&t=1605s"
+      },
+      {
+        "videoId": "fGPCqWLQ-Qk",
+        "timestampSeconds": 1880,
+        "videoTitle": "Locking in profits | 28 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-28",
+        "url": "https://www.youtube.com/watch?v=fGPCqWLQ-Qk&t=1880s"
+      },
+      {
+        "videoId": "fGPCqWLQ-Qk",
+        "timestampSeconds": 2275,
+        "videoTitle": "Locking in profits | 28 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-28",
+        "url": "https://www.youtube.com/watch?v=fGPCqWLQ-Qk&t=2275s"
+      },
+      {
+        "videoId": "fGPCqWLQ-Qk",
+        "timestampSeconds": 2299,
+        "videoTitle": "Locking in profits | 28 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-28",
+        "url": "https://www.youtube.com/watch?v=fGPCqWLQ-Qk&t=2299s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "He stresses he isn't sizing up after stops to win losses back, as he would have two or three years ago. Covered on 28 Jul when SNDK fell below 1,100, a round number he liked. He says covering into weakness is never wrong and the next short usually comes at a higher price.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-07-23-UNKNOWN-shorts",
+    "ticker": "UNKNOWN",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-07-23",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-07-23",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": null,
+    "thesis": "Several shorts that stopped out early on 23 Jul, a whipsaw day where price shot up, stopped him, then came back.",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "0AZFeoV6ikY",
+        "timestampSeconds": 3708,
+        "videoTitle": "Many losses at the open | 23 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-23",
+        "url": "https://www.youtube.com/watch?v=0AZFeoV6ikY&t=3708s"
+      },
+      {
+        "videoId": "0AZFeoV6ikY",
+        "timestampSeconds": 3833,
+        "videoTitle": "Many losses at the open | 23 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-23",
+        "url": "https://www.youtube.com/watch?v=0AZFeoV6ikY&t=3833s"
+      },
+      {
+        "videoId": "0AZFeoV6ikY",
+        "timestampSeconds": 3854,
+        "videoTitle": "Many losses at the open | 23 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-23",
+        "url": "https://www.youtube.com/watch?v=0AZFeoV6ikY&t=3854s"
+      },
+      {
+        "videoId": "0AZFeoV6ikY",
+        "timestampSeconds": 3919,
+        "videoTitle": "Many losses at the open | 23 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-23",
+        "url": "https://www.youtube.com/watch?v=0AZFeoV6ikY&t=3919s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "Count and tickers not given. The losses used up his buying power, so he couldn't short the crypto names (MSTR, COIN) or WULF. https://www.youtube.com/watch?v=0AZFeoV6ikY&t=3708s, 1:01:48: 'I got the stopped out again. Never mind' unclear. https://www.youtube.com/watch?v=0AZFeoV6ikY&t=3919s, 1:05:19: 'I got stopped out too many times in the earlier part of the day' unclear.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-07-27-AMD-short-example",
+    "ticker": "AMD",
+    "market": "US",
+    "direction": "short",
+    "status": "reviewed",
+    "trader": "example",
+    "entryDate": "2026-07-27",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Pullback short at the daily 9 and 21 EMA in a weak sector",
+    "thesis": "A viewer suggested AMD as a short at the daily 9 and 21 EMA in the weak semi sector. His reason was simpler: the stop was only about 1%, so he'd know quickly if he was wrong. Later he called it a really nice short with huge follow-through.",
+    "outcome": "unknown",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "oXZRlT1bh1k",
+        "timestampSeconds": 1414,
+        "videoTitle": "TACO again | 27 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-27",
+        "url": "https://www.youtube.com/watch?v=oXZRlT1bh1k&t=1414s"
+      },
+      {
+        "videoId": "oXZRlT1bh1k",
+        "timestampSeconds": 1479,
+        "videoTitle": "TACO again | 27 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-27",
+        "url": "https://www.youtube.com/watch?v=oXZRlT1bh1k&t=1479s"
+      },
+      {
+        "videoId": "oXZRlT1bh1k",
+        "timestampSeconds": 1500,
+        "videoTitle": "TACO again | 27 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-27",
+        "url": "https://www.youtube.com/watch?v=oXZRlT1bh1k&t=1500s"
+      },
+      {
+        "videoId": "oXZRlT1bh1k",
+        "timestampSeconds": 1647,
+        "videoTitle": "TACO again | 27 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-27",
+        "url": "https://www.youtube.com/watch?v=oXZRlT1bh1k&t=1647s"
+      },
+      {
+        "videoId": "oXZRlT1bh1k",
+        "timestampSeconds": 1660,
+        "videoTitle": "TACO again | 27 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-27",
+        "url": "https://www.youtube.com/watch?v=oXZRlT1bh1k&t=1660s"
+      },
+      {
+        "videoId": "oXZRlT1bh1k",
+        "timestampSeconds": 4106,
+        "videoTitle": "TACO again | 27 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-27",
+        "url": "https://www.youtube.com/watch?v=oXZRlT1bh1k&t=4106s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "Not clear whether he took it.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-07-27-MARA-short-example",
+    "ticker": "MARA",
+    "market": "US",
+    "direction": "short",
+    "status": "reviewed",
+    "trader": "example",
+    "entryDate": "2026-07-27",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "5-minute breakdown below the low of day",
+    "thesis": "He calls MARA a really good short on the 16-minute chart, with the daily and intraday both looking good. His own short was a little early and stopped out on 23 Jul.",
+    "outcome": "unknown",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "oXZRlT1bh1k",
+        "timestampSeconds": 2481,
+        "videoTitle": "TACO again | 27 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-27",
+        "url": "https://www.youtube.com/watch?v=oXZRlT1bh1k&t=2481s"
+      },
+      {
+        "videoId": "oXZRlT1bh1k",
+        "timestampSeconds": 2523,
+        "videoTitle": "TACO again | 27 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-27",
+        "url": "https://www.youtube.com/watch?v=oXZRlT1bh1k&t=2523s"
+      },
+      {
+        "videoId": "oXZRlT1bh1k",
+        "timestampSeconds": 2545,
+        "videoTitle": "TACO again | 27 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-27",
+        "url": "https://www.youtube.com/watch?v=oXZRlT1bh1k&t=2545s"
+      },
+      {
+        "videoId": "oXZRlT1bh1k",
+        "timestampSeconds": 2565,
+        "videoTitle": "TACO again | 27 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-27",
+        "url": "https://www.youtube.com/watch?v=oXZRlT1bh1k&t=2565s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-07-27-MSTR-short",
+    "ticker": "MSTR",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-07-27",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-07-27",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Short as crypto stayed weak",
+    "thesis": "Most altcoins still looked bad, so he considered shorting MSTR.",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "fGPCqWLQ-Qk",
+        "timestampSeconds": 202,
+        "videoTitle": "Locking in profits | 28 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-28",
+        "url": "https://www.youtube.com/watch?v=fGPCqWLQ-Qk&t=202s"
+      },
+      {
+        "videoId": "fGPCqWLQ-Qk",
+        "timestampSeconds": 863,
+        "videoTitle": "Locking in profits | 28 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-28",
+        "url": "https://www.youtube.com/watch?v=fGPCqWLQ-Qk&t=863s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "Stopped out on 27 Jul; he says that day didn't offer a tight-stop entry.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-07-28-MSTR-short-2",
+    "ticker": "MSTR",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-07-28",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Short a bounce into the declining EMAs",
+    "thesis": "Crypto still looked very weak; he'd short any bounce in Bitcoin into the declining 9, 21 or 50 EMA. He lowered his stop into the high of the day's gap down.",
+    "outcome": "unknown",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "fGPCqWLQ-Qk",
+        "timestampSeconds": 2549,
+        "videoTitle": "Locking in profits | 28 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-28",
+        "url": "https://www.youtube.com/watch?v=fGPCqWLQ-Qk&t=2549s"
+      },
+      {
+        "videoId": "fGPCqWLQ-Qk",
+        "timestampSeconds": 2569,
+        "videoTitle": "Locking in profits | 28 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-28",
+        "url": "https://www.youtube.com/watch?v=fGPCqWLQ-Qk&t=2569s"
+      },
+      {
+        "videoId": "fGPCqWLQ-Qk",
+        "timestampSeconds": 6359,
+        "videoTitle": "Locking in profits | 28 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-28",
+        "url": "https://www.youtube.com/watch?v=fGPCqWLQ-Qk&t=6359s"
+      },
+      {
+        "videoId": "fGPCqWLQ-Qk",
+        "timestampSeconds": 6380,
+        "videoTitle": "Locking in profits | 28 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-28",
+        "url": "https://www.youtube.com/watch?v=fGPCqWLQ-Qk&t=6380s"
+      },
+      {
+        "videoId": "fGPCqWLQ-Qk",
+        "timestampSeconds": 6935,
+        "videoTitle": "Locking in profits | 28 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-28",
+        "url": "https://www.youtube.com/watch?v=fGPCqWLQ-Qk&t=6935s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "He expected MSTR to stop him out late in the session and planned to close another short with it.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-07-UNKNOWN-short",
+    "ticker": "UNKNOWN",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": null,
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": null,
+    "thesis": "A short he planned to close along with MSTR on 28 Jul.",
+    "outcome": "unknown",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "fGPCqWLQ-Qk",
+        "timestampSeconds": 5022,
+        "videoTitle": "Locking in profits | 28 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-28",
+        "url": "https://www.youtube.com/watch?v=fGPCqWLQ-Qk&t=5022s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "https://www.youtube.com/watch?v=fGPCqWLQ-Qk&t=5022s, 1:23:42: 'I think I'm going to close my short on DS as well' unclear.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-07-WULF-short",
+    "ticker": "WULF",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": null,
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-07-28",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Covered into weakness"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Pullback short",
+    "thesis": "A WULF short covered on 28 Jul.",
+    "outcome": "unknown",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "fGPCqWLQ-Qk",
+        "timestampSeconds": 2341,
+        "videoTitle": "Locking in profits | 28 Jul 2026",
+        "videoType": "stream",
+        "date": "2026-07-28",
+        "url": "https://www.youtube.com/watch?v=fGPCqWLQ-Qk&t=2341s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "Inferred from his example that if WULF sets up for the next pullback short, the entry will be above where he covered that day. https://www.youtube.com/watch?v=fGPCqWLQ-Qk&t=2341s, 0:39:01: 'if Wolf is setting up for the next pullback short again, it's probably going to be above ... the point that I'm covering today' unclear.",
     "priceCheck": null
   }
 ]
