@@ -17,6 +17,21 @@ def save(p, data):
     p.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n")
 
 
+def unclear_notes(items):
+    out = []
+    for u in items:
+        sec = u["timestampSeconds"]
+        ts = f"{sec // 3600}:{sec % 3600 // 60:02d}:{sec % 60:02d}"
+        url = f"https://www.youtube.com/watch?v={u['videoId']}&t={sec}s"
+        out.append(f"{url}, {ts}: '{u['said']}' unclear.")
+    return " ".join(out)
+
+
+def add_note(t, text):
+    if text:
+        t["notes"] = ((t.get("notes") or "") + " " + text).strip()
+
+
 def apply(ops_path):
     ops = json.loads(Path(ops_path).read_text())
     trades = load(TRADES, [])
@@ -27,6 +42,7 @@ def apply(ops_path):
         t.setdefault("exits", [])
         t.setdefault("trader", "Martin Luk")
         t.setdefault("market", "US")
+        add_note(t, unclear_notes(t.pop("unclear", [])))
         trades.append(t)
         by_id[t["id"]] = t
     for u in ops.get("update", []):
@@ -36,8 +52,8 @@ def apply(ops_path):
         t.update(u.get("set", {}))
         t["sources"] = t.get("sources", []) + u.get("addSources", [])
         t["exits"] = (t.get("exits") or []) + u.get("addExits", [])
-        if u.get("appendNotes"):
-            t["notes"] = ((t.get("notes") or "") + " " + u["appendNotes"]).strip()
+        add_note(t, u.get("appendNotes"))
+        add_note(t, unclear_notes(u.get("unclear", [])))
     save(TRADES, trades)
     log = load(LOG, {})
     for vid in ops.get("videos", []):
