@@ -1,0 +1,61 @@
+---
+import Base from "../layouts/Base.astro";
+import { trades } from "../lib/data";
+import rawVideos from "../../data/videos.json";
+import "../styles/pages.css";
+const vids = rawVideos as unknown as { transcriptSource: string }[];
+const read = vids.filter((v) => v.transcriptSource !== "none").length;
+---
+<Base title="Blotter · method" page="method">
+  <section class="wrap page method">
+    <h1>Method</h1>
+    <p class="notice">
+      Blotter is an unofficial fan archive. It isn't made, checked or endorsed by Martin Luk.
+      Nothing here is financial advice, and the trades are a reading of what he said on stream, which can be wrong or incomplete.
+      For the real thing, watch the streams on <a href="https://www.youtube.com/@martinlukkt">youtube.com/@martinlukkt</a>.
+    </p>
+
+    <h2>Where the rows come from</h2>
+    <p>
+      Every row comes from something he said on a stream: a trade he took, one he planned, or a chart he walked through as an example.
+      {read} of {vids.length} videos have been read so far, from their YouTube captions. The rest have no usable captions and will be added once they're transcribed.
+      There are {trades.length} rows in total.
+    </p>
+    <p>
+      Each row links back to the moments in the video where he talks about it. When he mentions the same trade on several days, those mentions are merged into one row.
+      Each attempt is its own row, so a stop-out followed by a re-entry the same day shows up twice.
+    </p>
+
+    <h2>Status and outcome</h2>
+    <ul>
+      <li><code>taken</code> means he says he was in the trade. <code>planned</code> is a setup he said he'd take if it triggered. <code>reviewed</code> is a chart he used as an example, marked as an example in the log.</li>
+      <li>An outcome counts as stated only when he says how it ended. A stop-out counts as a stated loss. Covering or selling into strength without a result stays <code>unknown</code>.</li>
+      <li>The win rate on the stats page uses stated outcomes only. He names stop-outs far more often than wins, so that rate runs low, and the stats page says so next to the number.</li>
+    </ul>
+
+    <h2>Confidence</h2>
+    <ul>
+      <li><code>stated</code>: he gives the ticker, side and how he entered.</li>
+      <li><code>partial</code>: the trade is clear but some details are missing.</li>
+      <li><code>inferred</code>: the ticker or the trade itself is pieced together, often because the auto-captions garbled a name. These rows say what was heard and link to the moment.</li>
+    </ul>
+    <p>Where he never says a ticker clearly, the row shows "unclear" and the notes quote what the captions heard, with a link to the timestamp so you can listen yourself.</p>
+
+    <h2>Instruments</h2>
+    <ul>
+      <li>Inverse ETFs such as SQQQ, SOXS, DUST, SNDQ and UVXY are recorded as longs. The notes say what the position was betting against.</li>
+      <li>When he says "the semi ETF" without naming one, shorts are recorded as SOXL, his usual choice, except where the stream title names SOXX.</li>
+      <li>Gold and silver positions with no instrument named use GLD and SLV. SpaceX trades as SPCX.</li>
+    </ul>
+
+    <h2>Prices and dates</h2>
+    <p>
+      Entry and exit prices appear only when he says them, and each one is checked against that day's high and low.
+      Relative dates like "yesterday" are worked out from the stream date. Charts are daily bars from Yahoo Finance, with entries and exits marked by date.
+      Some of his prices are from before a stock split, so they don't match the chart's scale; those aren't drawn.
+    </p>
+
+    <h2>Keyboard</h2>
+    <p><kbd>/</kbd> search, <kbd>j</kbd> and <kbd>k</kbd> move through the log, <kbd>Enter</kbd> opens a trade, <kbd>Esc</kbd> goes back. On a trade page, <kbd>j</kbd> and <kbd>k</kbd> step to older and newer trades.</p>
+  </section>
+</Base>

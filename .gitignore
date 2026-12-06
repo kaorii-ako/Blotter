@@ -1,0 +1,8 @@
+.secrets/
+data/.cache/
+node_modules/
+dist/
+.astro/
+__pycache__/
+*.pyc
+.venv/

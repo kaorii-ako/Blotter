@@ -1,0 +1,108 @@
+---
+import Base from "../layouts/Base.astro";
+import { periods, sortDate, stats, trades, ytUrl } from "../lib/data";
+import "../styles/pages.css";
+const base = import.meta.env.BASE_URL;
+const o = stats.overall;
+const pct = (x: number | null) => (x == null ? "n/a" : `${(x * 100).toFixed(1)}%`);
+const taken = trades.filter((t) => t.status === "taken");
+const outcomeOrder = ["win", "loss", "scratch", "open", "unknown"];
+const tot = taken.length;
+const tone: Record<string, string> = { win: "var(--win)", loss: "var(--loss)", scratch: "var(--muted)", open: "var(--brass-dim)", unknown: "var(--line-strong)" };
+
+const counts = new Map<string, number>();
+for (const t of taken) { const d = t.entryDate; if (d) counts.set(d, (counts.get(d) ?? 0) + 1); }
+const days = [...counts.keys()].sort();
+const start = new Date(days[0]); start.setDate(start.getDate() - start.getDay());
+const end = new Date(days[days.length - 1]);
+const cells: { x: number; y: number; d: string; n: number }[] = [];
+const months: { x: number; label: string }[] = [];
+for (let d = new Date(start), i = 0; d <= end; d.setDate(d.getDate() + 1), i++) {
+  const iso = d.toISOString().slice(0, 10);
+  const x = Math.floor(i / 7), y = d.getDay();
+  cells.push({ x, y, d: iso, n: counts.get(iso) ?? 0 });
+  if (d.getDate() === 1) months.push({ x, label: d.toLocaleString("en", { month: "short" }) + (d.getMonth() === 0 ? ` ${d.getFullYear()}` : "") });
+}
+const max = Math.max(...counts.values());
+const S = 13, G = 3, W = (Math.max(...cells.map((c) => c.x)) + 1) * (S + G) + 30, H = 7 * (S + G) + 22;
+const fill = (n: number) => n === 0 ? "var(--panel)" : `color-mix(in srgb, var(--brass) ${Math.round(25 + 75 * (n / max))}%, var(--panel))`;
+const monthsRows = Object.entries(stats.byMonth).filter(([k]) => k !== "undated");
+const takenByMonth = new Map<string, number>();
+for (const t of taken) { const m = sortDate(t).slice(0, 7); takenByMonth.set(m, (takenByMonth.get(m) ?? 0) + 1); }
+const tickers = Object.entries(stats.byTicker).sort((a, b) => b[1].trades - a[1].trades).slice(0, 16);
+const fmtP = (p: string) => p;
+---
+<Base title="Blotter · stats" page="stats">
+  <section class="wrap page">
+    <h1>Stats</h1>
+    <p class="lede">Counts come from taken trades where he says the result himself. Everything else stays out of the win rate.</p>
+
+    <div class="figs">
+      <div class="fig"><div class="v">{o.trades}</div><div class="k">stated results</div></div>
+      <div class="fig"><div class="v win">{o.wins}</div><div class="k">wins</div></div>
+      <div class="fig"><div class="v loss">{o.losses}</div><div class="k">losses</div></div>
+      <div class="fig"><div class="v">{o.scratches}</div><div class="k">scratches</div></div>
+      <div class="fig"><div class="v">{pct(o.winRate)}</div><div class="k">stated win rate</div></div>
+    </div>
+    <p class="caveat">{stats.caveat}</p>
+
+    <h2>All {tot} taken trades by outcome</h2>
+    <div class="bar">{outcomeOrder.map((k) => <span style={`width:${(100 * (stats.takenByOutcome[k] ?? 0)) / tot}%;background:${tone[k]}`} title={`${k} ${stats.takenByOutcome[k] ?? 0}`} />)}</div>
+    <div class="legend">{outcomeOrder.map((k) => <span><i style={`background:${tone[k]}`} />{k} {stats.takenByOutcome[k] ?? 0}</span>)}</div>
+
+    <h2>Entries per day</h2>
+    <div class="heat">
+      <svg width={W} height={H} role="img" aria-label="Calendar of taken trades by entry date">
+        {months.map((m) => <text x={30 + m.x * (S + G)} y="10">{m.label}</text>)}
+        {["Mon", "Wed", "Fri"].map((l, i) => <text x="0" y={22 + (1 + i * 2) * (S + G) + 10}>{l}</text>)}
+        {cells.map((c) => (
+          <a href={c.n ? `${base}?q=${c.d}` : undefined}>
+            <rect x={30 + c.x * (S + G)} y={22 + c.y * (S + G)} width={S} height={S} rx="1" fill={fill(c.n)} stroke="var(--line)" stroke-width="0.5"><title>{c.d}: {c.n} {c.n === 1 ? "entry" : "entries"}</title></rect>
+          </a>
+        ))}
+      </svg>
+    </div>
+    <p class="legend" style="margin-top:8px">Trades with no entry date ({taken.filter((t) => !t.entryDate).length}) aren't shown. Darker brass means more entries, up to {max} in a day.</p>
+
+    <div class="two">
+      <div>
+        <h2>By month</h2>
+        <table class="plain">
+          <thead><tr><th>Month</th><th class="r">Taken</th><th class="r">Stated</th><th class="r">W</th><th class="r">L</th><th class="r">Win rate</th></tr></thead>
+          <tbody>{monthsRows.map(([m, s]) => (
+            <tr><td>{m}</td><td class="r">{takenByMonth.get(m) ?? 0}</td><td class="r">{s.trades}</td><td class="r win">{s.wins}</td><td class="r loss">{s.losses}</td><td class="r">{pct(s.winRate)}</td></tr>
+          ))}</tbody>
+        </table>
+      </div>
+      <div>
+        <h2>By side</h2>
+        <table class="plain">
+          <thead><tr><th>Side</th><th class="r">Stated</th><th class="r">W</th><th class="r">L</th><th class="r">Win rate</th></tr></thead>
+          <tbody>{Object.entries(stats.byDirection).map(([k, s]) => (
+            <tr><td>{k}</td><td class="r">{s.trades}</td><td class="r win">{s.wins}</td><td class="r loss">{s.losses}</td><td class="r">{pct(s.winRate)}</td></tr>
+          ))}</tbody>
+        </table>
+        <h2>Most traded, 3+ stated results</h2>
+        <table class="plain">
+          <thead><tr><th>Ticker</th><th class="r">Stated</th><th class="r">W</th><th class="r">L</th></tr></thead>
+          <tbody>{tickers.map(([k, s]) => (
+            <tr><td><a href={`${base}?q=${k}`}>{k}</a></td><td class="r">{s.trades}</td><td class="r win">{s.wins}</td><td class="r loss">{s.losses}</td></tr>
+          ))}</tbody>
+        </table>
+      </div>
+    </div>
+
+    <h2>What he said about whole periods</h2>
+    <table class="plain">
+      <thead><tr><th>Period</th><th class="r">Trades</th><th class="r">W</th><th class="r">L</th><th class="r">Max DD</th><th class="r">Return</th><th>Statement</th><th>Source</th></tr></thead>
+      <tbody>{[...periods].sort((a, b) => a.period.localeCompare(b.period)).map((p) => (
+        <tr>
+          <td>{fmtP(p.period)}</td><td class="r">{p.trades ?? ""}</td><td class="r">{p.winners ?? ""}</td><td class="r">{p.losers ?? ""}</td>
+          <td class="r">{p.maxDrawdownPercent != null ? `${p.maxDrawdownPercent}%` : ""}</td><td class="r">{p.returnPercent != null ? `${p.returnPercent}%` : ""}</td>
+          <td class="prose">{p.statement}</td>
+          <td>{p.sources.slice(0, 1).map((s) => <a href={ytUrl(s.videoId, s.timestampSeconds)} target="_blank" rel="noreferrer">watch</a>)}</td>
+        </tr>
+      ))}</tbody>
+    </table>
+  </section>
+</Base>

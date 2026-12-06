@@ -1,0 +1,26 @@
+---
+import Base from "../layouts/Base.astro";
+import TradeLog from "../components/TradeLog.tsx";
+import { ordered, toRow, trades } from "../lib/data";
+import "../styles/log.css";
+import rawVideos from "../../data/videos.json";
+const videoTitles = Object.fromEntries((rawVideos as { id: string; title: string }[]).map((v) => [v.id, v.title]));
+const rows = ordered.map(toRow);
+const base = import.meta.env.BASE_URL;
+const by = (s: string) => trades.filter((t) => t.status === s).length;
+const vids = new Set(trades.flatMap((t) => t.sources.map((s) => s.videoId))).size;
+const first = ordered.at(-1)?.sources[0]?.date ?? "";
+const last = ordered[0]?.sources[0]?.date ?? "";
+---
+<Base title="Blotter · trade log" page="log">
+  <Fragment slot="keys"><kbd>/</kbd> search <kbd>j</kbd><kbd>k</kbd> move <kbd>↵</kbd> open <kbd>esc</kbd> back</Fragment>
+  <section class="wrap head">
+    <h1>Trade log</h1>
+    <p class="mono muted">
+      {`${trades.length} rows from ${vids} videos, ${first} to ${last}. ${by("taken")} taken, ${by("planned")} planned, ${by("reviewed")} reviewed.`}
+    </p>
+  </section>
+  <section class="wrap">
+    <TradeLog client:load rows={rows} base={base} videoTitles={videoTitles} />
+  </section>
+</Base>
