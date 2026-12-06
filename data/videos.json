@@ -3,17 +3,27 @@
     "id": "z_IxO8qskgs",
     "title": "Short updates | 12 Oct 2026",
     "type": "stream",
-    "uploadDate": null,
+    "uploadDate": "2026-10-12",
     "duration": 6314,
-    "url": "https://www.youtube.com/watch?v=z_IxO8qskgs"
+    "url": "https://www.youtube.com/watch?v=z_IxO8qskgs",
+    "liveStatus": "was_live",
+    "transcript": "data/transcripts/z_IxO8qskgs.txt",
+    "transcriptSource": "auto",
+    "transcriptLang": "en-orig",
+    "transcriptSegments": 177
   },
   {
     "id": "z73SOenHQQA",
     "title": "Lockout rally again | 4 Aug 2026",
     "type": "stream",
-    "uploadDate": null,
-    "duration": 7473,
-    "url": "https://www.youtube.com/watch?v=z73SOenHQQA"
+    "uploadDate": "2026-08-04",
+    "duration": 7472,
+    "url": "https://www.youtube.com/watch?v=z73SOenHQQA",
+    "liveStatus": "was_live",
+    "transcript": "data/transcripts/z73SOenHQQA.txt",
+    "transcriptSource": "auto",
+    "transcriptLang": "en-orig",
+    "transcriptSegments": 175
   },
   {
     "id": "yvaMXQfOEWI",
