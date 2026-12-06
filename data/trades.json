@@ -915,6 +915,40 @@
     "priceCheck": null
   },
   {
+    "id": "2026-04-20-CRCL-long-example",
+    "ticker": "CRCL",
+    "market": "US",
+    "direction": "long",
+    "status": "reviewed",
+    "trader": "example",
+    "entryDate": "2026-04-20",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Pullback buy into a gap fill",
+    "thesis": "He calls it a really good pullback entry: it dipped slightly below the gap, filled it and reclaimed, near the 21 EMA and the hourly 150 EMA. The unfilled gap and the old swing high acted as support.",
+    "outcome": "unknown",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "px4qapfqQ9E",
+        "timestampSeconds": 500,
+        "videoTitle": "CAR absolute cinema | 21 Apr 2026",
+        "videoType": "stream",
+        "date": "2026-04-21",
+        "url": "https://www.youtube.com/watch?v=px4qapfqQ9E&t=500s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "Setup he pointed out, not a trade he says he took.",
+    "priceCheck": null
+  },
+  {
     "id": "2026-04-20-NET-long",
     "ticker": "NET",
     "market": "US",
@@ -946,6 +980,74 @@
     ],
     "confidence": "inferred",
     "notes": "Captions say 'Net'; read as NET (Cloudflare). The same sentence mentions a second entry at the hourly 50 EMA ('call with'), ticker unresolved and not recorded.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-04-20-ONDS-long-example",
+    "ticker": "ONDS",
+    "market": "US",
+    "direction": "long",
+    "status": "reviewed",
+    "trader": "example",
+    "entryDate": "2026-04-20",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Hourly pullback to the 50 and 150 EMA",
+    "thesis": "A great pullback entry right at the hourly 50 and 150 EMA. The weekly was barely breaking out of the prior week's high with the 9 and 21 EMA close together after a months-long base; the daily slightly undercut the 21 EMA.",
+    "outcome": "unknown",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "px4qapfqQ9E",
+        "timestampSeconds": 561,
+        "videoTitle": "CAR absolute cinema | 21 Apr 2026",
+        "videoType": "stream",
+        "date": "2026-04-21",
+        "url": "https://www.youtube.com/watch?v=px4qapfqQ9E&t=561s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "Captions spell it 'O N D S'. Setup he pointed out, not a trade he says he took.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-04-20-UNKNOWN-long-example",
+    "ticker": null,
+    "market": "US",
+    "direction": "long",
+    "status": "reviewed",
+    "trader": "example",
+    "entryDate": "2026-04-20",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Pullback to a prior gap level and the 50 EMA",
+    "thesis": "Another entry he calls wonderful: price came back to the low of an earlier gap-up, at the 50 EMA.",
+    "outcome": "unknown",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "px4qapfqQ9E",
+        "timestampSeconds": 648,
+        "videoTitle": "CAR absolute cinema | 21 Apr 2026",
+        "videoType": "stream",
+        "date": "2026-04-21",
+        "url": "https://www.youtube.com/watch?v=px4qapfqQ9E&t=648s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "Ticker unresolved: captions say 'FTS device'.",
     "priceCheck": null
   },
   {
