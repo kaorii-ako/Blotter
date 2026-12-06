@@ -29,6 +29,7 @@ Phase 1, collecting sources. Blocked: with cookies the bot check passes, but You
 ## Rerun the pipeline
 
 ```
+python3 -m venv .venv && source .venv/bin/activate
 pip install -r scripts/requirements.txt
 python scripts/update.py                     # list channel, fetch anything new
 python scripts/update.py --limit 5           # try a few first
