@@ -4,7 +4,7 @@ Unofficial archive of every trade Martin Luk takes, plans or reviews on YouTube 
 
 ## Current phase
 
-Phase 1, collecting sources. Blocked: with cookies the bot check passes, but YouTube's subtitle endpoint (api/timedtext) answers this cloud IP with HTTP 429, and the watch page gets redirected to www.google.com (likely Google's IP block page).
+Phase 1, collecting sources. Full fetch running.
 
 ## Decisions (Phase 0)
 
@@ -18,13 +18,12 @@ Phase 1, collecting sources. Blocked: with cookies the bot check passes, but You
 ## Done
 
 - Channel listing works: 114 streams, 2 uploads, no Shorts tab.
-- scripts/fetch_videos.py: lists tabs, fetches metadata and English subtitles per video, converts VTT to data/transcripts/<id>.txt, caches progress in data/videos.json.
+- scripts/fetch_videos.py: lists tabs, then per video makes two yt-dlp passes: metadata first, then one caption track. It takes manual English subs if present, else the original English auto-captions (`en-orig`). The plain `en` auto track is usually a machine translation, and YouTube's translation endpoint answers with HTTP 429, so it is never requested. The method comes from bradautomates/claude-video. VTT is converted to data/transcripts/<id>.txt, and progress is cached in data/videos.json.
 - scripts/vtt_to_text.py: merges rolling auto-caption lines and groups them into 20-second timestamped segments.
 
 ## Open questions
 
-- Cookies are at .secrets/cookies.txt (gitignored, this container only).
-- Subtitle downloads get 429 from the cloud IP. Options: run scripts/update.py on a home connection, or retry here later.
+- Cookies are at .secrets/cookies.txt (gitignored, this container only). Fetching worked with them; untested without.
 
 ## Rerun the pipeline
 

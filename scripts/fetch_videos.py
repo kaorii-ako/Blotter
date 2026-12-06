@@ -60,16 +60,17 @@ def iso_date(yyyymmdd):
     return f"{yyyymmdd[:4]}-{yyyymmdd[4:6]}-{yyyymmdd[6:]}"
 
 
-def pick_vtt(video_id):
-    candidates = sorted(VTT_DIR.glob(f"{video_id}.*.vtt"))
-    if not candidates:
-        return None, None
-    by_lang = {p.name[len(video_id) + 1:-4]: p for p in candidates}
+def choose_track(info):
+    manual = info.get("subtitles") or {}
+    auto = info.get("automatic_captions") or {}
     for lang in ("en", "en-US", "en-GB"):
-        if lang in by_lang:
-            return by_lang[lang], lang
-    lang, path = next(iter(by_lang.items()))
-    return path, lang
+        if lang in manual:
+            return "manual", lang
+    if "en-orig" in auto:
+        return "auto", "en-orig"
+    if "en" in auto and not any("tlang=" in (f.get("url") or "") for f in auto["en"]):
+        return "auto", "en"
+    return None, None
 
 
 def fetch_one(video, cookies):
@@ -77,23 +78,19 @@ def fetch_one(video, cookies):
     tmp = CACHE / "tmp"
     tmp.mkdir(parents=True, exist_ok=True)
     VTT_DIR.mkdir(parents=True, exist_ok=True)
-    cmd = ytdlp_base(cookies) + [
-        "--skip-download", "--ignore-no-formats-error", "--write-subs", "--write-auto-subs",
-        "--sub-langs", "en", "--sub-format", "vtt",
+    info_path = tmp / f"{vid}.info.json"
+    res = subprocess.run(ytdlp_base(cookies) + [
+        "--skip-download", "--ignore-no-formats-error",
+        "--no-write-subs", "--no-write-auto-subs",
         "--write-info-json", "--no-write-playlist-metafiles",
-        "-o", f"subtitle:{VTT_DIR}/%(id)s.%(ext)s",
         "-o", f"infojson:{tmp}/%(id)s.%(ext)s",
         f"https://www.youtube.com/watch?v={vid}",
-    ]
-    res = subprocess.run(cmd, capture_output=True, text=True)
-    info_path = tmp / f"{vid}.info.json"
+    ], capture_output=True, text=True)
     if res.returncode != 0 or not info_path.exists():
         err = res.stderr.strip().splitlines()
         video["fetchError"] = err[-1] if err else "unknown error"
         return False
     info = json.loads(info_path.read_text())
-    info_path.unlink()
-    manual = "en" in (info.get("subtitles") or {})
     video.update({
         "title": info.get("title") or video["title"],
         "uploadDate": iso_date(info.get("release_date") or info.get("upload_date")),
@@ -102,16 +99,35 @@ def fetch_one(video, cookies):
     })
     if info.get("live_status") in ("was_live", "is_live", "post_live"):
         video["type"] = "stream"
-    video.pop("fetchError", None)
-    vtt, lang = pick_vtt(vid)
-    if vtt is None:
-        video["transcript"] = None
-        video["transcriptSource"] = "none"
+
+    source, lang = choose_track(info)
+    if source is None:
+        info_path.unlink()
+        video.pop("fetchError", None)
+        video.update({"transcript": None, "transcriptSource": "none", "transcriptLang": None})
         return True
+
+    res = subprocess.run(ytdlp_base(cookies) + [
+        "--load-info-json", str(info_path),
+        "--skip-download", "--ignore-no-formats-error",
+        "--write-subs" if source == "manual" else "--write-auto-subs",
+        "--sub-langs", f"-all,^{lang}$", "--sub-format", "vtt",
+        "-o", f"subtitle:{VTT_DIR}/%(id)s.%(ext)s",
+    ], capture_output=True, text=True)
+    info_path.unlink()
+    vtt = VTT_DIR / f"{vid}.{lang}.vtt"
+    if res.returncode != 0 or not vtt.exists():
+        err = res.stderr.strip().splitlines()
+        video["fetchError"] = err[-1] if err else "subtitle file missing"
+        return False
+    video.pop("fetchError", None)
     lines = convert(vtt, TRANSCRIPTS / f"{vid}.txt")
-    video["transcript"] = f"data/transcripts/{vid}.txt"
-    video["transcriptSource"] = "manual" if manual else "auto"
-    video["transcriptSegments"] = lines
+    video.update({
+        "transcript": f"data/transcripts/{vid}.txt",
+        "transcriptSource": source,
+        "transcriptLang": lang,
+        "transcriptSegments": lines,
+    })
     return True
 
 
