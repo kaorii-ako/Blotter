@@ -20327,5 +20327,5058 @@
     "confidence": "inferred",
     "notes": "Inferred from his example that if WULF sets up for the next pullback short, the entry will be above where he covered that day. https://www.youtube.com/watch?v=fGPCqWLQ-Qk&t=2341s, 0:39:01: 'if Wolf is setting up for the next pullback short again, it's probably going to be above ... the point that I'm covering today' unclear.",
     "priceCheck": null
+  },
+  {
+    "id": "2026-07-29-CRWD-long",
+    "ticker": "CRWD",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-07-29",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Pullback entry on stream",
+    "thesis": "Cybersecurity names were stronger than other software. It held near his stop on Thursday, then went back above the daily 9 and 21 EMA; he liked last week's undercut and rally of the weekly 9 EMA.",
+    "outcome": "open",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "Flrm2Y_qB_M",
+        "timestampSeconds": 378,
+        "videoTitle": "Don’t buy family size chips | 3 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-03",
+        "url": "https://www.youtube.com/watch?v=Flrm2Y_qB_M&t=378s"
+      },
+      {
+        "videoId": "Flrm2Y_qB_M",
+        "timestampSeconds": 398,
+        "videoTitle": "Don’t buy family size chips | 3 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-03",
+        "url": "https://www.youtube.com/watch?v=Flrm2Y_qB_M&t=398s"
+      },
+      {
+        "videoId": "Flrm2Y_qB_M",
+        "timestampSeconds": 422,
+        "videoTitle": "Don’t buy family size chips | 3 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-03",
+        "url": "https://www.youtube.com/watch?v=Flrm2Y_qB_M&t=422s"
+      },
+      {
+        "videoId": "Flrm2Y_qB_M",
+        "timestampSeconds": 447,
+        "videoTitle": "Don’t buy family size chips | 3 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-03",
+        "url": "https://www.youtube.com/watch?v=Flrm2Y_qB_M&t=447s"
+      },
+      {
+        "videoId": "z73SOenHQQA",
+        "timestampSeconds": 4937,
+        "videoTitle": "Lockout rally again | 4 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-04",
+        "url": "https://www.youtube.com/watch?v=z73SOenHQQA&t=4937s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "He says CRWD was the only one of his 29 Jul longs that survived. 4 Aug: he says he was stopped out several times on semi longs on 29 Jul and only CRWD survived. No new entries on 4 Aug; he wouldn't buy the gap up with SPY at its all-time high.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-07-29-NET-long",
+    "ticker": "NET",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-07-29",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "15-minute reversal off converging EMAs",
+    "thesis": "NET went sideways while QQQ fell intraday, then the 15-minute EMAs converged and held, with a strong 15-minute reversal candle in QQQ and SPY around 12:15.",
+    "outcome": "open",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "Flrm2Y_qB_M",
+        "timestampSeconds": 496,
+        "videoTitle": "Don’t buy family size chips | 3 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-03",
+        "url": "https://www.youtube.com/watch?v=Flrm2Y_qB_M&t=496s"
+      },
+      {
+        "videoId": "Flrm2Y_qB_M",
+        "timestampSeconds": 540,
+        "videoTitle": "Don’t buy family size chips | 3 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-03",
+        "url": "https://www.youtube.com/watch?v=Flrm2Y_qB_M&t=540s"
+      },
+      {
+        "videoId": "Flrm2Y_qB_M",
+        "timestampSeconds": 561,
+        "videoTitle": "Don’t buy family size chips | 3 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-03",
+        "url": "https://www.youtube.com/watch?v=Flrm2Y_qB_M&t=561s"
+      },
+      {
+        "videoId": "Flrm2Y_qB_M",
+        "timestampSeconds": 580,
+        "videoTitle": "Don’t buy family size chips | 3 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-03",
+        "url": "https://www.youtube.com/watch?v=Flrm2Y_qB_M&t=580s"
+      },
+      {
+        "videoId": "Flrm2Y_qB_M",
+        "timestampSeconds": 601,
+        "videoTitle": "Don’t buy family size chips | 3 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-03",
+        "url": "https://www.youtube.com/watch?v=Flrm2Y_qB_M&t=601s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "Entered a few minutes after the 29 Jul stream ended. It nearly stopped him out on Thursday.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-07-29-UNKNOWN-long",
+    "ticker": "UNKNOWN",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-07-29",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-07-29",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Failed"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Intraday mean reversion in semis",
+    "thesis": "Tried several mean reversion trades in semiconductor stocks and the semi ETF while QQQ kept falling.",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "Flrm2Y_qB_M",
+        "timestampSeconds": 517,
+        "videoTitle": "Don’t buy family size chips | 3 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-03",
+        "url": "https://www.youtube.com/watch?v=Flrm2Y_qB_M&t=517s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "He says they all failed. Tickers and count not given; recorded as one row.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-07-30-BNNR-long",
+    "ticker": "BNNR",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-07-30",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-07-31",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "5-minute candle breakout",
+    "thesis": "",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "Flrm2Y_qB_M",
+        "timestampSeconds": 752,
+        "videoTitle": "Don’t buy family size chips | 3 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-03",
+        "url": "https://www.youtube.com/watch?v=Flrm2Y_qB_M&t=752s"
+      },
+      {
+        "videoId": "Flrm2Y_qB_M",
+        "timestampSeconds": 779,
+        "videoTitle": "Don’t buy family size chips | 3 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-03",
+        "url": "https://www.youtube.com/watch?v=Flrm2Y_qB_M&t=779s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "Stopped out the next day for what he called a small loss.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-07-30-FTNT-long",
+    "ticker": "FTNT",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-07-30",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-07-30",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "5-minute breakout on earnings day",
+    "thesis": "First try at FTNT after earnings.",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "Flrm2Y_qB_M",
+        "timestampSeconds": 665,
+        "videoTitle": "Don’t buy family size chips | 3 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-03",
+        "url": "https://www.youtube.com/watch?v=Flrm2Y_qB_M&t=665s"
+      },
+      {
+        "videoId": "Flrm2Y_qB_M",
+        "timestampSeconds": 689,
+        "videoTitle": "Don’t buy family size chips | 3 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-03",
+        "url": "https://www.youtube.com/watch?v=Flrm2Y_qB_M&t=689s"
+      },
+      {
+        "videoId": "Flrm2Y_qB_M",
+        "timestampSeconds": 1004,
+        "videoTitle": "Don’t buy family size chips | 3 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-03",
+        "url": "https://www.youtube.com/watch?v=Flrm2Y_qB_M&t=1004s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "Stopped out. He didn't re-enter that day because the 15-minute chart never made a higher high after the opening fade.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-07-30-PANW-long",
+    "ticker": "PANW",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-07-30",
+    "entryPrice": 317,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "60-minute candle breakout",
+    "thesis": "Bought the breakout of the previous 60-minute candle, stop at the low of that candle, near the 317 area.",
+    "outcome": "open",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "Flrm2Y_qB_M",
+        "timestampSeconds": 601,
+        "videoTitle": "Don’t buy family size chips | 3 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-03",
+        "url": "https://www.youtube.com/watch?v=Flrm2Y_qB_M&t=601s"
+      },
+      {
+        "videoId": "Flrm2Y_qB_M",
+        "timestampSeconds": 622,
+        "videoTitle": "Don’t buy family size chips | 3 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-03",
+        "url": "https://www.youtube.com/watch?v=Flrm2Y_qB_M&t=622s"
+      },
+      {
+        "videoId": "Flrm2Y_qB_M",
+        "timestampSeconds": 643,
+        "videoTitle": "Don’t buy family size chips | 3 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-03",
+        "url": "https://www.youtube.com/watch?v=Flrm2Y_qB_M&t=643s"
+      },
+      {
+        "videoId": "z73SOenHQQA",
+        "timestampSeconds": 5797,
+        "url": "https://www.youtube.com/watch?v=z73SOenHQQA&t=5797s",
+        "videoTitle": "Lockout rally again | 4 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-04"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "It nearly stopped him out and was back above the 9 and 21 EMA by 3 Aug. Ticker heard as 'hand W'; PANW traded 313-326 on 30 Jul, which fits the 317 entry, and on 4 Aug he mentions trading 'pan W' among the cyber leaders. https://www.youtube.com/watch?v=Flrm2Y_qB_M&t=601s, 0:10:01: 'And then I have the hand W two' unclear.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-07-31-FTNT-long-2",
+    "ticker": "FTNT",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-07-31",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "15-minute breakout on a post-earnings pullback",
+    "thesis": "Strong on the 60-minute chart and pulling back after earnings into the daily 9 and 21 EMA and the 60-minute 50 and 150 EMA.",
+    "outcome": "open",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "Flrm2Y_qB_M",
+        "timestampSeconds": 665,
+        "videoTitle": "Don’t buy family size chips | 3 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-03",
+        "url": "https://www.youtube.com/watch?v=Flrm2Y_qB_M&t=665s"
+      },
+      {
+        "videoId": "Flrm2Y_qB_M",
+        "timestampSeconds": 689,
+        "videoTitle": "Don’t buy family size chips | 3 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-03",
+        "url": "https://www.youtube.com/watch?v=Flrm2Y_qB_M&t=689s"
+      },
+      {
+        "videoId": "Flrm2Y_qB_M",
+        "timestampSeconds": 711,
+        "videoTitle": "Don’t buy family size chips | 3 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-03",
+        "url": "https://www.youtube.com/watch?v=Flrm2Y_qB_M&t=711s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-08-05-AAP-long",
+    "ticker": "AAP",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-08-05",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-08-05",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": null,
+    "thesis": "",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "K5bjqj9GBUE",
+        "timestampSeconds": 6031,
+        "videoTitle": "Pushing at the wrong time | 5 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-05",
+        "url": "https://www.youtube.com/watch?v=K5bjqj9GBUE&t=6031s"
+      },
+      {
+        "videoId": "K5bjqj9GBUE",
+        "timestampSeconds": 8443,
+        "videoTitle": "Pushing at the wrong time | 5 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-05",
+        "url": "https://www.youtube.com/watch?v=K5bjqj9GBUE&t=8443s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "He later said the AAP long was probably a bad idea and should have been avoided, then was stopped out by a few cents and ended the stream to avoid tilting. https://www.youtube.com/watch?v=K5bjqj9GBUE&t=8443s, 2:20:43: 'I just got stopped out on AAP by by how much? I mean, just a few cents' unclear.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-08-05-UNKNOWN-long",
+    "ticker": "UNKNOWN",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-08-05",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": null,
+    "thesis": "He felt early; QQQ reaching the 60-minute 9 EMA would have been better timing.",
+    "outcome": "unknown",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "K5bjqj9GBUE",
+        "timestampSeconds": 5474,
+        "videoTitle": "Pushing at the wrong time | 5 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-05",
+        "url": "https://www.youtube.com/watch?v=K5bjqj9GBUE&t=5474s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "Possibly AVAV. https://www.youtube.com/watch?v=K5bjqj9GBUE&t=5474s, 1:31:14: 'Maybe I'm a little bit early on AVAC' unclear.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-08-06-DELL-long",
+    "ticker": "DELL",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-08-06",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Pullback buy",
+    "thesis": "He called it a solid pullback buy.",
+    "outcome": "unknown",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "DZNRjMvhFUw",
+        "timestampSeconds": 2752,
+        "videoTitle": "Don’t worry be happy | 6 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-06",
+        "url": "https://www.youtube.com/watch?v=DZNRjMvhFUw&t=2752s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "Entry date and ticker unclear; he may have meant NTAP, which he discussed just before as a good entry. https://www.youtube.com/watch?v=DZNRjMvhFUw&t=2752s, 0:45:52: 'Dell, because I'm I'm I bought it, and so I I consider it as a as a solid solid um pullback buy' unclear.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-08-HUT-long",
+    "ticker": "HUT",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": null,
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-08-06",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out before 6 Aug"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": null,
+    "thesis": "",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "DZNRjMvhFUw",
+        "timestampSeconds": 287,
+        "videoTitle": "Don’t worry be happy | 6 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-06",
+        "url": "https://www.youtube.com/watch?v=DZNRjMvhFUw&t=287s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "Mentioned on 6 Aug as already stopped out; HUT broke down after.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-08-10-AEHR-long",
+    "ticker": "AEHR",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-08-10",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Half-size limit order",
+    "thesis": "Bought half size on a limit order while already carrying a lot of exposure.",
+    "outcome": "open",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "AntPf0JXhbw",
+        "timestampSeconds": 5344,
+        "videoTitle": "Dot-com bubble charts | 10 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-10",
+        "url": "https://www.youtube.com/watch?v=AntPf0JXhbw&t=5344s"
+      },
+      {
+        "videoId": "AntPf0JXhbw",
+        "timestampSeconds": 5375,
+        "videoTitle": "Dot-com bubble charts | 10 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-10",
+        "url": "https://www.youtube.com/watch?v=AntPf0JXhbw&t=5375s"
+      },
+      {
+        "videoId": "AntPf0JXhbw",
+        "timestampSeconds": 7323,
+        "videoTitle": "Dot-com bubble charts | 10 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-10",
+        "url": "https://www.youtube.com/watch?v=AntPf0JXhbw&t=7323s"
+      },
+      {
+        "videoId": "1fkRKvTZJ8s",
+        "timestampSeconds": 7121,
+        "videoTitle": "Overexposure | 12 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-12",
+        "url": "https://www.youtube.com/watch?v=1fkRKvTZJ8s&t=7121s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "He called his stop placement poor and expected to get stopped, though AEHR was pulling back into the rising 15-minute 9 EMA and he thought he could tighten the stop. On 12 Aug he called AEHR a trade that was working out.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-08-AAOI-long",
+    "ticker": "AAOI",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": null,
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-08-10",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": null,
+    "thesis": "",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "AntPf0JXhbw",
+        "timestampSeconds": 3808,
+        "videoTitle": "Dot-com bubble charts | 10 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-10",
+        "url": "https://www.youtube.com/watch?v=AntPf0JXhbw&t=3808s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "Stopped out on or before 10 Aug; he was looking to re-enter. https://www.youtube.com/watch?v=AntPf0JXhbw&t=3808s, 1:03:28: 'This can start out on the AOI, but I am looking for the re-entry' unclear.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-08-CRCL-long",
+    "ticker": "CRCL",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": null,
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-08-06",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": null,
+    "thesis": "",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "AntPf0JXhbw",
+        "timestampSeconds": 5533,
+        "videoTitle": "Dot-com bubble charts | 10 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-10",
+        "url": "https://www.youtube.com/watch?v=AntPf0JXhbw&t=5533s"
+      },
+      {
+        "videoId": "28slvAelnSc",
+        "timestampSeconds": 4796,
+        "videoTitle": "Missed ONDS | 17 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-17",
+        "url": "https://www.youtube.com/watch?v=28slvAelnSc&t=4796s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "By 10 Aug he was out of CRCL and unsure about re-entering because he already held too many positions. Stopped out on 6 Aug after trying CRCL near the lows.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-08-MSTR-long",
+    "ticker": "MSTR",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": null,
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-08-11",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Lost the daily 9 EMA"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Crypto long",
+    "thesis": "Held while Bitcoin and Ethereum stayed above the daily 9 EMA.",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "AntPf0JXhbw",
+        "timestampSeconds": 3502,
+        "videoTitle": "Dot-com bubble charts | 10 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-10",
+        "url": "https://www.youtube.com/watch?v=AntPf0JXhbw&t=3502s"
+      },
+      {
+        "videoId": "1fkRKvTZJ8s",
+        "timestampSeconds": 498,
+        "videoTitle": "Overexposure | 12 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-12",
+        "url": "https://www.youtube.com/watch?v=1fkRKvTZJ8s&t=498s"
+      },
+      {
+        "videoId": "1fkRKvTZJ8s",
+        "timestampSeconds": 524,
+        "videoTitle": "Overexposure | 12 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-12",
+        "url": "https://www.youtube.com/watch?v=1fkRKvTZJ8s&t=524s"
+      },
+      {
+        "videoId": "72SNbrYCpuA",
+        "timestampSeconds": 1027,
+        "videoTitle": "Reset | 21 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-21",
+        "url": "https://www.youtube.com/watch?v=72SNbrYCpuA&t=1027s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "Sold on 11 Aug once price lost the daily 9 EMA, the level he uses to decide whether to stay in crypto positions. On 21 Aug he said MSTR stopped him out because it was weak.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-08-11-AAOI-long-2",
+    "ticker": "AAOI",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-08-11",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "5-minute breakout after a pullback into the earnings gap",
+    "thesis": "AAOI pulled back into the earnings gap level, had stayed above the rising 9 EMA after the gap up, and was pulling back to the weekly 9 and 21 EMA. He ignored weakness in CRDO and LITE.",
+    "outcome": "open",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "1fkRKvTZJ8s",
+        "timestampSeconds": 5987,
+        "videoTitle": "Overexposure | 12 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-12",
+        "url": "https://www.youtube.com/watch?v=1fkRKvTZJ8s&t=5987s"
+      },
+      {
+        "videoId": "1fkRKvTZJ8s",
+        "timestampSeconds": 6013,
+        "videoTitle": "Overexposure | 12 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-12",
+        "url": "https://www.youtube.com/watch?v=1fkRKvTZJ8s&t=6013s"
+      },
+      {
+        "videoId": "1fkRKvTZJ8s",
+        "timestampSeconds": 6033,
+        "videoTitle": "Overexposure | 12 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-12",
+        "url": "https://www.youtube.com/watch?v=1fkRKvTZJ8s&t=6033s"
+      },
+      {
+        "videoId": "1fkRKvTZJ8s",
+        "timestampSeconds": 6062,
+        "videoTitle": "Overexposure | 12 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-12",
+        "url": "https://www.youtube.com/watch?v=1fkRKvTZJ8s&t=6062s"
+      },
+      {
+        "videoId": "1fkRKvTZJ8s",
+        "timestampSeconds": 6084,
+        "videoTitle": "Overexposure | 12 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-12",
+        "url": "https://www.youtube.com/watch?v=1fkRKvTZJ8s&t=6084s"
+      },
+      {
+        "videoId": "1fkRKvTZJ8s",
+        "timestampSeconds": 6105,
+        "videoTitle": "Overexposure | 12 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-12",
+        "url": "https://www.youtube.com/watch?v=1fkRKvTZJ8s&t=6105s"
+      },
+      {
+        "videoId": "28slvAelnSc",
+        "timestampSeconds": 4534,
+        "videoTitle": "Missed ONDS | 17 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-17",
+        "url": "https://www.youtube.com/watch?v=28slvAelnSc&t=4534s"
+      },
+      {
+        "videoId": "28slvAelnSc",
+        "timestampSeconds": 4555,
+        "videoTitle": "Missed ONDS | 17 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-17",
+        "url": "https://www.youtube.com/watch?v=28slvAelnSc&t=4555s"
+      },
+      {
+        "videoId": "28slvAelnSc",
+        "timestampSeconds": 4579,
+        "videoTitle": "Missed ONDS | 17 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-17",
+        "url": "https://www.youtube.com/watch?v=28slvAelnSc&t=4579s"
+      },
+      {
+        "videoId": "28slvAelnSc",
+        "timestampSeconds": 4599,
+        "videoTitle": "Missed ONDS | 17 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-17",
+        "url": "https://www.youtube.com/watch?v=28slvAelnSc&t=4599s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "On 17 Aug he said the entry was a 5-minute candle breakout on the second visit to the gap level and the VWAP anchored to 31 Jul, which had held on 6 Aug.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-08-11-AFRM-long",
+    "ticker": "AFRM",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-08-11",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-08-12",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "5-minute candle breakout",
+    "thesis": "Tight stop very close to the daily 9 and 21 EMA.",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "1fkRKvTZJ8s",
+        "timestampSeconds": 5489,
+        "videoTitle": "Overexposure | 12 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-12",
+        "url": "https://www.youtube.com/watch?v=1fkRKvTZJ8s&t=5489s"
+      },
+      {
+        "videoId": "1fkRKvTZJ8s",
+        "timestampSeconds": 5511,
+        "videoTitle": "Overexposure | 12 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-12",
+        "url": "https://www.youtube.com/watch?v=1fkRKvTZJ8s&t=5511s"
+      },
+      {
+        "videoId": "1fkRKvTZJ8s",
+        "timestampSeconds": 5531,
+        "videoTitle": "Overexposure | 12 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-12",
+        "url": "https://www.youtube.com/watch?v=1fkRKvTZJ8s&t=5531s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "Stopped out on 12 Aug. He noted software breakouts had a low success rate that week with IGV extended.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-08-12-SMCI-long",
+    "ticker": "SMCI",
+    "market": "US",
+    "direction": "long",
+    "status": "planned",
+    "trader": "Martin Luk",
+    "entryDate": null,
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Pullback to the 1-minute 9 EMA",
+    "thesis": "Wanted to buy SMCI on a 1-minute 9 EMA pullback but had no buying power left; also wanted MU, INTC or STX.",
+    "outcome": "not-taken",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "1fkRKvTZJ8s",
+        "timestampSeconds": 1224,
+        "videoTitle": "Overexposure | 12 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-12",
+        "url": "https://www.youtube.com/watch?v=1fkRKvTZJ8s&t=1224s"
+      },
+      {
+        "videoId": "1fkRKvTZJ8s",
+        "timestampSeconds": 1490,
+        "videoTitle": "Overexposure | 12 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-12",
+        "url": "https://www.youtube.com/watch?v=1fkRKvTZJ8s&t=1490s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "https://www.youtube.com/watch?v=1fkRKvTZJ8s&t=1490s, 0:24:50: 'I really want to buy the GU and Intel or the Sea Gates' unclear.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-08-BMNR-long",
+    "ticker": "BMNR",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": null,
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-08-11",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Lost the daily 9 EMA"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Crypto long",
+    "thesis": "",
+    "outcome": "unknown",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "1fkRKvTZJ8s",
+        "timestampSeconds": 498,
+        "videoTitle": "Overexposure | 12 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-12",
+        "url": "https://www.youtube.com/watch?v=1fkRKvTZJ8s&t=498s"
+      },
+      {
+        "videoId": "1fkRKvTZJ8s",
+        "timestampSeconds": 524,
+        "videoTitle": "Overexposure | 12 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-12",
+        "url": "https://www.youtube.com/watch?v=1fkRKvTZJ8s&t=524s"
+      },
+      {
+        "videoId": "72SNbrYCpuA",
+        "timestampSeconds": 1027,
+        "videoTitle": "Reset | 21 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-21",
+        "url": "https://www.youtube.com/watch?v=72SNbrYCpuA&t=1027s"
+      },
+      {
+        "videoId": "72SNbrYCpuA",
+        "timestampSeconds": 1051,
+        "videoTitle": "Reset | 21 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-21",
+        "url": "https://www.youtube.com/watch?v=72SNbrYCpuA&t=1051s"
+      },
+      {
+        "videoId": "72SNbrYCpuA",
+        "timestampSeconds": 1072,
+        "videoTitle": "Reset | 21 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-21",
+        "url": "https://www.youtube.com/watch?v=72SNbrYCpuA&t=1072s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "Sold on 11 Aug with MSTR when crypto lost the daily 9 EMA. https://www.youtube.com/watch?v=1fkRKvTZJ8s&t=498s, 0:08:18: 'I sold uh MSTR and uh BMR' unclear. On 21 Aug he said he exited BMNR early; with a low-of-day stop he would still have been in the trade, and he never bought it back.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-08-CRWV-long",
+    "ticker": "CRWV",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": null,
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": null,
+    "thesis": "",
+    "outcome": "open",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "1fkRKvTZJ8s",
+        "timestampSeconds": 1224,
+        "videoTitle": "Overexposure | 12 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-12",
+        "url": "https://www.youtube.com/watch?v=1fkRKvTZJ8s&t=1224s"
+      },
+      {
+        "videoId": "1fkRKvTZJ8s",
+        "timestampSeconds": 1246,
+        "videoTitle": "Overexposure | 12 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-12",
+        "url": "https://www.youtube.com/watch?v=1fkRKvTZJ8s&t=1246s"
+      },
+      {
+        "videoId": "1fkRKvTZJ8s",
+        "timestampSeconds": 1490,
+        "videoTitle": "Overexposure | 12 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-12",
+        "url": "https://www.youtube.com/watch?v=1fkRKvTZJ8s&t=1490s"
+      },
+      {
+        "videoId": "_GDlFxwuZXE",
+        "timestampSeconds": 1368,
+        "videoTitle": "CBRS gap down | 13 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-13",
+        "url": "https://www.youtube.com/watch?v=_GDlFxwuZXE&t=1368s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "Still open on 12 Aug; he was out of buying power and said only a CRWV or SpaceX stop-out would free some up. https://www.youtube.com/watch?v=1fkRKvTZJ8s&t=1224s, 0:20:24: 'Unless I got stopped out from by co uh cool beef or spacics, whatever' unclear. 13 Aug: he expected CRWV to stop him out at the open, then it turned up about 9%.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-08-SPCX-long",
+    "ticker": "SPCX",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": null,
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": null,
+    "thesis": "",
+    "outcome": "open",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "1fkRKvTZJ8s",
+        "timestampSeconds": 1224,
+        "videoTitle": "Overexposure | 12 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-12",
+        "url": "https://www.youtube.com/watch?v=1fkRKvTZJ8s&t=1224s"
+      },
+      {
+        "videoId": "WjAbgRQCHZ8",
+        "timestampSeconds": 6176,
+        "videoTitle": "C game | 25 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-25",
+        "url": "https://www.youtube.com/watch?v=WjAbgRQCHZ8&t=6176s"
+      },
+      {
+        "videoId": "5ACCeRUiR2k",
+        "timestampSeconds": 5797,
+        "videoTitle": "Long softwares short semis | 27 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-27",
+        "url": "https://www.youtube.com/watch?v=5ACCeRUiR2k&t=5797s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "Open on 12 Aug. On 25 Aug he said SPCX could go either way and he might flip short right away if it stopped him out. 27 Aug: he said SPCX looked pretty dangerous.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-08-CBRS-long",
+    "ticker": "CBRS",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": null,
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": null,
+    "thesis": "",
+    "outcome": "open",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "_GDlFxwuZXE",
+        "timestampSeconds": 276,
+        "videoTitle": "CBRS gap down | 13 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-13",
+        "url": "https://www.youtube.com/watch?v=_GDlFxwuZXE&t=276s"
+      },
+      {
+        "videoId": "_GDlFxwuZXE",
+        "timestampSeconds": 297,
+        "videoTitle": "CBRS gap down | 13 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-13",
+        "url": "https://www.youtube.com/watch?v=_GDlFxwuZXE&t=297s"
+      },
+      {
+        "videoId": "_GDlFxwuZXE",
+        "timestampSeconds": 1490,
+        "videoTitle": "CBRS gap down | 13 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-13",
+        "url": "https://www.youtube.com/watch?v=_GDlFxwuZXE&t=1490s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "Held into earnings on 12 Aug; CBRS gapped down 16% on 13 Aug and he planned to decide after the open whether to raise his stop.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-08-17-HPQ-long-2",
+    "ticker": "HPQ",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-08-17",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-08-21",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Exited before the stop during a drawdown"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Re-entry on a pullback to the daily 9 EMA, 15-minute breakout",
+    "thesis": "HPQ showed relative strength through the pullback and bounce. Since its last close below the daily 9 EMA it had held the 9 EMA all the way up, undercutting it and the 60-minute 50 EMA a few times; that day it was back at the same EMAs.",
+    "outcome": "open",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "28slvAelnSc",
+        "timestampSeconds": 5565,
+        "videoTitle": "Missed ONDS | 17 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-17",
+        "url": "https://www.youtube.com/watch?v=28slvAelnSc&t=5565s"
+      },
+      {
+        "videoId": "28slvAelnSc",
+        "timestampSeconds": 5596,
+        "videoTitle": "Missed ONDS | 17 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-17",
+        "url": "https://www.youtube.com/watch?v=28slvAelnSc&t=5596s"
+      },
+      {
+        "videoId": "28slvAelnSc",
+        "timestampSeconds": 5617,
+        "videoTitle": "Missed ONDS | 17 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-17",
+        "url": "https://www.youtube.com/watch?v=28slvAelnSc&t=5617s"
+      },
+      {
+        "videoId": "28slvAelnSc",
+        "timestampSeconds": 5639,
+        "videoTitle": "Missed ONDS | 17 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-17",
+        "url": "https://www.youtube.com/watch?v=28slvAelnSc&t=5639s"
+      },
+      {
+        "videoId": "28slvAelnSc",
+        "timestampSeconds": 5662,
+        "videoTitle": "Missed ONDS | 17 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-17",
+        "url": "https://www.youtube.com/watch?v=28slvAelnSc&t=5662s"
+      },
+      {
+        "videoId": "28slvAelnSc",
+        "timestampSeconds": 5702,
+        "videoTitle": "Missed ONDS | 17 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-17",
+        "url": "https://www.youtube.com/watch?v=28slvAelnSc&t=5702s"
+      },
+      {
+        "videoId": "28slvAelnSc",
+        "timestampSeconds": 5724,
+        "videoTitle": "Missed ONDS | 17 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-17",
+        "url": "https://www.youtube.com/watch?v=28slvAelnSc&t=5724s"
+      },
+      {
+        "videoId": "72SNbrYCpuA",
+        "timestampSeconds": 5235,
+        "videoTitle": "Reset | 21 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-21",
+        "url": "https://www.youtube.com/watch?v=72SNbrYCpuA&t=5235s"
+      },
+      {
+        "videoId": "72SNbrYCpuA",
+        "timestampSeconds": 5255,
+        "videoTitle": "Reset | 21 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-21",
+        "url": "https://www.youtube.com/watch?v=72SNbrYCpuA&t=5255s"
+      },
+      {
+        "videoId": "72SNbrYCpuA",
+        "timestampSeconds": 5279,
+        "videoTitle": "Reset | 21 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-21",
+        "url": "https://www.youtube.com/watch?v=72SNbrYCpuA&t=5279s"
+      }
+    ],
+    "confidence": "stated",
+    "notes": "Got a quarter of the position on the 15-minute breakout with a limit order and the rest on the candle after. 21 Aug: he dropped HPQ before it hit the stop because of semi weakness and his drawdown, which he tries to keep under 20% from the peak.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-08-CRCL-long-2",
+    "ticker": "CRCL",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": null,
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-08-10",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": null,
+    "thesis": "",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "28slvAelnSc",
+        "timestampSeconds": 4796,
+        "videoTitle": "Missed ONDS | 17 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-17",
+        "url": "https://www.youtube.com/watch?v=28slvAelnSc&t=4796s"
+      },
+      {
+        "videoId": "28slvAelnSc",
+        "timestampSeconds": 4818,
+        "videoTitle": "Missed ONDS | 17 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-17",
+        "url": "https://www.youtube.com/watch?v=28slvAelnSc&t=4818s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "He thinks he was stopped out again on 10 Aug but wasn't sure. https://www.youtube.com/watch?v=28slvAelnSc&t=4818s, 1:20:18: 'maybe I've also got stopped out on um on 10th. I'm not sure' unclear.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-08-CRCL-long-3",
+    "ticker": "CRCL",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": null,
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-08-21",
+        "price": null,
+        "sizeFraction": null,
+        "reason": "Peeled some off into the spike"
+      },
+      {
+        "date": "2026-08-28",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Sold the rest"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "5-minute breakout",
+    "thesis": "After stop-outs on 6 and 10 Aug, he liked how CRCL reacted to the rising 9 and 21 EMA on Friday and Monday after its first close above them, and saw a possible new uptrend from the base.",
+    "outcome": "unknown",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "28slvAelnSc",
+        "timestampSeconds": 4818,
+        "videoTitle": "Missed ONDS | 17 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-17",
+        "url": "https://www.youtube.com/watch?v=28slvAelnSc&t=4818s"
+      },
+      {
+        "videoId": "28slvAelnSc",
+        "timestampSeconds": 4840,
+        "videoTitle": "Missed ONDS | 17 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-17",
+        "url": "https://www.youtube.com/watch?v=28slvAelnSc&t=4840s"
+      },
+      {
+        "videoId": "28slvAelnSc",
+        "timestampSeconds": 4860,
+        "videoTitle": "Missed ONDS | 17 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-17",
+        "url": "https://www.youtube.com/watch?v=28slvAelnSc&t=4860s"
+      },
+      {
+        "videoId": "28slvAelnSc",
+        "timestampSeconds": 4881,
+        "videoTitle": "Missed ONDS | 17 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-17",
+        "url": "https://www.youtube.com/watch?v=28slvAelnSc&t=4881s"
+      },
+      {
+        "videoId": "72SNbrYCpuA",
+        "timestampSeconds": 883,
+        "videoTitle": "Reset | 21 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-21",
+        "url": "https://www.youtube.com/watch?v=72SNbrYCpuA&t=883s"
+      },
+      {
+        "videoId": "72SNbrYCpuA",
+        "timestampSeconds": 904,
+        "videoTitle": "Reset | 21 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-21",
+        "url": "https://www.youtube.com/watch?v=72SNbrYCpuA&t=904s"
+      },
+      {
+        "videoId": "72SNbrYCpuA",
+        "timestampSeconds": 930,
+        "videoTitle": "Reset | 21 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-21",
+        "url": "https://www.youtube.com/watch?v=72SNbrYCpuA&t=930s"
+      },
+      {
+        "videoId": "72SNbrYCpuA",
+        "timestampSeconds": 3095,
+        "videoTitle": "Reset | 21 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-21",
+        "url": "https://www.youtube.com/watch?v=72SNbrYCpuA&t=3095s"
+      },
+      {
+        "videoId": "ufN4u_ncWZg",
+        "timestampSeconds": 1704,
+        "videoTitle": "Loading up shorts | 28 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-28",
+        "url": "https://www.youtube.com/watch?v=ufN4u_ncWZg&t=1704s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "A clean 5-minute breakout with a stop around 1.5%. Date not stated, likely 11 Aug. 21 Aug: sold some as Bitcoin and Ethereum reached the weekly 50 EMA after a 30% move off the lows in three days, and while he was in a drawdown. He also weighed closing the rest, expecting weeks of chop after a spike. Sold the rest on 28 Aug.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-08-HPQ-long",
+    "ticker": "HPQ",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": null,
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-08-17",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out before 17 Aug"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": null,
+    "thesis": "",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "28slvAelnSc",
+        "timestampSeconds": 5565,
+        "videoTitle": "Missed ONDS | 17 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-17",
+        "url": "https://www.youtube.com/watch?v=28slvAelnSc&t=5565s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "Stopped out before 17 Aug.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-08-RKLB-long",
+    "ticker": "RKLB",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": null,
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "1-minute opening range breakout",
+    "thesis": "Bought near the close of the first 1-minute candle in anticipation of the breakout. Strong bounce off the lows, 5, 15 and 60-minute pullback into the gap area and EMAs, a good daily chart, and the space theme was strong.",
+    "outcome": "open",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "28slvAelnSc",
+        "timestampSeconds": 4451,
+        "videoTitle": "Missed ONDS | 17 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-17",
+        "url": "https://www.youtube.com/watch?v=28slvAelnSc&t=4451s"
+      },
+      {
+        "videoId": "28slvAelnSc",
+        "timestampSeconds": 4471,
+        "videoTitle": "Missed ONDS | 17 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-17",
+        "url": "https://www.youtube.com/watch?v=28slvAelnSc&t=4471s"
+      },
+      {
+        "videoId": "28slvAelnSc",
+        "timestampSeconds": 4492,
+        "videoTitle": "Missed ONDS | 17 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-17",
+        "url": "https://www.youtube.com/watch?v=28slvAelnSc&t=4492s"
+      },
+      {
+        "videoId": "28slvAelnSc",
+        "timestampSeconds": 4512,
+        "videoTitle": "Missed ONDS | 17 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-17",
+        "url": "https://www.youtube.com/watch?v=28slvAelnSc&t=4512s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "Entry date not given; discussed on 17 Aug.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-08-25-UNKNOWN-long",
+    "ticker": "UNKNOWN",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-08-25",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-08-25",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Cybersecurity longs off the weekly 9 EMA",
+    "thesis": "He based the cyber trades on the weekly 9 EMA, where true leaders usually find support during an uptrend.",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "WjAbgRQCHZ8",
+        "timestampSeconds": 3862,
+        "videoTitle": "C game | 25 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-25",
+        "url": "https://www.youtube.com/watch?v=WjAbgRQCHZ8&t=3862s"
+      },
+      {
+        "videoId": "WjAbgRQCHZ8",
+        "timestampSeconds": 3883,
+        "videoTitle": "C game | 25 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-25",
+        "url": "https://www.youtube.com/watch?v=WjAbgRQCHZ8&t=3883s"
+      },
+      {
+        "videoId": "WjAbgRQCHZ8",
+        "timestampSeconds": 3904,
+        "videoTitle": "C game | 25 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-25",
+        "url": "https://www.youtube.com/watch?v=WjAbgRQCHZ8&t=3904s"
+      },
+      {
+        "videoId": "WjAbgRQCHZ8",
+        "timestampSeconds": 4090,
+        "videoTitle": "C game | 25 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-25",
+        "url": "https://www.youtube.com/watch?v=WjAbgRQCHZ8&t=4090s"
+      },
+      {
+        "videoId": "WjAbgRQCHZ8",
+        "timestampSeconds": 4113,
+        "videoTitle": "C game | 25 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-25",
+        "url": "https://www.youtube.com/watch?v=WjAbgRQCHZ8&t=4113s"
+      },
+      {
+        "videoId": "WjAbgRQCHZ8",
+        "timestampSeconds": 4136,
+        "videoTitle": "C game | 25 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-25",
+        "url": "https://www.youtube.com/watch?v=WjAbgRQCHZ8&t=4136s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "A few trades stopped out on 25 Aug and cyber names weren't finding support yet. A viewer asked about his PANW thesis, so PANW was likely one of them. Tickers and count not stated.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-08-27-AI-short",
+    "ticker": "AI",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-08-27",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-08-27",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Short a gap up into resistance",
+    "thesis": "C3.ai gapped up into resistance.",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "5ACCeRUiR2k",
+        "timestampSeconds": 589,
+        "videoTitle": "Long softwares short semis | 27 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-27",
+        "url": "https://www.youtube.com/watch?v=5ACCeRUiR2k&t=589s"
+      },
+      {
+        "videoId": "5ACCeRUiR2k",
+        "timestampSeconds": 1547,
+        "videoTitle": "Long softwares short semis | 27 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-27",
+        "url": "https://www.youtube.com/watch?v=5ACCeRUiR2k&t=1547s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "He thinks he was stopped out and considered re-shorting. https://www.youtube.com/watch?v=5ACCeRUiR2k&t=1547s, 0:25:47: 'Although I just got stopped out from this hour and killed. Maybe I'm going to consider to reshort it' unclear.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-08-27-APLD-short",
+    "ticker": "APLD",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-08-27",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-08-27",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Short a gap into the declining 9 EMA",
+    "thesis": "APLD gapped up into the declining daily 9 EMA.",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "5ACCeRUiR2k",
+        "timestampSeconds": 381,
+        "videoTitle": "Long softwares short semis | 27 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-27",
+        "url": "https://www.youtube.com/watch?v=5ACCeRUiR2k&t=381s"
+      },
+      {
+        "videoId": "5ACCeRUiR2k",
+        "timestampSeconds": 1471,
+        "videoTitle": "Long softwares short semis | 27 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-27",
+        "url": "https://www.youtube.com/watch?v=5ACCeRUiR2k&t=1471s"
+      },
+      {
+        "videoId": "5ACCeRUiR2k",
+        "timestampSeconds": 4052,
+        "videoTitle": "Long softwares short semis | 27 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-27",
+        "url": "https://www.youtube.com/watch?v=5ACCeRUiR2k&t=4052s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "Stopped out.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-08-27-IONQ-short",
+    "ticker": "IONQ",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-08-27",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": null,
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Quantum short on a bounce",
+    "thesis": "Quantum names bounced after QBTS showed downside momentum the day before.",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "5ACCeRUiR2k",
+        "timestampSeconds": 2410,
+        "videoTitle": "Long softwares short semis | 27 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-27",
+        "url": "https://www.youtube.com/watch?v=5ACCeRUiR2k&t=2410s"
+      },
+      {
+        "videoId": "5ACCeRUiR2k",
+        "timestampSeconds": 6480,
+        "videoTitle": "Long softwares short semis | 27 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-27",
+        "url": "https://www.youtube.com/watch?v=5ACCeRUiR2k&t=6480s"
+      },
+      {
+        "videoId": "5ACCeRUiR2k",
+        "timestampSeconds": 6501,
+        "videoTitle": "Long softwares short semis | 27 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-27",
+        "url": "https://www.youtube.com/watch?v=5ACCeRUiR2k&t=6501s"
+      },
+      {
+        "videoId": "y5Cx9UfXgqs",
+        "timestampSeconds": 3198,
+        "videoTitle": "Waiting for memory shorts | 10 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-10",
+        "url": "https://www.youtube.com/watch?v=y5Cx9UfXgqs&t=3198s"
+      },
+      {
+        "videoId": "y5Cx9UfXgqs",
+        "timestampSeconds": 3218,
+        "videoTitle": "Waiting for memory shorts | 10 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-10",
+        "url": "https://www.youtube.com/watch?v=y5Cx9UfXgqs&t=3218s"
+      },
+      {
+        "videoId": "y5Cx9UfXgqs",
+        "timestampSeconds": 3239,
+        "videoTitle": "Waiting for memory shorts | 10 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-10",
+        "url": "https://www.youtube.com/watch?v=y5Cx9UfXgqs&t=3239s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "Same basket as QBTS and RGTI. On 10 Sep he said his first IONQ short was stopped out before it rolled over, which he put down to impatience.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-08-27-QBTS-short",
+    "ticker": "QBTS",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-08-27",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Short the weakest quantum name on a bounce",
+    "thesis": "Quantum names bounced after QBTS showed downside momentum the day before. QBTS was the weakest, so if IONQ rolled over he expected QBTS to follow further.",
+    "outcome": "open",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "5ACCeRUiR2k",
+        "timestampSeconds": 2410,
+        "videoTitle": "Long softwares short semis | 27 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-27",
+        "url": "https://www.youtube.com/watch?v=5ACCeRUiR2k&t=2410s"
+      },
+      {
+        "videoId": "5ACCeRUiR2k",
+        "timestampSeconds": 6480,
+        "videoTitle": "Long softwares short semis | 27 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-27",
+        "url": "https://www.youtube.com/watch?v=5ACCeRUiR2k&t=6480s"
+      },
+      {
+        "videoId": "5ACCeRUiR2k",
+        "timestampSeconds": 6501,
+        "videoTitle": "Long softwares short semis | 27 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-27",
+        "url": "https://www.youtube.com/watch?v=5ACCeRUiR2k&t=6501s"
+      },
+      {
+        "videoId": "5ACCeRUiR2k",
+        "timestampSeconds": 6521,
+        "videoTitle": "Long softwares short semis | 27 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-27",
+        "url": "https://www.youtube.com/watch?v=5ACCeRUiR2k&t=6521s"
+      },
+      {
+        "videoId": "5ACCeRUiR2k",
+        "timestampSeconds": 6545,
+        "videoTitle": "Long softwares short semis | 27 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-27",
+        "url": "https://www.youtube.com/watch?v=5ACCeRUiR2k&t=6545s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-08-27-RGTI-short",
+    "ticker": "RGTI",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-08-27",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Quantum short on a bounce",
+    "thesis": "Quantum names bounced after QBTS showed downside momentum the day before.",
+    "outcome": "open",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "5ACCeRUiR2k",
+        "timestampSeconds": 2410,
+        "videoTitle": "Long softwares short semis | 27 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-27",
+        "url": "https://www.youtube.com/watch?v=5ACCeRUiR2k&t=2410s"
+      },
+      {
+        "videoId": "5ACCeRUiR2k",
+        "timestampSeconds": 6480,
+        "videoTitle": "Long softwares short semis | 27 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-27",
+        "url": "https://www.youtube.com/watch?v=5ACCeRUiR2k&t=6480s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "He said he shorted 'the quantums'; RGTI was named by a viewer alongside QBTS and IONQ.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-08-27-TSLA-short",
+    "ticker": "TSLA",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-08-27",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-08-27",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Failed"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Short on weekly weakness",
+    "thesis": "Lower highs and lower lows on the weekly since December, below all EMAs near the lows of prior ranges.",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "ECvUYIDbscQ",
+        "timestampSeconds": 683,
+        "videoTitle": "Memory shorts | 31 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-31",
+        "url": "https://www.youtube.com/watch?v=ECvUYIDbscQ&t=683s"
+      },
+      {
+        "videoId": "ECvUYIDbscQ",
+        "timestampSeconds": 704,
+        "videoTitle": "Memory shorts | 31 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-31",
+        "url": "https://www.youtube.com/watch?v=ECvUYIDbscQ&t=704s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "He says the Thursday short failed.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-08-PATH-long",
+    "ticker": "PATH",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": null,
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-08-27",
+        "price": null,
+        "sizeFraction": null,
+        "reason": "Sold some into strength"
+      },
+      {
+        "date": "2026-08-28",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Sold"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": null,
+    "thesis": "",
+    "outcome": "unknown",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "5ACCeRUiR2k",
+        "timestampSeconds": 2410,
+        "videoTitle": "Long softwares short semis | 27 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-27",
+        "url": "https://www.youtube.com/watch?v=5ACCeRUiR2k&t=2410s"
+      },
+      {
+        "videoId": "ufN4u_ncWZg",
+        "timestampSeconds": 1754,
+        "videoTitle": "Loading up shorts | 28 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-28",
+        "url": "https://www.youtube.com/watch?v=ufN4u_ncWZg&t=1754s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "Sold some into strength on 27 Aug. https://www.youtube.com/watch?v=5ACCeRUiR2k&t=2410s, 0:40:10: 'I've shorted the the quantums and also I've sell some path in the string' unclear. Sold the rest on 28 Aug.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-08-SOFTWARE-long",
+    "ticker": "UNKNOWN",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": null,
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Software longs",
+    "thesis": "Software stayed strong; he planned to keep all software longs until exhaustion or a big volume expansion.",
+    "outcome": "open",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "5ACCeRUiR2k",
+        "timestampSeconds": 5777,
+        "videoTitle": "Long softwares short semis | 27 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-27",
+        "url": "https://www.youtube.com/watch?v=5ACCeRUiR2k&t=5777s"
+      },
+      {
+        "videoId": "5ACCeRUiR2k",
+        "timestampSeconds": 5797,
+        "videoTitle": "Long softwares short semis | 27 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-27",
+        "url": "https://www.youtube.com/watch?v=5ACCeRUiR2k&t=5797s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "Tickers not named.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-08-28-SKHY-short",
+    "ticker": "SKHY",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-08-28",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Semi short",
+    "thesis": "He liked the SK Hynix chart and the South Korean market for shorts.",
+    "outcome": "open",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "ufN4u_ncWZg",
+        "timestampSeconds": 4771,
+        "videoTitle": "Loading up shorts | 28 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-28",
+        "url": "https://www.youtube.com/watch?v=ufN4u_ncWZg&t=4771s"
+      },
+      {
+        "videoId": "ufN4u_ncWZg",
+        "timestampSeconds": 7923,
+        "videoTitle": "Loading up shorts | 28 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-28",
+        "url": "https://www.youtube.com/watch?v=ufN4u_ncWZg&t=7923s"
+      },
+      {
+        "videoId": "ufN4u_ncWZg",
+        "timestampSeconds": 7983,
+        "videoTitle": "Loading up shorts | 28 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-28",
+        "url": "https://www.youtube.com/watch?v=ufN4u_ncWZg&t=7983s"
+      },
+      {
+        "videoId": "ECvUYIDbscQ",
+        "timestampSeconds": 446,
+        "videoTitle": "Memory shorts | 31 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-31",
+        "url": "https://www.youtube.com/watch?v=ECvUYIDbscQ&t=446s"
+      },
+      {
+        "videoId": "ECvUYIDbscQ",
+        "timestampSeconds": 1000,
+        "videoTitle": "Memory shorts | 31 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-31",
+        "url": "https://www.youtube.com/watch?v=ECvUYIDbscQ&t=1000s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "Sized about 26 to 27%. A viewer asked about flipping long SNDK and SKHY on strength; he said maybe, not that day. 31 Aug: still open but not getting traction yet.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-08-28-SNDK-short",
+    "ticker": "SNDK",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-08-28",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Short into resistance at the EMAs",
+    "thesis": "SNDK pushed into the daily, 4-hour and hourly EMAs with semis weak; he was focused on shorts after so many names lined up for them on 27 Aug.",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "ufN4u_ncWZg",
+        "timestampSeconds": 2376,
+        "videoTitle": "Loading up shorts | 28 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-28",
+        "url": "https://www.youtube.com/watch?v=ufN4u_ncWZg&t=2376s"
+      },
+      {
+        "videoId": "ufN4u_ncWZg",
+        "timestampSeconds": 4771,
+        "videoTitle": "Loading up shorts | 28 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-28",
+        "url": "https://www.youtube.com/watch?v=ufN4u_ncWZg&t=4771s"
+      },
+      {
+        "videoId": "ufN4u_ncWZg",
+        "timestampSeconds": 7923,
+        "videoTitle": "Loading up shorts | 28 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-28",
+        "url": "https://www.youtube.com/watch?v=ufN4u_ncWZg&t=7923s"
+      },
+      {
+        "videoId": "ECvUYIDbscQ",
+        "timestampSeconds": 446,
+        "videoTitle": "Memory shorts | 31 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-31",
+        "url": "https://www.youtube.com/watch?v=ECvUYIDbscQ&t=446s"
+      },
+      {
+        "videoId": "ECvUYIDbscQ",
+        "timestampSeconds": 1000,
+        "videoTitle": "Memory shorts | 31 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-31",
+        "url": "https://www.youtube.com/watch?v=ECvUYIDbscQ&t=1000s"
+      },
+      {
+        "videoId": "ECvUYIDbscQ",
+        "timestampSeconds": 6048,
+        "videoTitle": "Memory shorts | 31 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-31",
+        "url": "https://www.youtube.com/watch?v=ECvUYIDbscQ&t=6048s"
+      },
+      {
+        "videoId": "SaofxooZc8Q",
+        "timestampSeconds": 2925,
+        "videoTitle": "Getting too bearish | 2 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-02",
+        "url": "https://www.youtube.com/watch?v=SaofxooZc8Q&t=2925s"
+      },
+      {
+        "videoId": "SaofxooZc8Q",
+        "timestampSeconds": 2955,
+        "videoTitle": "Getting too bearish | 2 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-02",
+        "url": "https://www.youtube.com/watch?v=SaofxooZc8Q&t=2955s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "Sized about 26 to 27%, slightly larger than usual and among his biggest this year. 31 Aug: still open but not getting traction yet; he wondered if it would stop him out. 2 Sep: he said he took a few losses on SNDK by getting in too early and it shook him out a few times, so this short likely stopped out. He then had no buying power to short its sharp drop that day.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-08-XYZ-long",
+    "ticker": "XYZ",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": null,
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": null,
+    "thesis": "",
+    "outcome": "open",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "ufN4u_ncWZg",
+        "timestampSeconds": 1754,
+        "videoTitle": "Loading up shorts | 28 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-28",
+        "url": "https://www.youtube.com/watch?v=ufN4u_ncWZg&t=1754s"
+      },
+      {
+        "videoId": "ufN4u_ncWZg",
+        "timestampSeconds": 1995,
+        "videoTitle": "Loading up shorts | 28 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-28",
+        "url": "https://www.youtube.com/watch?v=ufN4u_ncWZg&t=1995s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "On 28 Aug he kept XYZ for a while but wondered whether to close all longs after shorting a lot of semis.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-08-31-INTC-short",
+    "ticker": "INTC",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-08-31",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Rejection at the 9 EMA and the VWAP anchored to the swing high",
+    "thesis": "Rejected at the 9 EMA and the anchored VWAP from the swing high, like other weak names.",
+    "outcome": "open",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "ECvUYIDbscQ",
+        "timestampSeconds": 727,
+        "videoTitle": "Memory shorts | 31 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-31",
+        "url": "https://www.youtube.com/watch?v=ECvUYIDbscQ&t=727s"
+      },
+      {
+        "videoId": "ECvUYIDbscQ",
+        "timestampSeconds": 978,
+        "videoTitle": "Memory shorts | 31 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-31",
+        "url": "https://www.youtube.com/watch?v=ECvUYIDbscQ&t=978s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "Shorting INTC used up his last buying power, so he couldn't also short TSLA again.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-08-SPCX-short",
+    "ticker": "SPCX",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": null,
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-09-03",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": null,
+    "thesis": "",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "ECvUYIDbscQ",
+        "timestampSeconds": 446,
+        "videoTitle": "Memory shorts | 31 Aug 2026",
+        "videoType": "stream",
+        "date": "2026-08-31",
+        "url": "https://www.youtube.com/watch?v=ECvUYIDbscQ&t=446s"
+      },
+      {
+        "videoId": "x_29NiEqP8s",
+        "timestampSeconds": 5195,
+        "videoTitle": "Semi undercut and rally | 3 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-03",
+        "url": "https://www.youtube.com/watch?v=x_29NiEqP8s&t=5195s"
+      },
+      {
+        "videoId": "x_29NiEqP8s",
+        "timestampSeconds": 5256,
+        "videoTitle": "Semi undercut and rally | 3 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-03",
+        "url": "https://www.youtube.com/watch?v=x_29NiEqP8s&t=5256s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "Listed on 31 Aug among his open shorts that were still hanging around rather than working. Possibly the flip he mentioned on 25 Aug if the long stopped out. Stopped out on 3 Sep, after which SPCX went straight up.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-09-01-MU-short",
+    "ticker": "MU",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-09-01",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-09-17",
+        "price": null,
+        "sizeFraction": null,
+        "reason": "Closed most shorts at the open on 17 Sep"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Failed breakout short",
+    "thesis": "MU was weaker than SNDK: it broke above the previous day's high, got rejected and closed below the anchored VWAPs and 9 EMA near the low of day.",
+    "outcome": "unknown",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "SaofxooZc8Q",
+        "timestampSeconds": 703,
+        "videoTitle": "Getting too bearish | 2 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-02",
+        "url": "https://www.youtube.com/watch?v=SaofxooZc8Q&t=703s"
+      },
+      {
+        "videoId": "SaofxooZc8Q",
+        "timestampSeconds": 724,
+        "videoTitle": "Getting too bearish | 2 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-02",
+        "url": "https://www.youtube.com/watch?v=SaofxooZc8Q&t=724s"
+      },
+      {
+        "videoId": "SaofxooZc8Q",
+        "timestampSeconds": 745,
+        "videoTitle": "Getting too bearish | 2 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-02",
+        "url": "https://www.youtube.com/watch?v=SaofxooZc8Q&t=745s"
+      },
+      {
+        "videoId": "SaofxooZc8Q",
+        "timestampSeconds": 767,
+        "videoTitle": "Getting too bearish | 2 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-02",
+        "url": "https://www.youtube.com/watch?v=SaofxooZc8Q&t=767s"
+      },
+      {
+        "videoId": "x_29NiEqP8s",
+        "timestampSeconds": 3691,
+        "videoTitle": "Semi undercut and rally | 3 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-03",
+        "url": "https://www.youtube.com/watch?v=x_29NiEqP8s&t=3691s"
+      },
+      {
+        "videoId": "x_29NiEqP8s",
+        "timestampSeconds": 3712,
+        "videoTitle": "Semi undercut and rally | 3 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-03",
+        "url": "https://www.youtube.com/watch?v=x_29NiEqP8s&t=3712s"
+      },
+      {
+        "videoId": "x_29NiEqP8s",
+        "timestampSeconds": 3759,
+        "videoTitle": "Semi undercut and rally | 3 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-03",
+        "url": "https://www.youtube.com/watch?v=x_29NiEqP8s&t=3759s"
+      },
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 3261,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=3261s"
+      }
+    ],
+    "confidence": "stated",
+    "notes": "He chose MU instead of SNDK to keep just one memory short. 3 Sep: he planned to close most shorts if QQQ closed above the 9 and 21 EMA and the gap near 715. On 17 Sep he was still heavily short at the open, then closed most of his shorts and tried longs. Not stated which ones were closed.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-09-02-TSLA-short",
+    "ticker": "TSLA",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-09-02",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-09-02",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Short at the lows",
+    "thesis": "Weekly downtrend.",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "SaofxooZc8Q",
+        "timestampSeconds": 3869,
+        "videoTitle": "Getting too bearish | 2 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-02",
+        "url": "https://www.youtube.com/watch?v=SaofxooZc8Q&t=3869s"
+      },
+      {
+        "videoId": "SaofxooZc8Q",
+        "timestampSeconds": 3892,
+        "videoTitle": "Getting too bearish | 2 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-02",
+        "url": "https://www.youtube.com/watch?v=SaofxooZc8Q&t=3892s"
+      },
+      {
+        "videoId": "SaofxooZc8Q",
+        "timestampSeconds": 6087,
+        "videoTitle": "Getting too bearish | 2 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-02",
+        "url": "https://www.youtube.com/watch?v=SaofxooZc8Q&t=6087s"
+      },
+      {
+        "videoId": "SaofxooZc8Q",
+        "timestampSeconds": 6108,
+        "videoTitle": "Getting too bearish | 2 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-02",
+        "url": "https://www.youtube.com/watch?v=SaofxooZc8Q&t=6108s"
+      },
+      {
+        "videoId": "SaofxooZc8Q",
+        "timestampSeconds": 6129,
+        "videoTitle": "Getting too bearish | 2 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-02",
+        "url": "https://www.youtube.com/watch?v=SaofxooZc8Q&t=6129s"
+      },
+      {
+        "videoId": "SaofxooZc8Q",
+        "timestampSeconds": 6171,
+        "videoTitle": "Getting too bearish | 2 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-02",
+        "url": "https://www.youtube.com/watch?v=SaofxooZc8Q&t=6171s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "Stopped out. In hindsight he shorted too extended to the downside and should have waited for a bounce into the anchored VWAP or hourly EMAs. Entry date may be 1 Sep.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-09-09-ARM-short",
+    "ticker": "ARM",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-09-09",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-09-17",
+        "price": null,
+        "sizeFraction": null,
+        "reason": "Closed most shorts at the open on 17 Sep"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Short into an unfilled gap and anchored VWAP",
+    "thesis": "ARM rallied into the VWAP anchored to a big undercut-and-rally pin bar, an unfilled gap with two swing highs and long wicks, the declining daily 50 EMA, and the declining weekly 9 and 21 EMA. He'd planned this level since the prior Friday.",
+    "outcome": "unknown",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "y5Cx9UfXgqs",
+        "timestampSeconds": 2735,
+        "videoTitle": "Waiting for memory shorts | 10 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-10",
+        "url": "https://www.youtube.com/watch?v=y5Cx9UfXgqs&t=2735s"
+      },
+      {
+        "videoId": "y5Cx9UfXgqs",
+        "timestampSeconds": 2757,
+        "videoTitle": "Waiting for memory shorts | 10 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-10",
+        "url": "https://www.youtube.com/watch?v=y5Cx9UfXgqs&t=2757s"
+      },
+      {
+        "videoId": "y5Cx9UfXgqs",
+        "timestampSeconds": 2779,
+        "videoTitle": "Waiting for memory shorts | 10 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-10",
+        "url": "https://www.youtube.com/watch?v=y5Cx9UfXgqs&t=2779s"
+      },
+      {
+        "videoId": "y5Cx9UfXgqs",
+        "timestampSeconds": 2802,
+        "videoTitle": "Waiting for memory shorts | 10 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-10",
+        "url": "https://www.youtube.com/watch?v=y5Cx9UfXgqs&t=2802s"
+      },
+      {
+        "videoId": "y5Cx9UfXgqs",
+        "timestampSeconds": 2824,
+        "videoTitle": "Waiting for memory shorts | 10 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-10",
+        "url": "https://www.youtube.com/watch?v=y5Cx9UfXgqs&t=2824s"
+      },
+      {
+        "videoId": "y5Cx9UfXgqs",
+        "timestampSeconds": 2844,
+        "videoTitle": "Waiting for memory shorts | 10 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-10",
+        "url": "https://www.youtube.com/watch?v=y5Cx9UfXgqs&t=2844s"
+      },
+      {
+        "videoId": "y5Cx9UfXgqs",
+        "timestampSeconds": 2878,
+        "videoTitle": "Waiting for memory shorts | 10 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-10",
+        "url": "https://www.youtube.com/watch?v=y5Cx9UfXgqs&t=2878s"
+      },
+      {
+        "videoId": "y5Cx9UfXgqs",
+        "timestampSeconds": 2898,
+        "videoTitle": "Waiting for memory shorts | 10 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-10",
+        "url": "https://www.youtube.com/watch?v=y5Cx9UfXgqs&t=2898s"
+      },
+      {
+        "videoId": "y5Cx9UfXgqs",
+        "timestampSeconds": 2919,
+        "videoTitle": "Waiting for memory shorts | 10 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-10",
+        "url": "https://www.youtube.com/watch?v=y5Cx9UfXgqs&t=2919s"
+      },
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 3261,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=3261s"
+      }
+    ],
+    "confidence": "stated",
+    "notes": "On 17 Sep he was still heavily short at the open, then closed most of his shorts and tried longs. Not stated which ones were closed.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-09-09-AXTI-short",
+    "ticker": "AXTI",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-09-09",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-09-09",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "5-minute candle breakdown",
+    "thesis": "Small-cap semi short used to test the water, with Russell weak.",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "y5Cx9UfXgqs",
+        "timestampSeconds": 2977,
+        "videoTitle": "Waiting for memory shorts | 10 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-10",
+        "url": "https://www.youtube.com/watch?v=y5Cx9UfXgqs&t=2977s"
+      },
+      {
+        "videoId": "y5Cx9UfXgqs",
+        "timestampSeconds": 2998,
+        "videoTitle": "Waiting for memory shorts | 10 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-10",
+        "url": "https://www.youtube.com/watch?v=y5Cx9UfXgqs&t=2998s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "Stopped out when it ground back above the prior swing high; his stop was at the 5-minute candle high. https://www.youtube.com/watch?v=y5Cx9UfXgqs&t=2507s, 0:41:47: 'I took the exti short first' unclear.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-09-09-AXTI-short-2",
+    "ticker": "AXTI",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-09-09",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-09-17",
+        "price": null,
+        "sizeFraction": null,
+        "reason": "Closed most shorts at the open on 17 Sep"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Failed reclaim of the VWAP anchored to the all-time high",
+    "thesis": "Rallied quickly off the lows into the anchored VWAP from the all-time high and a recent swing high, extended from rising EMAs with the 9 still under the 21. Russell had been making lower highs, which helped a sub-$5B small cap on the short side.",
+    "outcome": "unknown",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "y5Cx9UfXgqs",
+        "timestampSeconds": 2507,
+        "videoTitle": "Waiting for memory shorts | 10 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-10",
+        "url": "https://www.youtube.com/watch?v=y5Cx9UfXgqs&t=2507s"
+      },
+      {
+        "videoId": "y5Cx9UfXgqs",
+        "timestampSeconds": 2530,
+        "videoTitle": "Waiting for memory shorts | 10 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-10",
+        "url": "https://www.youtube.com/watch?v=y5Cx9UfXgqs&t=2530s"
+      },
+      {
+        "videoId": "y5Cx9UfXgqs",
+        "timestampSeconds": 2550,
+        "videoTitle": "Waiting for memory shorts | 10 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-10",
+        "url": "https://www.youtube.com/watch?v=y5Cx9UfXgqs&t=2550s"
+      },
+      {
+        "videoId": "y5Cx9UfXgqs",
+        "timestampSeconds": 2573,
+        "videoTitle": "Waiting for memory shorts | 10 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-10",
+        "url": "https://www.youtube.com/watch?v=y5Cx9UfXgqs&t=2573s"
+      },
+      {
+        "videoId": "y5Cx9UfXgqs",
+        "timestampSeconds": 2597,
+        "videoTitle": "Waiting for memory shorts | 10 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-10",
+        "url": "https://www.youtube.com/watch?v=y5Cx9UfXgqs&t=2597s"
+      },
+      {
+        "videoId": "y5Cx9UfXgqs",
+        "timestampSeconds": 2617,
+        "videoTitle": "Waiting for memory shorts | 10 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-10",
+        "url": "https://www.youtube.com/watch?v=y5Cx9UfXgqs&t=2617s"
+      },
+      {
+        "videoId": "y5Cx9UfXgqs",
+        "timestampSeconds": 2640,
+        "videoTitle": "Waiting for memory shorts | 10 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-10",
+        "url": "https://www.youtube.com/watch?v=y5Cx9UfXgqs&t=2640s"
+      },
+      {
+        "videoId": "y5Cx9UfXgqs",
+        "timestampSeconds": 2666,
+        "videoTitle": "Waiting for memory shorts | 10 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-10",
+        "url": "https://www.youtube.com/watch?v=y5Cx9UfXgqs&t=2666s"
+      },
+      {
+        "videoId": "y5Cx9UfXgqs",
+        "timestampSeconds": 2686,
+        "videoTitle": "Waiting for memory shorts | 10 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-10",
+        "url": "https://www.youtube.com/watch?v=y5Cx9UfXgqs&t=2686s"
+      },
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 3261,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=3261s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "Shorted on the close of a 1-minute breakdown after it tried and failed to reclaim the anchored VWAP; it stayed weak the rest of the day. On 17 Sep he was still heavily short at the open, then closed most of his shorts and tried longs. Not stated which ones were closed.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-09-09-DUST-long",
+    "ticker": "DUST",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-09-09",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-09-17",
+        "price": null,
+        "sizeFraction": null,
+        "reason": "Closed most shorts at the open on 17 Sep"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Failed breakout in gold miners, entry on the break of the VWAP anchored to the open",
+    "thesis": "He had been stalking a precious metals short and waited for a failed breakout. Gold miners gapped up into an unfilled gap and the prior Thursday's high, then failed.",
+    "outcome": "unknown",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "y5Cx9UfXgqs",
+        "timestampSeconds": 2312,
+        "videoTitle": "Waiting for memory shorts | 10 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-10",
+        "url": "https://www.youtube.com/watch?v=y5Cx9UfXgqs&t=2312s"
+      },
+      {
+        "videoId": "y5Cx9UfXgqs",
+        "timestampSeconds": 2332,
+        "videoTitle": "Waiting for memory shorts | 10 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-10",
+        "url": "https://www.youtube.com/watch?v=y5Cx9UfXgqs&t=2332s"
+      },
+      {
+        "videoId": "y5Cx9UfXgqs",
+        "timestampSeconds": 2353,
+        "videoTitle": "Waiting for memory shorts | 10 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-10",
+        "url": "https://www.youtube.com/watch?v=y5Cx9UfXgqs&t=2353s"
+      },
+      {
+        "videoId": "y5Cx9UfXgqs",
+        "timestampSeconds": 2374,
+        "videoTitle": "Waiting for memory shorts | 10 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-10",
+        "url": "https://www.youtube.com/watch?v=y5Cx9UfXgqs&t=2374s"
+      },
+      {
+        "videoId": "y5Cx9UfXgqs",
+        "timestampSeconds": 2394,
+        "videoTitle": "Waiting for memory shorts | 10 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-10",
+        "url": "https://www.youtube.com/watch?v=y5Cx9UfXgqs&t=2394s"
+      },
+      {
+        "videoId": "y5Cx9UfXgqs",
+        "timestampSeconds": 2415,
+        "videoTitle": "Waiting for memory shorts | 10 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-10",
+        "url": "https://www.youtube.com/watch?v=y5Cx9UfXgqs&t=2415s"
+      },
+      {
+        "videoId": "y5Cx9UfXgqs",
+        "timestampSeconds": 2439,
+        "videoTitle": "Waiting for memory shorts | 10 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-10",
+        "url": "https://www.youtube.com/watch?v=y5Cx9UfXgqs&t=2439s"
+      },
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 3261,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=3261s"
+      }
+    ],
+    "confidence": "stated",
+    "notes": "DUST is the inverse gold miners ETF, so this long is a bearish bet. Entered around the third 5-minute candle; it never broke the high of day and stayed weak all day. On 17 Sep he was still heavily short at the open, then closed most of his shorts and tried longs. Not stated which ones were closed.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-09-09-GLD-short",
+    "ticker": "GLD",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-09-09",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-09-17",
+        "price": null,
+        "sizeFraction": null,
+        "reason": "Closed most shorts at the open on 17 Sep"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Failed breakout short",
+    "thesis": "Gold pushed into the 4-hour 50 EMA and daily 9 and 21 EMA, then flushed at 11:00.",
+    "outcome": "unknown",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "y5Cx9UfXgqs",
+        "timestampSeconds": 3558,
+        "videoTitle": "Waiting for memory shorts | 10 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-10",
+        "url": "https://www.youtube.com/watch?v=y5Cx9UfXgqs&t=3558s"
+      },
+      {
+        "videoId": "y5Cx9UfXgqs",
+        "timestampSeconds": 3580,
+        "videoTitle": "Waiting for memory shorts | 10 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-10",
+        "url": "https://www.youtube.com/watch?v=y5Cx9UfXgqs&t=3580s"
+      },
+      {
+        "videoId": "y5Cx9UfXgqs",
+        "timestampSeconds": 3601,
+        "videoTitle": "Waiting for memory shorts | 10 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-10",
+        "url": "https://www.youtube.com/watch?v=y5Cx9UfXgqs&t=3601s"
+      },
+      {
+        "videoId": "y5Cx9UfXgqs",
+        "timestampSeconds": 3642,
+        "videoTitle": "Waiting for memory shorts | 10 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-10",
+        "url": "https://www.youtube.com/watch?v=y5Cx9UfXgqs&t=3642s"
+      },
+      {
+        "videoId": "E5h9Cam51OU",
+        "timestampSeconds": 2009,
+        "videoTitle": "Patience | 15 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-15",
+        "url": "https://www.youtube.com/watch?v=E5h9Cam51OU&t=2009s"
+      },
+      {
+        "videoId": "E5h9Cam51OU",
+        "timestampSeconds": 2050,
+        "videoTitle": "Patience | 15 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-15",
+        "url": "https://www.youtube.com/watch?v=E5h9Cam51OU&t=2050s"
+      },
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 3261,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=3261s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "Unlike silver, this one didn't stop out. Instrument not named; GLD used for gold. 15 Sep: his gold short was more than twice the size of his 35-40% silver short, a very large position. On 17 Sep he was still heavily short at the open, then closed most of his shorts and tried longs. Not stated which ones were closed.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-09-09-IONQ-short-2",
+    "ticker": "IONQ",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-09-09",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-09-17",
+        "price": null,
+        "sizeFraction": null,
+        "reason": "Closed most shorts at the open on 17 Sep"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Short after a weekly EMA rejection",
+    "thesis": "IONQ had the weakest close of the quantum names and was the most liquid, with a rejection of the weekly EMAs.",
+    "outcome": "unknown",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "y5Cx9UfXgqs",
+        "timestampSeconds": 2312,
+        "videoTitle": "Waiting for memory shorts | 10 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-10",
+        "url": "https://www.youtube.com/watch?v=y5Cx9UfXgqs&t=2312s"
+      },
+      {
+        "videoId": "y5Cx9UfXgqs",
+        "timestampSeconds": 3304,
+        "videoTitle": "Waiting for memory shorts | 10 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-10",
+        "url": "https://www.youtube.com/watch?v=y5Cx9UfXgqs&t=3304s"
+      },
+      {
+        "videoId": "y5Cx9UfXgqs",
+        "timestampSeconds": 3325,
+        "videoTitle": "Waiting for memory shorts | 10 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-10",
+        "url": "https://www.youtube.com/watch?v=y5Cx9UfXgqs&t=3325s"
+      },
+      {
+        "videoId": "y5Cx9UfXgqs",
+        "timestampSeconds": 3347,
+        "videoTitle": "Waiting for memory shorts | 10 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-10",
+        "url": "https://www.youtube.com/watch?v=y5Cx9UfXgqs&t=3347s"
+      },
+      {
+        "videoId": "y5Cx9UfXgqs",
+        "timestampSeconds": 3370,
+        "videoTitle": "Waiting for memory shorts | 10 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-10",
+        "url": "https://www.youtube.com/watch?v=y5Cx9UfXgqs&t=3370s"
+      },
+      {
+        "videoId": "y5Cx9UfXgqs",
+        "timestampSeconds": 3391,
+        "videoTitle": "Waiting for memory shorts | 10 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-10",
+        "url": "https://www.youtube.com/watch?v=y5Cx9UfXgqs&t=3391s"
+      },
+      {
+        "videoId": "y5Cx9UfXgqs",
+        "timestampSeconds": 3414,
+        "videoTitle": "Waiting for memory shorts | 10 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-10",
+        "url": "https://www.youtube.com/watch?v=y5Cx9UfXgqs&t=3414s"
+      },
+      {
+        "videoId": "y5Cx9UfXgqs",
+        "timestampSeconds": 3435,
+        "videoTitle": "Waiting for memory shorts | 10 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-10",
+        "url": "https://www.youtube.com/watch?v=y5Cx9UfXgqs&t=3435s"
+      },
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 3261,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=3261s"
+      }
+    ],
+    "confidence": "stated",
+    "notes": "He shorted only IONQ, not RGTI and QBTS too, to protect against his drawdown; without a 20%+ drawdown he would have shorted all three. On 17 Sep he was still heavily short at the open, then closed most of his shorts and tried longs. Not stated which ones were closed.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-09-09-QQQ-short",
+    "ticker": "QQQ",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-09-09",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-09-17",
+        "price": null,
+        "sizeFraction": null,
+        "reason": "Closed most shorts at the open on 17 Sep"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Short a bounce after the flush",
+    "thesis": "Missed the first reversal entry, then shorted the bounce after a flush that closed below the hourly 50 EMA with SPY and Russell breaking down. Bearish on semis with declining breadth.",
+    "outcome": "unknown",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "y5Cx9UfXgqs",
+        "timestampSeconds": 3804,
+        "videoTitle": "Waiting for memory shorts | 10 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-10",
+        "url": "https://www.youtube.com/watch?v=y5Cx9UfXgqs&t=3804s"
+      },
+      {
+        "videoId": "y5Cx9UfXgqs",
+        "timestampSeconds": 3824,
+        "videoTitle": "Waiting for memory shorts | 10 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-10",
+        "url": "https://www.youtube.com/watch?v=y5Cx9UfXgqs&t=3824s"
+      },
+      {
+        "videoId": "y5Cx9UfXgqs",
+        "timestampSeconds": 3844,
+        "videoTitle": "Waiting for memory shorts | 10 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-10",
+        "url": "https://www.youtube.com/watch?v=y5Cx9UfXgqs&t=3844s"
+      },
+      {
+        "videoId": "y5Cx9UfXgqs",
+        "timestampSeconds": 3870,
+        "videoTitle": "Waiting for memory shorts | 10 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-10",
+        "url": "https://www.youtube.com/watch?v=y5Cx9UfXgqs&t=3870s"
+      },
+      {
+        "videoId": "y5Cx9UfXgqs",
+        "timestampSeconds": 3892,
+        "videoTitle": "Waiting for memory shorts | 10 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-10",
+        "url": "https://www.youtube.com/watch?v=y5Cx9UfXgqs&t=3892s"
+      },
+      {
+        "videoId": "rrTaA0m7WxA",
+        "timestampSeconds": 771,
+        "videoTitle": "Another gap | 14 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-14",
+        "url": "https://www.youtube.com/watch?v=rrTaA0m7WxA&t=771s"
+      },
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 3261,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=3261s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "14 Sep: he wasn't interested in covering any shorts, planning to hold for a longer move. On 17 Sep he was still heavily short at the open, then closed most of his shorts and tried longs. Not stated which ones were closed.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-09-09-SLV-short",
+    "ticker": "SLV",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-09-09",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-09-09",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Failed breakout short",
+    "thesis": "Silver pushed into the 4-hour 50 EMA and daily 9 and 21 EMA.",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "y5Cx9UfXgqs",
+        "timestampSeconds": 692,
+        "videoTitle": "Waiting for memory shorts | 10 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-10",
+        "url": "https://www.youtube.com/watch?v=y5Cx9UfXgqs&t=692s"
+      },
+      {
+        "videoId": "y5Cx9UfXgqs",
+        "timestampSeconds": 712,
+        "videoTitle": "Waiting for memory shorts | 10 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-10",
+        "url": "https://www.youtube.com/watch?v=y5Cx9UfXgqs&t=712s"
+      },
+      {
+        "videoId": "y5Cx9UfXgqs",
+        "timestampSeconds": 3622,
+        "videoTitle": "Waiting for memory shorts | 10 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-10",
+        "url": "https://www.youtube.com/watch?v=y5Cx9UfXgqs&t=3622s"
+      },
+      {
+        "videoId": "y5Cx9UfXgqs",
+        "timestampSeconds": 3642,
+        "videoTitle": "Waiting for memory shorts | 10 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-10",
+        "url": "https://www.youtube.com/watch?v=y5Cx9UfXgqs&t=3642s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "Stopped out barely at 10:00, before the 11:00 flush; silver was down about 4% the next day. Instrument not named; SLV used for silver.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-09-09-SOXL-short",
+    "ticker": "SOXL",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-09-09",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-09-17",
+        "price": null,
+        "sizeFraction": null,
+        "reason": "Closed most shorts at the open on 17 Sep"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Fakeout at the VWAP anchored to the swing high",
+    "thesis": "Bearish on semis and declining market breadth.",
+    "outcome": "unknown",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "y5Cx9UfXgqs",
+        "timestampSeconds": 3034,
+        "videoTitle": "Waiting for memory shorts | 10 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-10",
+        "url": "https://www.youtube.com/watch?v=y5Cx9UfXgqs&t=3034s"
+      },
+      {
+        "videoId": "y5Cx9UfXgqs",
+        "timestampSeconds": 3054,
+        "videoTitle": "Waiting for memory shorts | 10 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-10",
+        "url": "https://www.youtube.com/watch?v=y5Cx9UfXgqs&t=3054s"
+      },
+      {
+        "videoId": "y5Cx9UfXgqs",
+        "timestampSeconds": 3074,
+        "videoTitle": "Waiting for memory shorts | 10 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-10",
+        "url": "https://www.youtube.com/watch?v=y5Cx9UfXgqs&t=3074s"
+      },
+      {
+        "videoId": "y5Cx9UfXgqs",
+        "timestampSeconds": 3097,
+        "videoTitle": "Waiting for memory shorts | 10 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-10",
+        "url": "https://www.youtube.com/watch?v=y5Cx9UfXgqs&t=3097s"
+      },
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 3261,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=3261s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "He held while it went sideways for one to two hours because it never broke the anchored VWAP from the swing high. Instrument not named; SOXL used for his usual semi short. https://www.youtube.com/watch?v=y5Cx9UfXgqs&t=3034s, 0:50:34: 'and then the semi short. This one is really hard' unclear. On 17 Sep he was still heavily short at the open, then closed most of his shorts and tried longs. Not stated which ones were closed.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-09-14-TSLA-short-2",
+    "ticker": "TSLA",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-09-14",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-09-17",
+        "price": null,
+        "sizeFraction": null,
+        "reason": "Closed most shorts at the open on 17 Sep"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "15-minute candle rejection at converging 60-minute EMAs",
+    "thesis": "After a late-day bounce on 14 Sep that nearly filled the gap in QQQ and SPY, TSLA was rejected where the 60-minute EMAs converged.",
+    "outcome": "unknown",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "E5h9Cam51OU",
+        "timestampSeconds": 651,
+        "videoTitle": "Patience | 15 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-15",
+        "url": "https://www.youtube.com/watch?v=E5h9Cam51OU&t=651s"
+      },
+      {
+        "videoId": "E5h9Cam51OU",
+        "timestampSeconds": 673,
+        "videoTitle": "Patience | 15 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-15",
+        "url": "https://www.youtube.com/watch?v=E5h9Cam51OU&t=673s"
+      },
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 3261,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=3261s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "Shorted after the 14 Sep stream ended. He later said the 17 Sep TSLA re-entry came after losses shorting too early, but didn't say how this one ended. On 17 Sep he was still heavily short at the open, then closed most of his shorts and tried longs. Not stated which ones were closed.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-09-SLV-short-2",
+    "ticker": "SLV",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": null,
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-09-17",
+        "price": null,
+        "sizeFraction": null,
+        "reason": "Closed most shorts at the open on 17 Sep"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Silver short",
+    "thesis": "",
+    "outcome": "unknown",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "E5h9Cam51OU",
+        "timestampSeconds": 2009,
+        "videoTitle": "Patience | 15 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-15",
+        "url": "https://www.youtube.com/watch?v=E5h9Cam51OU&t=2009s"
+      },
+      {
+        "videoId": "E5h9Cam51OU",
+        "timestampSeconds": 2030,
+        "videoTitle": "Patience | 15 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-15",
+        "url": "https://www.youtube.com/watch?v=E5h9Cam51OU&t=2030s"
+      },
+      {
+        "videoId": "E5h9Cam51OU",
+        "timestampSeconds": 2050,
+        "videoTitle": "Patience | 15 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-15",
+        "url": "https://www.youtube.com/watch?v=E5h9Cam51OU&t=2050s"
+      },
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 3261,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=3261s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "Open on 15 Sep at 35 to 40% of his account. Instrument not named; SLV used for silver. On 17 Sep he was still heavily short at the open, then closed most of his shorts and tried longs. Not stated which ones were closed.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-09-16-TSLA-short-3",
+    "ticker": "TSLA",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-09-16",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-09-17",
+        "price": null,
+        "sizeFraction": null,
+        "reason": "Closed most shorts at the open on 17 Sep"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Retest of the anchored VWAP after the 15-minute breakdown",
+    "thesis": "He missed the first 15-minute breakdown, waited for the pullback to the anchored VWAP, and shorted the rejection on a lower time frame.",
+    "outcome": "unknown",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "qAbZe_GD42w",
+        "timestampSeconds": 5800,
+        "videoTitle": "FOMC special | 16 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-16",
+        "url": "https://www.youtube.com/watch?v=qAbZe_GD42w&t=5800s"
+      },
+      {
+        "videoId": "qAbZe_GD42w",
+        "timestampSeconds": 5821,
+        "videoTitle": "FOMC special | 16 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-16",
+        "url": "https://www.youtube.com/watch?v=qAbZe_GD42w&t=5821s"
+      },
+      {
+        "videoId": "qAbZe_GD42w",
+        "timestampSeconds": 5844,
+        "videoTitle": "FOMC special | 16 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-16",
+        "url": "https://www.youtube.com/watch?v=qAbZe_GD42w&t=5844s"
+      },
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 3261,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=3261s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "Date inferred from the stream where he described it. On 17 Sep he was still heavily short at the open, then closed most of his shorts and tried longs. Not stated which ones were closed.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-09-16-UNKNOWN-short",
+    "ticker": "UNKNOWN",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-09-16",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-09-17",
+        "price": null,
+        "sizeFraction": null,
+        "reason": "Closed most shorts at the open on 17 Sep"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Shorts into the FOMC on a bounce into the declining 9 EMA",
+    "thesis": "QQQ bounced into the declining daily 9 EMA before the Fed decision; he added shorts with tight risk early in the morning.",
+    "outcome": "unknown",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "qAbZe_GD42w",
+        "timestampSeconds": 245,
+        "videoTitle": "FOMC special | 16 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-16",
+        "url": "https://www.youtube.com/watch?v=qAbZe_GD42w&t=245s"
+      },
+      {
+        "videoId": "qAbZe_GD42w",
+        "timestampSeconds": 268,
+        "videoTitle": "FOMC special | 16 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-16",
+        "url": "https://www.youtube.com/watch?v=qAbZe_GD42w&t=268s"
+      },
+      {
+        "videoId": "qAbZe_GD42w",
+        "timestampSeconds": 343,
+        "videoTitle": "FOMC special | 16 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-16",
+        "url": "https://www.youtube.com/watch?v=qAbZe_GD42w&t=343s"
+      },
+      {
+        "videoId": "qAbZe_GD42w",
+        "timestampSeconds": 488,
+        "videoTitle": "FOMC special | 16 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-16",
+        "url": "https://www.youtube.com/watch?v=qAbZe_GD42w&t=488s"
+      },
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 3261,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=3261s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "He nearly got stopped on his semi short. Tickers and count not named. On 17 Sep he was still heavily short at the open, then closed most of his shorts and tried longs. Not stated which ones were closed.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-09-17-BMNR-long",
+    "ticker": "BMNR",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-09-17",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Breakout of the previous candle high on a pullback to the hourly 9 EMA",
+    "thesis": "Same idea as MSTR, entered a few minutes apart on stream; he also liked the 15-minute EMA crossover before the pullback.",
+    "outcome": "open",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 347,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=347s"
+      },
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 1573,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=1573s"
+      },
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 3119,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=3119s"
+      },
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 3141,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=3141s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "On 21 Sep he planned to sell some, either with COIN or on another push into the gap area.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-09-17-IREN-long",
+    "ticker": "IREN",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-09-17",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-09-17",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "5-minute candle breakout",
+    "thesis": "",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 391,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=391s"
+      },
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 3601,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=3601s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "First entry of the day, stopped out.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-09-17-IREN-long-2",
+    "ticker": "IREN",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-09-17",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "5-minute candle breakout above clustered EMAs",
+    "thesis": "IREN gapped up about 6.5%, held the 50 and stayed above the 21 with all EMAs clustered. After stopping him out it snapped back above the 15-minute EMAs and went sideways for an hour. Daily showed its first higher low after the correction, a strong push, a gentle pullback and a gap up into the EMAs.",
+    "outcome": "open",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 3470,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=3470s"
+      },
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 3492,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=3492s"
+      },
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 3512,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=3512s"
+      },
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 3553,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=3553s"
+      },
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 3624,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=3624s"
+      },
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 3645,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=3645s"
+      },
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 3667,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=3667s"
+      },
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 3690,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=3690s"
+      },
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 3710,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=3710s"
+      },
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 3730,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=3730s"
+      },
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 3751,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=3751s"
+      }
+    ],
+    "confidence": "stated",
+    "notes": "Entered about 90 minutes after the open, above all EMAs and the previous candle high, close to the daily 9 EMA.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-09-17-MSTR-long",
+    "ticker": "MSTR",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-09-17",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-09-17",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Pullback into converging hourly EMAs",
+    "thesis": "After several crypto fakeouts he waited for a pullback toward the weekly EMAs instead of chasing. Bitcoin tried to break out, got rejected, then buyers stepped in at the converging hourly EMAs; MSTR showed relative strength to Bitcoin.",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 347,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=347s"
+      },
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 3193,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=3193s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "Stopped out on the first try the same day.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-09-17-MSTR-long-2",
+    "ticker": "MSTR",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-09-17",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-09-21",
+        "price": null,
+        "sizeFraction": null,
+        "reason": "Sold some into strength"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Re-entry a few candles later",
+    "thesis": "Breakout then pullback into the rising 60-minute 9 EMA. He plays crypto more aggressively on short time frames because it moves fast once it starts.",
+    "outcome": "open",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 1321,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=1321s"
+      },
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 2867,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=2867s"
+      },
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 2944,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=2944s"
+      },
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 3193,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=3193s"
+      },
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 3214,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=3214s"
+      },
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 3302,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=3302s"
+      },
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 3381,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=3381s"
+      },
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 3401,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=3401s"
+      },
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 3422,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=3422s"
+      }
+    ],
+    "confidence": "stated",
+    "notes": "Same size as the first try, about 22 to 23%, but a tighter stop so risk was only about 0.15% of his account. It came about 90 minutes after the open when he had already been stopped out of two or three longs and nearly skipped it; he calls it a big improvement. On 21 Sep he sold some into strength. https://www.youtube.com/watch?v=2lJj3qrHkso&t=1321s, 0:22:01: 'I saw some micro strategy into strength around 20%' unclear.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-09-17-NBIS-long",
+    "ticker": "NBIS",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-09-17",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-09-17",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": null,
+    "thesis": "",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 3532,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=3532s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "Stopped out, and it kept falling well below the 50 EMA.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-09-17-PLTR-long",
+    "ticker": "PLTR",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-09-17",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-09-18",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": null,
+    "thesis": "",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 5280,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=5280s"
+      },
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 5304,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=5304s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "Stopped out on Friday when IGV gapped up and faded.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-09-17-SPCX-long",
+    "ticker": "SPCX",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-09-17",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-09-18",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Tight stop under the 15-minute bar low",
+    "thesis": "SPCX has a slow ADR, so he tried for the tightest stop he could.",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 4053,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=4053s"
+      },
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 4076,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=4076s"
+      },
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 4098,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=4098s"
+      },
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 4163,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=4163s"
+      },
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 4189,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=4189s"
+      }
+    ],
+    "confidence": "stated",
+    "notes": "Stop about 1.3% under the 15-minute bar low, still above the daily low; stopped out the next day.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-09-17-TSLA-long",
+    "ticker": "TSLA",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-09-17",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-09-17",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": null,
+    "thesis": "",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 5628,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=5628s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "Stopped out.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-09-18-COIN-long",
+    "ticker": "COIN",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-09-18",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Anchored VWAP pullback, breakout of the previous candle",
+    "thesis": "COIN lagged other liquid crypto names but gapped only slightly above the 9 EMA. On the daily it overshot the 50 EMA, reclaimed it next day with a strong close, and he says COIN tends to lock out rallies after consolidations.",
+    "outcome": "open",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 1521,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=1521s"
+      },
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 5115,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=5115s"
+      },
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 5136,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=5136s"
+      },
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 5157,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=5157s"
+      },
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 5178,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=5178s"
+      },
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 5198,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=5198s"
+      },
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 5219,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=5219s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "He planned to take some off near the weekly 150 EMA.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-09-18-CRWD-long",
+    "ticker": "CRWD",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-09-18",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-09-18",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "1-minute pullback to the rising 9 EMA",
+    "thesis": "Similar to PANW.",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 5903,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=5903s"
+      },
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 5926,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=5926s"
+      },
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 5947,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=5947s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "Stopped out together with PANW.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-09-18-CRWD-long-2",
+    "ticker": "CRWD",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-09-18",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-09-21",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "5-minute breakout re-entry",
+    "thesis": "",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 558,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=558s"
+      },
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 600,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=600s"
+      },
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 5947,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=5947s"
+      },
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 5967,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=5967s"
+      }
+    ],
+    "confidence": "stated",
+    "notes": "Stopped out at the open on 21 Sep.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-09-18-HOOD-long",
+    "ticker": "HOOD",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-09-18",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "1-minute entry on a pullback after a gap up",
+    "thesis": "HOOD made an inside day on Thursday after a big gap up, found support at the 60-minute 9 EMA and closed near the high. Crypto strength also pointed him to HOOD.",
+    "outcome": "open",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 4693,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=4693s"
+      },
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 4716,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=4716s"
+      },
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 4737,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=4737s"
+      },
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 4809,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=4809s"
+      },
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 4831,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=4831s"
+      },
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 4851,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=4851s"
+      },
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 4872,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=4872s"
+      },
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 4893,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=4893s"
+      },
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 5095,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=5095s"
+      }
+    ],
+    "confidence": "stated",
+    "notes": "Waited for the 1-minute candle close and entered on the next minute.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-09-18-PANW-long",
+    "ticker": "PANW",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-09-18",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-09-18",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "5-minute candle breakout at the 60-minute 50 EMA",
+    "thesis": "Lined up with the 60-minute 50 EMA and prior days.",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 5714,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=5714s"
+      },
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 5735,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=5735s"
+      },
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 5762,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=5762s"
+      },
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 5787,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=5787s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "It kept falling for half an hour below the 50 EMA to the anchored VWAP and 150 EMA. Cyber names were much weaker than other software.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-09-18-PANW-long-2",
+    "ticker": "PANW",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-09-18",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-09-18",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Breakout after going sideways at the lows",
+    "thesis": "PANW went sideways for 10 to 15 minutes at the anchored VWAP and daily 21 EMA, which gave him time to decide.",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 5807,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=5807s"
+      },
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 5827,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=5827s"
+      },
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 5847,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=5847s"
+      },
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 5869,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=5869s"
+      },
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 5947,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=5947s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "He hesitated because the 15-minute EMAs were turning down but took it. Stopped out along with CRWD.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-09-18-PLTR-long-2",
+    "ticker": "PLTR",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-09-18",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-09-18",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "1-minute candle breakout",
+    "thesis": "",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 5516,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=5516s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "Stopped out.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-09-18-PLTR-long-3",
+    "ticker": "PLTR",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-09-18",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "1-minute candle breakout at the rising 21 EMA",
+    "thesis": "PLTR was one of the strongest software stocks and faded to the 21 EMA. SPY and IGV had the rising 9 EMA below price, the market and software were closing strong, and IGV's weekly was finding support at the weekly 9 below its base high.",
+    "outcome": "open",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 5324,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=5324s"
+      },
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 5344,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=5344s"
+      },
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 5366,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=5366s"
+      },
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 5386,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=5386s"
+      },
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 5407,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=5407s"
+      },
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 5429,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=5429s"
+      },
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 5454,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=5454s"
+      },
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 5474,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=5474s"
+      },
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 5494,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=5494s"
+      },
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 5516,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=5516s"
+      },
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 5543,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=5543s"
+      }
+    ],
+    "confidence": "stated",
+    "notes": "Re-entry with a 0.3% stop.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-09-18-SNDK-long",
+    "ticker": "SNDK",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-09-18",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Wick play: pullback to the anchored VWAP after opening at the prior upper wick",
+    "thesis": "Memory names gapped up near the prior day's high. He thought of Oliver Kell's wick play and, after hesitating on the opening range breakout, bought the third-minute pullback into the anchored VWAP.",
+    "outcome": "open",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 4461,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=4461s"
+      },
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 4482,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=4482s"
+      },
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 4504,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=4504s"
+      },
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 4527,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=4527s"
+      },
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 4551,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=4551s"
+      },
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 4571,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=4571s"
+      },
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 4594,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=4594s"
+      },
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 4616,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=4616s"
+      },
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 5095,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=5095s"
+      }
+    ],
+    "confidence": "stated",
+    "notes": "He called himself lucky on this one and had already accepted the loss before entering.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-09-18-SPCX-long-2",
+    "ticker": "SPCX",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-09-18",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-09-18",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "5-minute breakout near the hourly 21 EMA",
+    "thesis": "",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 6000,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=6000s"
+      },
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 6021,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=6021s"
+      },
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 6044,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=6044s"
+      }
+    ],
+    "confidence": "stated",
+    "notes": "Stopped out.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-09-18-SPCX-long-3",
+    "ticker": "SPCX",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-09-18",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Pullback to the daily 9 and hourly 50 EMA after a failed breakdown",
+    "thesis": "After the shakeout and failed breakdown, and after losses trying to short SPCX, he figured if the short side was wrong it was time for the long.",
+    "outcome": "open",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 6044,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=6044s"
+      },
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 6066,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=6066s"
+      },
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 6091,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=6091s"
+      },
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 6111,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=6111s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "His last trade on 18 Sep.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-09-18-TSLA-long-2",
+    "ticker": "TSLA",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-09-18",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "5-minute candle breakout at converging daily EMAs",
+    "thesis": "Pullback into the daily 9 and 50 EMA where they converge, overshooting the VWAP anchored to the swing high.",
+    "outcome": "open",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 5628,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=5628s"
+      },
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 5649,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=5649s"
+      },
+      {
+        "videoId": "2lJj3qrHkso",
+        "timestampSeconds": 5669,
+        "videoTitle": "Long entries | 21 Sep 2026",
+        "videoType": "stream",
+        "date": "2026-09-21",
+        "url": "https://www.youtube.com/watch?v=2lJj3qrHkso&t=5669s"
+      }
+    ],
+    "confidence": "stated",
+    "notes": "",
+    "priceCheck": null
   }
 ]
