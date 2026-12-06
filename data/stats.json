@@ -1,0 +1,373 @@
+{
+  "basis": "status taken and outcomeStated true",
+  "allTrades": 445,
+  "byStatus": {
+    "reviewed": 23,
+    "taken": 386,
+    "planned": 36
+  },
+  "takenByOutcome": {
+    "win": 20,
+    "unknown": 121,
+    "loss": 157,
+    "open": 82,
+    "scratch": 6
+  },
+  "caveat": "He names stop-outs far more often than wins. Most exits into strength or weakness carry no stated result, so those trades sit under unknown and the stated-outcome win rate understates his real one.",
+  "overall": {
+    "trades": 167,
+    "wins": 12,
+    "losses": 150,
+    "scratches": 5,
+    "winRate": 0.0741,
+    "tradesWithR": 0,
+    "avgR": null,
+    "totalR": null
+  },
+  "byDirection": {
+    "long": {
+      "trades": 106,
+      "wins": 6,
+      "losses": 98,
+      "scratches": 2,
+      "winRate": 0.0577,
+      "tradesWithR": 0,
+      "avgR": null,
+      "totalR": null
+    },
+    "short": {
+      "trades": 61,
+      "wins": 6,
+      "losses": 52,
+      "scratches": 3,
+      "winRate": 0.1034,
+      "tradesWithR": 0,
+      "avgR": null,
+      "totalR": null
+    }
+  },
+  "byMonth": {
+    "2025-10": {
+      "trades": 3,
+      "wins": 2,
+      "losses": 1,
+      "scratches": 0,
+      "winRate": 0.6667,
+      "tradesWithR": 0,
+      "avgR": null,
+      "totalR": null
+    },
+    "2025-12": {
+      "trades": 6,
+      "wins": 0,
+      "losses": 6,
+      "scratches": 0,
+      "winRate": 0.0,
+      "tradesWithR": 0,
+      "avgR": null,
+      "totalR": null
+    },
+    "2026-01": {
+      "trades": 8,
+      "wins": 3,
+      "losses": 4,
+      "scratches": 1,
+      "winRate": 0.4286,
+      "tradesWithR": 0,
+      "avgR": null,
+      "totalR": null
+    },
+    "2026-02": {
+      "trades": 13,
+      "wins": 1,
+      "losses": 11,
+      "scratches": 1,
+      "winRate": 0.0833,
+      "tradesWithR": 0,
+      "avgR": null,
+      "totalR": null
+    },
+    "2026-03": {
+      "trades": 12,
+      "wins": 2,
+      "losses": 10,
+      "scratches": 0,
+      "winRate": 0.1667,
+      "tradesWithR": 0,
+      "avgR": null,
+      "totalR": null
+    },
+    "2026-04": {
+      "trades": 28,
+      "wins": 1,
+      "losses": 26,
+      "scratches": 1,
+      "winRate": 0.037,
+      "tradesWithR": 0,
+      "avgR": null,
+      "totalR": null
+    },
+    "2026-05": {
+      "trades": 12,
+      "wins": 0,
+      "losses": 11,
+      "scratches": 1,
+      "winRate": 0.0,
+      "tradesWithR": 0,
+      "avgR": null,
+      "totalR": null
+    },
+    "2026-06": {
+      "trades": 16,
+      "wins": 1,
+      "losses": 15,
+      "scratches": 0,
+      "winRate": 0.0625,
+      "tradesWithR": 0,
+      "avgR": null,
+      "totalR": null
+    },
+    "2026-07": {
+      "trades": 21,
+      "wins": 1,
+      "losses": 20,
+      "scratches": 0,
+      "winRate": 0.0476,
+      "tradesWithR": 0,
+      "avgR": null,
+      "totalR": null
+    },
+    "2026-08": {
+      "trades": 14,
+      "wins": 0,
+      "losses": 14,
+      "scratches": 0,
+      "winRate": 0.0,
+      "tradesWithR": 0,
+      "avgR": null,
+      "totalR": null
+    },
+    "2026-09": {
+      "trades": 16,
+      "wins": 0,
+      "losses": 16,
+      "scratches": 0,
+      "winRate": 0.0,
+      "tradesWithR": 0,
+      "avgR": null,
+      "totalR": null
+    },
+    "2026-10": {
+      "trades": 10,
+      "wins": 1,
+      "losses": 9,
+      "scratches": 0,
+      "winRate": 0.1,
+      "tradesWithR": 0,
+      "avgR": null,
+      "totalR": null
+    },
+    "2026-11": {
+      "trades": 4,
+      "wins": 0,
+      "losses": 3,
+      "scratches": 1,
+      "winRate": 0.0,
+      "tradesWithR": 0,
+      "avgR": null,
+      "totalR": null
+    },
+    "undated": {
+      "trades": 4,
+      "wins": 0,
+      "losses": 4,
+      "scratches": 0,
+      "winRate": 0.0,
+      "tradesWithR": 0,
+      "avgR": null,
+      "totalR": null
+    }
+  },
+  "byTicker": {
+    "AAOI": {
+      "trades": 5,
+      "wins": 0,
+      "losses": 5,
+      "scratches": 0,
+      "winRate": 0.0,
+      "tradesWithR": 0,
+      "avgR": null,
+      "totalR": null
+    },
+    "CAR": {
+      "trades": 5,
+      "wins": 0,
+      "losses": 5,
+      "scratches": 0,
+      "winRate": 0.0,
+      "tradesWithR": 0,
+      "avgR": null,
+      "totalR": null
+    },
+    "CRCL": {
+      "trades": 5,
+      "wins": 0,
+      "losses": 5,
+      "scratches": 0,
+      "winRate": 0.0,
+      "tradesWithR": 0,
+      "avgR": null,
+      "totalR": null
+    },
+    "FSLY": {
+      "trades": 4,
+      "wins": 0,
+      "losses": 4,
+      "scratches": 0,
+      "winRate": 0.0,
+      "tradesWithR": 0,
+      "avgR": null,
+      "totalR": null
+    },
+    "INTC": {
+      "trades": 3,
+      "wins": 0,
+      "losses": 3,
+      "scratches": 0,
+      "winRate": 0.0,
+      "tradesWithR": 0,
+      "avgR": null,
+      "totalR": null
+    },
+    "IONQ": {
+      "trades": 5,
+      "wins": 2,
+      "losses": 3,
+      "scratches": 0,
+      "winRate": 0.4,
+      "tradesWithR": 0,
+      "avgR": null,
+      "totalR": null
+    },
+    "IREN": {
+      "trades": 4,
+      "wins": 0,
+      "losses": 4,
+      "scratches": 0,
+      "winRate": 0.0,
+      "tradesWithR": 0,
+      "avgR": null,
+      "totalR": null
+    },
+    "MSTR": {
+      "trades": 5,
+      "wins": 0,
+      "losses": 5,
+      "scratches": 0,
+      "winRate": 0.0,
+      "tradesWithR": 0,
+      "avgR": null,
+      "totalR": null
+    },
+    "NBIS": {
+      "trades": 3,
+      "wins": 1,
+      "losses": 2,
+      "scratches": 0,
+      "winRate": 0.3333,
+      "tradesWithR": 0,
+      "avgR": null,
+      "totalR": null
+    },
+    "null": {
+      "trades": 4,
+      "wins": 0,
+      "losses": 4,
+      "scratches": 0,
+      "winRate": 0.0,
+      "tradesWithR": 0,
+      "avgR": null,
+      "totalR": null
+    },
+    "ONDS": {
+      "trades": 4,
+      "wins": 0,
+      "losses": 4,
+      "scratches": 0,
+      "winRate": 0.0,
+      "tradesWithR": 0,
+      "avgR": null,
+      "totalR": null
+    },
+    "PANW": {
+      "trades": 3,
+      "wins": 0,
+      "losses": 3,
+      "scratches": 0,
+      "winRate": 0.0,
+      "tradesWithR": 0,
+      "avgR": null,
+      "totalR": null
+    },
+    "QBTS": {
+      "trades": 3,
+      "wins": 0,
+      "losses": 3,
+      "scratches": 0,
+      "winRate": 0.0,
+      "tradesWithR": 0,
+      "avgR": null,
+      "totalR": null
+    },
+    "SLV": {
+      "trades": 3,
+      "wins": 1,
+      "losses": 1,
+      "scratches": 1,
+      "winRate": 0.5,
+      "tradesWithR": 0,
+      "avgR": null,
+      "totalR": null
+    },
+    "SNDK": {
+      "trades": 10,
+      "wins": 1,
+      "losses": 8,
+      "scratches": 1,
+      "winRate": 0.1111,
+      "tradesWithR": 0,
+      "avgR": null,
+      "totalR": null
+    },
+    "SPCX": {
+      "trades": 5,
+      "wins": 0,
+      "losses": 5,
+      "scratches": 0,
+      "winRate": 0.0,
+      "tradesWithR": 0,
+      "avgR": null,
+      "totalR": null
+    },
+    "TSLA": {
+      "trades": 4,
+      "wins": 0,
+      "losses": 4,
+      "scratches": 0,
+      "winRate": 0.0,
+      "tradesWithR": 0,
+      "avgR": null,
+      "totalR": null
+    },
+    "UNKNOWN": {
+      "trades": 12,
+      "wins": 0,
+      "losses": 12,
+      "scratches": 0,
+      "winRate": 0.0,
+      "tradesWithR": 0,
+      "avgR": null,
+      "totalR": null
+    }
+  }
+}

@@ -4,7 +4,7 @@ Unofficial archive of every trade Martin Luk takes, plans or reviews on YouTube 
 
 ## Current phase
 
-Phase 3 in progress. Pilot approved. Videos are processed oldest first in batches of about 10; `python3 scripts/trade_ops.py todo` lists what's left. After the 98 captioned streams, the 18 without captions get Whisper transcripts on the user's PC (`scripts/transcribe_missing.py`) and are extracted last.
+Phase 3 done for the 98 captioned videos (25 Nov 2025 to 30 Nov 2026): 445 trades (386 taken, 36 planned, 23 reviewed), data/stats.json written. Still to do: the 18 videos without captions, once the user runs Whisper on their PC (`scripts/transcribe_missing.py`); `python3 scripts/trade_ops.py todo` lists them after their transcripts land. Next is Phase 4, starting with the trade log page, shown to the user before the other pages.
 
 ## Decisions (Phase 0)
 
@@ -24,8 +24,11 @@ Phase 3 in progress. Pilot approved. Videos are processed oldest first in batche
 ## Open questions
 
 - Extraction rules (approved): `outcomeStated` is true only when he says the result for that trade, and stats use only these. Each attempt on a name is its own row. Setups he points out but didn't trade are recorded as status `reviewed`, trader `example`, with his reasoning in the thesis.
-- Per-video ops go through `python3 scripts/trade_ops.py apply ops.json` (add, update, addSources, addExits, appendNotes), then `normalize_trades.py` and `check_prices.py`. `trade_ops.py open` lists trades still open.
-- `data/period_stats.json` holds account-level figures he states (monthly and yearly returns, drawdowns, trade counts) that don't belong to one trade.
+- Per-video ops go through `python3 scripts/trade_ops.py apply ops.json` (add, update, addSources, addExits, appendNotes, set), then `normalize_trades.py` and `check_prices.py`. `trade_ops.py open` lists trades still open.
+- Unclear items: adds and updates take an `unclear` list of `{videoId, timestampSeconds, said}`. Each one is written into notes as `<video link>, <h:mm:ss>: '<what he said>' unclear.` Garbled tickers he never spells out are recorded as ticker UNKNOWN with such a note.
+- Instruments: inverse ETFs (SQQQ, SOXS, DUST, SNDQ, UVXY) are recorded as longs, with the bearish meaning in notes. When he says "the semi ETF" without a ticker, SOXL is used for shorts, except late October where the stream title names SOXX. Unnamed gold and silver positions use GLD and SLV. SpaceX trades as SPCX.
+- Stats caveat: he names stop-outs far more often than wins, so the stated-outcome win rate in stats.json (about 7%) understates his real one. stats.json carries a `caveat` field and `takenByOutcome`; the stats page must show both next to the win rate.
+- `data/period_stats.json` is a JSON array of account-level figures he states (monthly and yearly returns, drawdowns, trade counts) that don't belong to one trade.
 - 18 of 116 videos have no usable English captions:
   - 15 have no auto-captions at all: 7NKlKaRIW9g, FZkEYHznIKM, LcGmyo5ASt4, j-aVxAC5bWo, DkTMrA2_9Ts, 5bvxZzfFS3Q, f6w0PgDU8Rk, 0txFOZX96Hg, oaftA_3Hsu4, DaHgSqj8AWA, G3oc-Dv6Izs, EhTGyU44w9M, ghIBr65FY_I, I8QnaZwg7Qw, D6QDpPb2Pvg.
   - 3 were captioned in the wrong language because YouTube misdetected his speech: cxh5np47P9w (Filipino), soTk48wKouE and xZ5LigAsWec (Russian).
@@ -43,7 +46,10 @@ Trades are written by hand in a Claude Code session into data/trades.json. Sourc
 ```
 python scripts/normalize_trades.py   # validates, fills video title/type/date/url, sorts
 python scripts/check_prices.py       # flags entry/exit prices outside the day's high-low (0.5% tolerance)
+python scripts/build_stats.py        # writes data/stats.json from taken trades with outcomeStated true
 ```
+
+`update.py` runs fetch, normalize and stats in one go. Extraction itself still happens in a Claude Code session between fetch and stats.
 
 ## Rerun the pipeline
 
