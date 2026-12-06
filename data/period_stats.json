@@ -1,0 +1,8 @@
+[
+  {"period": "2025-12", "trades": 74, "winners": 9, "losers": 65, "maxDrawdownPercent": 26, "returnPercent": null,
+   "statement": "74 trades in December, 9 winners and 65 losers, 26% drawdown. About 46% were random trades, 20% A trades, 34% B trades.",
+   "sources": [{"videoId": "IgiOMLGVD_A", "timestampSeconds": 4043}]},
+  {"period": "2025", "trades": 1100, "winners": null, "losers": null, "maxDrawdownPercent": 26, "returnPercent": 969,
+   "statement": "Ended 2025 up 969% after taking roughly 1,000-1,100 trades. Goal for 2026: fewer random trades, ideally under 800.",
+   "sources": [{"videoId": "IgiOMLGVD_A", "timestampSeconds": 4419}, {"videoId": "IgiOMLGVD_A", "timestampSeconds": 6225}]}
+]

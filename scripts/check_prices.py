@@ -8,6 +8,20 @@ ROOT = Path(__file__).resolve().parent.parent
 TRADES = ROOT / "data" / "trades.json"
 
 
+_splits = {}
+
+
+def split_factor(ticker, day):
+    if ticker not in _splits:
+        s = yf.Ticker(ticker).splits
+        _splits[ticker] = [(idx.date(), float(r)) for idx, r in s.items()]
+    factor = 1.0
+    for d, ratio in _splits[ticker]:
+        if d > date.fromisoformat(day):
+            factor *= ratio
+    return factor
+
+
 def day_range(ticker, day):
     d = date.fromisoformat(day)
     df = yf.download(ticker, start=d.isoformat(), end=(d + timedelta(days=1)).isoformat(),
@@ -15,7 +29,8 @@ def day_range(ticker, day):
     if df.empty:
         return None
     row = df.iloc[0]
-    return float(row["Low"]), float(row["High"])
+    f = split_factor(ticker, day)
+    return float(row["Low"]) * f, float(row["High"]) * f
 
 
 def main():

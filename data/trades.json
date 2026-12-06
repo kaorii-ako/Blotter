@@ -1,5 +1,39 @@
 [
   {
+    "id": "2025-09-09-OKLO-long-example",
+    "ticker": "OKLO",
+    "market": "US",
+    "direction": "long",
+    "status": "reviewed",
+    "trader": "example",
+    "entryDate": "2025-09-09",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Inside day with tight EMAs, two reversals from the 50 EMA",
+    "thesis": "He likes the inside day, the tightly packed 9 and 21 EMA, two reversals off the daily 50, and a 5-6 week weekly flag holding the 9. It sat under the EMAs, so a lower win rate than a breakout above them.",
+    "outcome": "unknown",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "YDDP_Wswt_Q",
+        "timestampSeconds": 3869,
+        "videoTitle": "Short the bounce | 15 Dec 2025",
+        "videoType": "stream",
+        "date": "2025-12-15",
+        "url": "https://www.youtube.com/watch?v=YDDP_Wswt_Q&t=3869s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "Answer to a viewer question about OKLO on 9 Sep.",
+    "priceCheck": null
+  },
+  {
     "id": "2025-10-01-ACHR-long",
     "ticker": "ACHR",
     "market": "US",
@@ -324,12 +358,19 @@
     "entryPrice": null,
     "stopPrice": null,
     "triggerLevel": null,
-    "exits": [],
+    "exits": [
+      {
+        "date": "2025-12-11",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out on a deep shakeout"
+      }
+    ],
     "positionSize": null,
     "riskPercent": null,
-    "setup": "Pullback to the 5-minute 9 EMA",
+    "setup": "5-minute pullback breakout, hourly range breakout near the anchored VWAP",
     "thesis": "Up about 45% in a few days after weeks of sideways action, liquid, and holding the rising EMAs while the indices fell. The weekly base is about two years long.",
-    "outcome": "open",
+    "outcome": "unknown",
     "outcomeStated": false,
     "rMultiple": null,
     "pnlStated": null,
@@ -349,29 +390,256 @@
         "videoType": "stream",
         "date": "2025-11-25",
         "url": "https://www.youtube.com/watch?v=56ECvN_79n0&t=3998s"
+      },
+      {
+        "videoId": "uN-4AR4OKYU",
+        "timestampSeconds": 226,
+        "videoTitle": "Waiting | 2 Dec 2025",
+        "videoType": "stream",
+        "date": "2025-12-02",
+        "url": "https://www.youtube.com/watch?v=uN-4AR4OKYU&t=226s"
+      },
+      {
+        "videoId": "BSfQZcij4yo",
+        "timestampSeconds": 426,
+        "videoTitle": "Panic sell | 12 Dec 2025",
+        "videoType": "stream",
+        "date": "2025-12-12",
+        "url": "https://www.youtube.com/watch?v=BSfQZcij4yo&t=426s"
+      },
+      {
+        "videoId": "BSfQZcij4yo",
+        "timestampSeconds": 2073,
+        "videoTitle": "Panic sell | 12 Dec 2025",
+        "videoType": "stream",
+        "date": "2025-12-12",
+        "url": "https://www.youtube.com/watch?v=BSfQZcij4yo&t=2073s"
       }
     ],
     "confidence": "partial",
-    "notes": "Captions say 'RIF healing'. Planned as the main idea for the week, then filled the same day. Says he doesn't know the catalyst.",
+    "notes": "Captions say 'RIF healing'. Planned as the main idea for the week, then filled the same day. Says he doesn't know the catalyst. On 2 Dec he says he bought right after the 25 Nov stream ended, on the 5-minute pullback breakout, with hourly EMAs converging near the anchored VWAP. Still open on 2 Dec. Stopped out on 11 Dec; it rallied about 16% after the next open. He says he couldn't let the trade go back to break-even, which suggests the stop sat near or above entry, but he doesn't state the result.",
     "priceCheck": null
   },
   {
-    "id": "2025-11-25-TSLA-long-plan",
-    "ticker": "TSLA",
+    "id": "2025-12-01-CSIQ-long",
+    "ticker": "CSIQ",
     "market": "US",
     "direction": "long",
-    "status": "planned",
+    "status": "taken",
     "trader": "Martin Luk",
-    "entryDate": null,
+    "entryDate": "2025-12-01",
     "entryPrice": null,
     "stopPrice": null,
     "triggerLevel": null,
-    "exits": [],
+    "exits": [
+      {
+        "date": "2025-12-01",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out later that day"
+      }
+    ],
     "positionSize": null,
     "riskPercent": null,
-    "setup": "Weekly VCP breakout from a four-year base",
-    "thesis": "Sideways since November 2021 with higher lows on the weekly; pullbacks contract 75%, 53%, 23%, 17%. Still under the key daily moving averages.",
-    "outcome": "not-taken",
+    "setup": "5-minute breakout",
+    "thesis": "Tried the 5-minute breakout on 1 Dec; it stopped him out later the same day.",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "uN-4AR4OKYU",
+        "timestampSeconds": 989,
+        "videoTitle": "Waiting | 2 Dec 2025",
+        "videoType": "stream",
+        "date": "2025-12-02",
+        "url": "https://www.youtube.com/watch?v=uN-4AR4OKYU&t=989s"
+      },
+      {
+        "videoId": "IgiOMLGVD_A",
+        "timestampSeconds": 5738,
+        "videoTitle": "26% Dec drawdown | 7 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-07",
+        "url": "https://www.youtube.com/watch?v=IgiOMLGVD_A&t=5738s"
+      }
+    ],
+    "confidence": "stated",
+    "notes": "On 7 Jan he says both CSIQ breakout buys hit slippage and lost more than planned.",
+    "priceCheck": null
+  },
+  {
+    "id": "2025-12-01-CSIQ-long-2",
+    "ticker": "CSIQ",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2025-12-01",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2025-12-02",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out the next day, with slippage"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Breakout re-entry",
+    "thesis": "Re-bought CSIQ after the first 5-minute breakout stopped him out; stopped again the next day.",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": "larger loss than planned (slippage)",
+    "sources": [
+      {
+        "videoId": "IgiOMLGVD_A",
+        "timestampSeconds": 5738,
+        "videoTitle": "26% Dec drawdown | 7 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-07",
+        "url": "https://www.youtube.com/watch?v=IgiOMLGVD_A&t=5738s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "He says 'Monday'; matched to 1 Dec because the 2 Dec stream reports the first CSIQ stop on 1 Dec.",
+    "priceCheck": null
+  },
+  {
+    "id": "2025-12-01-LMND-long",
+    "ticker": "LMND",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2025-12-01",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2025-12-02",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "5-minute breakout on the second dip",
+    "thesis": "Showed relative strength through the pullback and found support on the 15-minute 150 EMA. He missed the cleaner 25 Nov entry at the anchored VWAP and 9 EMA and bought the 5-minute breakout on the second dip instead.",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "uN-4AR4OKYU",
+        "timestampSeconds": 814,
+        "videoTitle": "Waiting | 2 Dec 2025",
+        "videoType": "stream",
+        "date": "2025-12-02",
+        "url": "https://www.youtube.com/watch?v=uN-4AR4OKYU&t=814s"
+      },
+      {
+        "videoId": "uN-4AR4OKYU",
+        "timestampSeconds": 925,
+        "videoTitle": "Waiting | 2 Dec 2025",
+        "videoType": "stream",
+        "date": "2025-12-02",
+        "url": "https://www.youtube.com/watch?v=uN-4AR4OKYU&t=925s"
+      },
+      {
+        "videoId": "uN-4AR4OKYU",
+        "timestampSeconds": 5078,
+        "videoTitle": "Waiting | 2 Dec 2025",
+        "videoType": "stream",
+        "date": "2025-12-02",
+        "url": "https://www.youtube.com/watch?v=uN-4AR4OKYU&t=5078s"
+      }
+    ],
+    "confidence": "stated",
+    "notes": "Captions say 'lemonade'.",
+    "priceCheck": null
+  },
+  {
+    "id": "2025-12-01-ONDS-long",
+    "ticker": "ONDS",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2025-12-01",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2025-12-01",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "5-minute candle breakout on a bounce",
+    "thesis": "Tried a 5-minute breakout on the bounce. Hourly EMAs were declining but converging.",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "uN-4AR4OKYU",
+        "timestampSeconds": 1011,
+        "videoTitle": "Waiting | 2 Dec 2025",
+        "videoType": "stream",
+        "date": "2025-12-02",
+        "url": "https://www.youtube.com/watch?v=uN-4AR4OKYU&t=1011s"
+      },
+      {
+        "videoId": "_ko_4ity85A",
+        "timestampSeconds": 2969,
+        "videoTitle": "IWM outperformance | 8 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-08",
+        "url": "https://www.youtube.com/watch?v=_ko_4ity85A&t=2969s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "Captions say 'OMDS' and 'ODS'; read as ONDS. On 8 Jan he notes ONDS went on to rally about 70% after he was stopped out in early December.",
+    "priceCheck": null
+  },
+  {
+    "id": "2025-12-01-TSLL-long",
+    "ticker": "TSLL",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2025-12-01",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2025-12-12",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Closed as the market reversed; didn't want to risk a close below the 9 EMA he couldn't watch"
+      }
+    ],
+    "positionSize": "pretty huge (his words)",
+    "riskPercent": null,
+    "setup": "Pullback, 1-minute candle breakout above all EMAs / 5-minute opening range high",
+    "thesis": "Weekly is a classic VCP and cup with handle after a four-year base, and he sees TSLA and RIVN as the next leaders if the market turns. Bought the 1 Dec pullback via a 2x ETF with the stop at the low of day, about 2%.",
+    "outcome": "unknown",
     "outcomeStated": false,
     "rMultiple": null,
     "pnlStated": null,
@@ -391,10 +659,3068 @@
         "videoType": "stream",
         "date": "2025-11-25",
         "url": "https://www.youtube.com/watch?v=56ECvN_79n0&t=1758s"
+      },
+      {
+        "videoId": "uN-4AR4OKYU",
+        "timestampSeconds": 435,
+        "videoTitle": "Waiting | 2 Dec 2025",
+        "videoType": "stream",
+        "date": "2025-12-02",
+        "url": "https://www.youtube.com/watch?v=uN-4AR4OKYU&t=435s"
+      },
+      {
+        "videoId": "BSfQZcij4yo",
+        "timestampSeconds": 817,
+        "videoTitle": "Panic sell | 12 Dec 2025",
+        "videoType": "stream",
+        "date": "2025-12-12",
+        "url": "https://www.youtube.com/watch?v=BSfQZcij4yo&t=817s"
+      },
+      {
+        "videoId": "BSfQZcij4yo",
+        "timestampSeconds": 4855,
+        "videoTitle": "Panic sell | 12 Dec 2025",
+        "videoType": "stream",
+        "date": "2025-12-12",
+        "url": "https://www.youtube.com/watch?v=BSfQZcij4yo&t=4855s"
+      },
+      {
+        "videoId": "BSfQZcij4yo",
+        "timestampSeconds": 5314,
+        "videoTitle": "Panic sell | 12 Dec 2025",
+        "videoType": "stream",
+        "date": "2025-12-12",
+        "url": "https://www.youtube.com/watch?v=BSfQZcij4yo&t=5314s"
+      },
+      {
+        "videoId": "YDDP_Wswt_Q",
+        "timestampSeconds": 678,
+        "videoTitle": "Short the bounce | 15 Dec 2025",
+        "videoType": "stream",
+        "date": "2025-12-15",
+        "url": "https://www.youtube.com/watch?v=YDDP_Wswt_Q&t=678s"
+      },
+      {
+        "videoId": "YDDP_Wswt_Q",
+        "timestampSeconds": 2785,
+        "videoTitle": "Short the bounce | 15 Dec 2025",
+        "videoType": "stream",
+        "date": "2025-12-15",
+        "url": "https://www.youtube.com/watch?v=YDDP_Wswt_Q&t=2785s"
       }
     ],
     "confidence": "partial",
-    "notes": "Named as a main idea with Rivian, but no trigger level given.",
+    "notes": "Named as a main idea with Rivian, but no trigger level given. Planned 25 Nov, entered 1 Dec through a 2x TSLA ETF (not named). Stop about 2%, wider than his usual 1.5%. He says the better entry was 26 Nov, at the pullback to the hourly 21 EMA and daily 50 EMA, which he missed. Nearly stopped out on 1 Dec. On 12 Dec he names the instrument as TSLL, the 2x TSLA ETF. Result not stated. On 15 Dec he calls the sale a panic sell and regrets it as TSLA tried to break out. Reasons he gives: lots of strong reversals at declining EMAs, and he avoids holding longs and shorts at the same time.",
+    "priceCheck": null
+  },
+  {
+    "id": "2025-12-02-BLSH-long-example",
+    "ticker": "BLSH",
+    "market": "US",
+    "direction": "long",
+    "status": "reviewed",
+    "trader": "example",
+    "entryDate": "2025-12-02",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Inside day breakout",
+    "thesis": "Broke out of the prior day's inside day; he says it could be an entry.",
+    "outcome": "unknown",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "uN-4AR4OKYU",
+        "timestampSeconds": 4011,
+        "videoTitle": "Waiting | 2 Dec 2025",
+        "videoType": "stream",
+        "date": "2025-12-02",
+        "url": "https://www.youtube.com/watch?v=uN-4AR4OKYU&t=4011s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "Captions say 'Bullfire'; read as BLSH (Bullish).",
+    "priceCheck": null
+  },
+  {
+    "id": "2025-12-02-HOOD-long-example",
+    "ticker": "HOOD",
+    "market": "US",
+    "direction": "long",
+    "status": "reviewed",
+    "trader": "example",
+    "entryDate": "2025-12-02",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Prior day high breakout",
+    "thesis": "Not ideal, but the prior day high breakout could work with very tight risk.",
+    "outcome": "unknown",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "uN-4AR4OKYU",
+        "timestampSeconds": 4712,
+        "videoTitle": "Waiting | 2 Dec 2025",
+        "videoType": "stream",
+        "date": "2025-12-02",
+        "url": "https://www.youtube.com/watch?v=uN-4AR4OKYU&t=4712s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "",
+    "priceCheck": null
+  },
+  {
+    "id": "2025-12-02-SOFI-long-example",
+    "ticker": "SOFI",
+    "market": "US",
+    "direction": "long",
+    "status": "reviewed",
+    "trader": "example",
+    "entryDate": "2025-12-02",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Prior day high breakout",
+    "thesis": "The breakout from the prior day high could have been an entry.",
+    "outcome": "unknown",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "uN-4AR4OKYU",
+        "timestampSeconds": 4555,
+        "videoTitle": "Waiting | 2 Dec 2025",
+        "videoType": "stream",
+        "date": "2025-12-02",
+        "url": "https://www.youtube.com/watch?v=uN-4AR4OKYU&t=4555s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "Captions say 'This so far'; read as SOFI.",
+    "priceCheck": null
+  },
+  {
+    "id": "2025-12-02-UNKNOWN-long",
+    "ticker": null,
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2025-12-02",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Undercut of the anchored VWAP, pullback toward the 9 EMA",
+    "thesis": "Bought live on stream after an undercut of the anchored VWAP while the market bounced strongly. He mentions a 3% stop, then says he'll use about 2%.",
+    "outcome": "unknown",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "uN-4AR4OKYU",
+        "timestampSeconds": 4230,
+        "videoTitle": "Waiting | 2 Dec 2025",
+        "videoType": "stream",
+        "date": "2025-12-02",
+        "url": "https://www.youtube.com/watch?v=uN-4AR4OKYU&t=4230s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "Ticker not named on the recording. Nearby level '760ish' (9 EMA); no common name traded near 760, 76 or 7.60 that day in a quick check. He calls it 'a 5% trade', meaning unclear.",
+    "priceCheck": null
+  },
+  {
+    "id": "2025-12-12-AMD-short-example",
+    "ticker": "AMD",
+    "market": "US",
+    "direction": "short",
+    "status": "reviewed",
+    "trader": "example",
+    "entryDate": "2025-12-12",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Rejection from the daily 21 EMA",
+    "thesis": "Reversed from the daily 21 EMA and the hourly 150 EMA. He regrets not taking the short as the market rolled over.",
+    "outcome": "unknown",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "BSfQZcij4yo",
+        "timestampSeconds": 1427,
+        "videoTitle": "Panic sell | 12 Dec 2025",
+        "videoType": "stream",
+        "date": "2025-12-12",
+        "url": "https://www.youtube.com/watch?v=BSfQZcij4yo&t=1427s"
+      },
+      {
+        "videoId": "BSfQZcij4yo",
+        "timestampSeconds": 5866,
+        "videoTitle": "Panic sell | 12 Dec 2025",
+        "videoType": "stream",
+        "date": "2025-12-12",
+        "url": "https://www.youtube.com/watch?v=BSfQZcij4yo&t=5866s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "A trade he missed.",
+    "priceCheck": null
+  },
+  {
+    "id": "2025-12-12-LUMN-long-example",
+    "ticker": "LUMN",
+    "market": "US",
+    "direction": "long",
+    "status": "reviewed",
+    "trader": "example",
+    "entryDate": "2025-12-12",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Inside day",
+    "thesis": "On an inside day; he agrees it could be an entry but would like a little more sideways action first.",
+    "outcome": "unknown",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "BSfQZcij4yo",
+        "timestampSeconds": 519,
+        "videoTitle": "Panic sell | 12 Dec 2025",
+        "videoType": "stream",
+        "date": "2025-12-12",
+        "url": "https://www.youtube.com/watch?v=BSfQZcij4yo&t=519s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "Captions say 'Lumen'.",
+    "priceCheck": null
+  },
+  {
+    "id": "2025-12-12-SNDK-long-plan",
+    "ticker": "SNDK",
+    "market": "US",
+    "direction": "long",
+    "status": "planned",
+    "trader": "Martin Luk",
+    "entryDate": null,
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Breakout after a dip (reversal)",
+    "thesis": "Strong reversal on 11 Dec, which he says would have been an entry. On 12 Dec he wanted to buy the breakout after the dip rather than the dip itself, but it pulled back deeper than expected.",
+    "outcome": "not-taken",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "BSfQZcij4yo",
+        "timestampSeconds": 467,
+        "videoTitle": "Panic sell | 12 Dec 2025",
+        "videoType": "stream",
+        "date": "2025-12-12",
+        "url": "https://www.youtube.com/watch?v=BSfQZcij4yo&t=467s"
+      },
+      {
+        "videoId": "BSfQZcij4yo",
+        "timestampSeconds": 766,
+        "videoTitle": "Panic sell | 12 Dec 2025",
+        "videoType": "stream",
+        "date": "2025-12-12",
+        "url": "https://www.youtube.com/watch?v=BSfQZcij4yo&t=766s"
+      },
+      {
+        "videoId": "BSfQZcij4yo",
+        "timestampSeconds": 2702,
+        "videoTitle": "Panic sell | 12 Dec 2025",
+        "videoType": "stream",
+        "date": "2025-12-12",
+        "url": "https://www.youtube.com/watch?v=BSfQZcij4yo&t=2702s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "He explains he prefers buying the breakout of a pullback because it makes the stop easier to set.",
+    "priceCheck": null
+  },
+  {
+    "id": "2025-12-12-SPY-long-plan",
+    "ticker": "SPY",
+    "market": "US",
+    "direction": "long",
+    "status": "planned",
+    "trader": "Martin Luk",
+    "entryDate": null,
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Pullback to the hourly 50 EMA / anchored VWAP",
+    "thesis": "Might look for an S&P 500 entry on a deeper pullback to the hourly 50 EMA or anchored VWAP near the hourly 21 EMA.",
+    "outcome": "not-taken",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "BSfQZcij4yo",
+        "timestampSeconds": 1277,
+        "videoTitle": "Panic sell | 12 Dec 2025",
+        "videoType": "stream",
+        "date": "2025-12-12",
+        "url": "https://www.youtube.com/watch?v=BSfQZcij4yo&t=1277s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "Instrument not named; SPY used for 'S&P 500'.",
+    "priceCheck": null
+  },
+  {
+    "id": "2025-12-12-WOLF-long-plan",
+    "ticker": "WOLF",
+    "market": "US",
+    "direction": "long",
+    "status": "planned",
+    "trader": "Martin Luk",
+    "entryDate": null,
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "5-minute breakout",
+    "thesis": "Considering buying the 5-minute breakout with the stop at that candle's low.",
+    "outcome": "unknown",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "BSfQZcij4yo",
+        "timestampSeconds": 2163,
+        "videoTitle": "Panic sell | 12 Dec 2025",
+        "videoType": "stream",
+        "date": "2025-12-12",
+        "url": "https://www.youtube.com/watch?v=BSfQZcij4yo&t=2163s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "Says 'are we buying Wolf?' but never confirms a fill.",
+    "priceCheck": null
+  },
+  {
+    "id": "2025-12-PATH-long",
+    "ticker": "PATH",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": null,
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2025-12-12",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Sold early; market too weak to risk a close below the 9 EMA"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": null,
+    "thesis": "An existing long. He set the first close below the 9 EMA as the stop, then sold during the stream as the market reversed and his new longs weren't working.",
+    "outcome": "unknown",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "BSfQZcij4yo",
+        "timestampSeconds": 2372,
+        "videoTitle": "Panic sell | 12 Dec 2025",
+        "videoType": "stream",
+        "date": "2025-12-12",
+        "url": "https://www.youtube.com/watch?v=BSfQZcij4yo&t=2372s"
+      },
+      {
+        "videoId": "BSfQZcij4yo",
+        "timestampSeconds": 5156,
+        "videoTitle": "Panic sell | 12 Dec 2025",
+        "videoType": "stream",
+        "date": "2025-12-12",
+        "url": "https://www.youtube.com/watch?v=BSfQZcij4yo&t=5156s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "Captions say 'path'; read as PATH (UiPath). Entry date not stated.",
+    "priceCheck": null
+  },
+  {
+    "id": "2025-12-15-BE-short-plan",
+    "ticker": "BE",
+    "market": "US",
+    "direction": "short",
+    "status": "planned",
+    "trader": "Martin Luk",
+    "entryDate": null,
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Short any bounce",
+    "thesis": "Would short any bounce in BE if the market stays weak; expects it to be a very profitable short.",
+    "outcome": "not-taken",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "YDDP_Wswt_Q",
+        "timestampSeconds": 1683,
+        "videoTitle": "Short the bounce | 15 Dec 2025",
+        "videoType": "stream",
+        "date": "2025-12-15",
+        "url": "https://www.youtube.com/watch?v=YDDP_Wswt_Q&t=1683s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "",
+    "priceCheck": null
+  },
+  {
+    "id": "2025-12-15-IONQ-short",
+    "ticker": "IONQ",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2025-12-15",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Rejection from the declining 9/21 EMA",
+    "thesis": "He says 'I traded IONQ today' while the quantum names were losing the 9 and 21 EMA and getting rejected on the bounce back to the 9.",
+    "outcome": "open",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "YDDP_Wswt_Q",
+        "timestampSeconds": 3014,
+        "videoTitle": "Short the bounce | 15 Dec 2025",
+        "videoType": "stream",
+        "date": "2025-12-15",
+        "url": "https://www.youtube.com/watch?v=YDDP_Wswt_Q&t=3014s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "Captions say 'ALNQ'. Direction inferred: he says he has two positions that day and was looking for shorts. Not confirmed.",
+    "priceCheck": null
+  },
+  {
+    "id": "2025-12-15-RIOT-short-plan",
+    "ticker": "RIOT",
+    "market": "US",
+    "direction": "short",
+    "status": "planned",
+    "trader": "Martin Luk",
+    "entryDate": null,
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Rejection at the 9 EMA",
+    "thesis": "Under the 9 and 21 EMA for a second week with clean rejections at the 9. Could flip to a long if it holds above the 9 for a few days. Later he says he missed the entry, a 9 EMA pullback near swing lows with about a 2% stop.",
+    "outcome": "not-taken",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "YDDP_Wswt_Q",
+        "timestampSeconds": 1576,
+        "videoTitle": "Short the bounce | 15 Dec 2025",
+        "videoType": "stream",
+        "date": "2025-12-15",
+        "url": "https://www.youtube.com/watch?v=YDDP_Wswt_Q&t=1576s"
+      },
+      {
+        "videoId": "YDDP_Wswt_Q",
+        "timestampSeconds": 4753,
+        "videoTitle": "Short the bounce | 15 Dec 2025",
+        "videoType": "stream",
+        "date": "2025-12-15",
+        "url": "https://www.youtube.com/watch?v=YDDP_Wswt_Q&t=4753s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "",
+    "priceCheck": null
+  },
+  {
+    "id": "2025-12-15-SNDK-short",
+    "ticker": "SNDK",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2025-12-15",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": 218.5,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Short the bounce into the declining hourly 9/21 EMA after a daily breakdown",
+    "thesis": "On Friday SNDK broke down below the 9 and 21 EMA and the lows of its base. He wanted a bounce to 218-219 at the declining hourly 21 EMA, but shorted early after a huge 1-minute red reversal candle following a big green one.",
+    "outcome": "open",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "YDDP_Wswt_Q",
+        "timestampSeconds": 1849,
+        "videoTitle": "Short the bounce | 15 Dec 2025",
+        "videoType": "stream",
+        "date": "2025-12-15",
+        "url": "https://www.youtube.com/watch?v=YDDP_Wswt_Q&t=1849s"
+      },
+      {
+        "videoId": "YDDP_Wswt_Q",
+        "timestampSeconds": 4360,
+        "videoTitle": "Short the bounce | 15 Dec 2025",
+        "videoType": "stream",
+        "date": "2025-12-15",
+        "url": "https://www.youtube.com/watch?v=YDDP_Wswt_Q&t=4360s"
+      },
+      {
+        "videoId": "YDDP_Wswt_Q",
+        "timestampSeconds": 4420,
+        "videoTitle": "Short the bounce | 15 Dec 2025",
+        "videoType": "stream",
+        "date": "2025-12-15",
+        "url": "https://www.youtube.com/watch?v=YDDP_Wswt_Q&t=4420s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "Captions say 'S and D case' and 'SNTY'. Prices are pre-split; SNDK split 8:1 on 20 Nov 2026. Earlier he mentions '18 19 area' as a bounce target, likely 218-219.",
+    "priceCheck": null
+  },
+  {
+    "id": "IONQ-earnings-EP-example",
+    "ticker": "IONQ",
+    "market": "US",
+    "direction": "long",
+    "status": "reviewed",
+    "trader": "example",
+    "entryDate": null,
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "EP (earnings gap), prior 1-hour bar high breakout",
+    "thesis": "A study example: on an IONQ earnings gap, the best low-risk entry in hindsight was the breakout of the prior 1-hour bar, about a 1.7% stop. Buying the prior day high would have meant an 8% stop, which isn't his style.",
+    "outcome": "unknown",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "YDDP_Wswt_Q",
+        "timestampSeconds": 3130,
+        "videoTitle": "Short the bounce | 15 Dec 2025",
+        "videoType": "stream",
+        "date": "2025-12-15",
+        "url": "https://www.youtube.com/watch?v=YDDP_Wswt_Q&t=3130s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "Earnings date not stated. Used to show how he studies past setups in hindsight.",
+    "priceCheck": null
+  },
+  {
+    "id": "2025-12-16-CRCL-short",
+    "ticker": "CRCL",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2025-12-16",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Short the pullback to the 9 EMA near prior swing lows",
+    "thesis": "Shorted the bounce to the 9 EMA near the old base lows. It closed strong that day. He grades it a fair trade.",
+    "outcome": "loss",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "IgiOMLGVD_A",
+        "timestampSeconds": 4651,
+        "videoTitle": "26% Dec drawdown | 7 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-07",
+        "url": "https://www.youtube.com/watch?v=IgiOMLGVD_A&t=4651s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "He says it 'didn't work quite well'; a loss is likely but the exit isn't stated.",
+    "priceCheck": null
+  },
+  {
+    "id": "2025-12-17-QBTS-short",
+    "ticker": "QBTS",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2025-12-17",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2025-12-19",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Short at resistance",
+    "thesis": "An A trade in his view: shorted at resistance and it crept lower while he was away from the screen, then reversed and stopped him.",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "IgiOMLGVD_A",
+        "timestampSeconds": 4574,
+        "videoTitle": "26% Dec drawdown | 7 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-07",
+        "url": "https://www.youtube.com/watch?v=IgiOMLGVD_A&t=4574s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "Stopped 'on Friday', which is 19 Dec.",
+    "priceCheck": null
+  },
+  {
+    "id": "2025-12-17-QQQ-short",
+    "ticker": "QQQ",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2025-12-17",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2025-12-22",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Short the reversal at the 21/50 EMA",
+    "thesis": "Shorted the reversal on the pullback to the 21 or 50 EMA. It worked for a day or two, then reversed up.",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "IgiOMLGVD_A",
+        "timestampSeconds": 4527,
+        "videoTitle": "26% Dec drawdown | 7 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-07",
+        "url": "https://www.youtube.com/watch?v=IgiOMLGVD_A&t=4527s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "Captions say 'shorted Q'; read as QQQ. Stopped 'on Monday', which is 22 Dec. Given as an example of not taking profits early enough in December.",
+    "priceCheck": null
+  },
+  {
+    "id": "2025-12-23-UNKNOWN-long",
+    "ticker": null,
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2025-12-23",
+    "entryPrice": 54,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Breakout of the previous candle high",
+    "thesis": "A December trade he regrets: bought a breakout of the prior candle high at 54 while price was under a declining 50 EMA. He says it should have been a short.",
+    "outcome": "unknown",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "IgiOMLGVD_A",
+        "timestampSeconds": 4783,
+        "videoTitle": "26% Dec drawdown | 7 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-07",
+        "url": "https://www.youtube.com/watch?v=IgiOMLGVD_A&t=4783s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "Ticker unresolved: captions say 'UU'. UUUU traded near 15 that day and U near 45, so neither fits 54.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-01-02-FIGR-long-example",
+    "ticker": "FIGR",
+    "market": "US",
+    "direction": "long",
+    "status": "reviewed",
+    "trader": "example",
+    "entryDate": "2026-01-02",
+    "entryPrice": 42,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Breakout of the previous candle (Fri), opening range high on a gap-up (Mon)",
+    "thesis": "On Friday the breakout at 42 had a stop under 2% but sat near a declining hourly 50 EMA, so a B entry. Monday's gap-up opening range high was cleaner, above all EMAs with about a 2-2.5% stop.",
+    "outcome": "unknown",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "IgiOMLGVD_A",
+        "timestampSeconds": 1508,
+        "videoTitle": "26% Dec drawdown | 7 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-07",
+        "url": "https://www.youtube.com/watch?v=IgiOMLGVD_A&t=1508s"
+      },
+      {
+        "videoId": "IgiOMLGVD_A",
+        "timestampSeconds": 3392,
+        "videoTitle": "26% Dec drawdown | 7 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-07",
+        "url": "https://www.youtube.com/watch?v=IgiOMLGVD_A&t=3392s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "Captions say 'FRG'. On his watchlist since he missed it on 18 Dec.",
+    "priceCheck": [
+      {
+        "field": "entry",
+        "date": "2026-01-02",
+        "price": 42,
+        "low": 41.48,
+        "high": 44.07,
+        "ok": true
+      }
+    ]
+  },
+  {
+    "id": "2026-01-02-QBTS-long",
+    "ticker": "QBTS",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-01-02",
+    "entryPrice": 27.73,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "1-hour inside bar breakout",
+    "thesis": "With strength across the market on 2 Jan, he bought the 1-hour inside bar breakout, above the anchored VWAP from the prior swing high. He calls it a fairly random trade he isn't satisfied with.",
+    "outcome": "open",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "IgiOMLGVD_A",
+        "timestampSeconds": 2430,
+        "videoTitle": "26% Dec drawdown | 7 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-07",
+        "url": "https://www.youtube.com/watch?v=IgiOMLGVD_A&t=2430s"
+      },
+      {
+        "videoId": "IgiOMLGVD_A",
+        "timestampSeconds": 3881,
+        "videoTitle": "26% Dec drawdown | 7 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-07",
+        "url": "https://www.youtube.com/watch?v=IgiOMLGVD_A&t=3881s"
+      },
+      {
+        "videoId": "t8DxEdoPhXE",
+        "timestampSeconds": 3365,
+        "videoTitle": "AEVA $30 | 9 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-09",
+        "url": "https://www.youtube.com/watch?v=t8DxEdoPhXE&t=3365s"
+      }
+    ],
+    "confidence": "stated",
+    "notes": "Entry given as '27 773', read as 27.73.",
+    "priceCheck": [
+      {
+        "field": "entry",
+        "date": "2026-01-02",
+        "price": 27.73,
+        "low": 25.43,
+        "high": 28.35,
+        "ok": true
+      }
+    ]
+  },
+  {
+    "id": "2026-01-02-SNDK-long-example",
+    "ticker": "SNDK",
+    "market": "US",
+    "direction": "long",
+    "status": "reviewed",
+    "trader": "example",
+    "entryDate": "2026-01-02",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Breakout (A+)",
+    "thesis": "An A+ breakout on 2 Jan that went up about 40% in three days. He hesitated after a run of random December trades drained his confidence.",
+    "outcome": "unknown",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "IgiOMLGVD_A",
+        "timestampSeconds": 246,
+        "videoTitle": "26% Dec drawdown | 7 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-07",
+        "url": "https://www.youtube.com/watch?v=IgiOMLGVD_A&t=246s"
+      },
+      {
+        "videoId": "IgiOMLGVD_A",
+        "timestampSeconds": 4998,
+        "videoTitle": "26% Dec drawdown | 7 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-07",
+        "url": "https://www.youtube.com/watch?v=IgiOMLGVD_A&t=4998s"
+      },
+      {
+        "videoId": "t8DxEdoPhXE",
+        "timestampSeconds": 4111,
+        "videoTitle": "AEVA $30 | 9 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-09",
+        "url": "https://www.youtube.com/watch?v=t8DxEdoPhXE&t=4111s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "A trade he missed. 9 Jan: 'free money given by the market', a tight cup with handle and a clean breakout.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-01-05-HUT-long",
+    "ticker": "HUT",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-01-05",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-01-15",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out on a raised stop; also closed below the 9 EMA"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Opening range breakout, weekly inside bar breakout",
+    "thesis": "Bought the opening range high on a gap-up that also broke out of a weekly inside bar.",
+    "outcome": "win",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": "very tiny gain",
+    "sources": [
+      {
+        "videoId": "IgiOMLGVD_A",
+        "timestampSeconds": 2541,
+        "videoTitle": "26% Dec drawdown | 7 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-07",
+        "url": "https://www.youtube.com/watch?v=IgiOMLGVD_A&t=2541s"
+      },
+      {
+        "videoId": "t8DxEdoPhXE",
+        "timestampSeconds": 3304,
+        "videoTitle": "AEVA $30 | 9 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-09",
+        "url": "https://www.youtube.com/watch?v=t8DxEdoPhXE&t=3304s"
+      },
+      {
+        "videoId": "VZnilD2O7N4",
+        "timestampSeconds": 5685,
+        "videoTitle": "Buy pullbacks and Greenland | 20 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-20",
+        "url": "https://www.youtube.com/watch?v=VZnilD2O7N4&t=5685s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "Entry date not stated; early January. Entry date given on 9 Jan: Monday (5 Jan), right after the open, as it gapped above the prior week's high.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-01-06-AEVA-long-1",
+    "ticker": "AEVA",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-01-06",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-01-06",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out after a decent run"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "5-minute opening range breakout",
+    "thesis": "Potential new leader: a strong move early in 2025, then a six to seven month base, now reclaiming all the weekly EMAs. First entry on the opening range breakout with the stop at the 5-minute candle low, about 3%.",
+    "outcome": "loss",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "IgiOMLGVD_A",
+        "timestampSeconds": 2301,
+        "videoTitle": "26% Dec drawdown | 7 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-07",
+        "url": "https://www.youtube.com/watch?v=IgiOMLGVD_A&t=2301s"
+      },
+      {
+        "videoId": "IgiOMLGVD_A",
+        "timestampSeconds": 2344,
+        "videoTitle": "26% Dec drawdown | 7 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-07",
+        "url": "https://www.youtube.com/watch?v=IgiOMLGVD_A&t=2344s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "Exit date inferred as the same day. Loss assumed because the stop was never said to be moved.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-01-06-AEVA-long-2",
+    "ticker": "AEVA",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-01-06",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-01-07",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "1-minute breakout after intraday consolidation",
+    "thesis": "Re-bought after AEVA found support and tightened on the lower timeframes. He thinks it was a good trade, but it faded the next day and stopped him.",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "IgiOMLGVD_A",
+        "timestampSeconds": 2407,
+        "videoTitle": "26% Dec drawdown | 7 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-07",
+        "url": "https://www.youtube.com/watch?v=IgiOMLGVD_A&t=2407s"
+      },
+      {
+        "videoId": "IgiOMLGVD_A",
+        "timestampSeconds": 2666,
+        "videoTitle": "26% Dec drawdown | 7 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-07",
+        "url": "https://www.youtube.com/watch?v=IgiOMLGVD_A&t=2666s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-01-06-RKLB-long",
+    "ticker": "RKLB",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-01-06",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-01-16",
+        "price": 97.5,
+        "sizeFraction": null,
+        "reason": "First partial sale, 'around 97 area or 98'"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Pullback to the anchored VWAP and daily 9 EMA, 1-minute breakout",
+    "thesis": "Bought the pullback to the anchored VWAP and daily 9 EMA on a 1-minute breakout with about a 1.5% stop. Up 1% when he left, up 10% the next morning.",
+    "outcome": "open",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "IgiOMLGVD_A",
+        "timestampSeconds": 2563,
+        "videoTitle": "26% Dec drawdown | 7 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-07",
+        "url": "https://www.youtube.com/watch?v=IgiOMLGVD_A&t=2563s"
+      },
+      {
+        "videoId": "VZnilD2O7N4",
+        "timestampSeconds": 640,
+        "videoTitle": "Buy pullbacks and Greenland | 20 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-20",
+        "url": "https://www.youtube.com/watch?v=VZnilD2O7N4&t=640s"
+      },
+      {
+        "videoId": "VZnilD2O7N4",
+        "timestampSeconds": 664,
+        "videoTitle": "Buy pullbacks and Greenland | 20 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-20",
+        "url": "https://www.youtube.com/watch?v=VZnilD2O7N4&t=664s"
+      },
+      {
+        "videoId": "VZnilD2O7N4",
+        "timestampSeconds": 5033,
+        "videoTitle": "Buy pullbacks and Greenland | 20 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-20",
+        "url": "https://www.youtube.com/watch?v=VZnilD2O7N4&t=5033s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "Captions say 'rock lab'. 20 Jan: still trailing it. First partials sold 16 Jan around 97-98 (97.5 recorded as the midpoint). Stop moved to break-even. He grades the entry a B because the right side was loose. Later that day he set the stop at the prior week's low, leaving room for a 9 EMA undercut.",
+    "priceCheck": [
+      {
+        "field": "exit1",
+        "date": "2026-01-16",
+        "price": 97.5,
+        "low": 92.4,
+        "high": 99.58,
+        "ok": true
+      }
+    ]
+  },
+  {
+    "id": "2025-12-PL-short",
+    "ticker": "PL",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": null,
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Short an earnings EP near prior swing highs",
+    "thesis": "Shorted PL on its earnings day, when it was the only name going up, near prior swing-high resistance. He calls it a random trade he shouldn't have taken.",
+    "outcome": "unknown",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "IgiOMLGVD_A",
+        "timestampSeconds": 4892,
+        "videoTitle": "26% Dec drawdown | 7 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-07",
+        "url": "https://www.youtube.com/watch?v=IgiOMLGVD_A&t=4892s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "Taken live on stream in December; earnings date not stated.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-01-07-MSTR-long-plan",
+    "ticker": "MSTR",
+    "market": "US",
+    "direction": "long",
+    "status": "planned",
+    "trader": "Martin Luk",
+    "entryDate": null,
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Oversold, base above the 9 EMA",
+    "thesis": "Down 60% in half a year and possibly oversold, but still under the 21. He'd consider it after one or two more days above the 9 EMA, and doesn't like buying into declining EMAs.",
+    "outcome": "not-taken",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "IgiOMLGVD_A",
+        "timestampSeconds": 3212,
+        "videoTitle": "26% Dec drawdown | 7 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-07",
+        "url": "https://www.youtube.com/watch?v=IgiOMLGVD_A&t=3212s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-01-08-AEVA-long-plan",
+    "ticker": "AEVA",
+    "market": "US",
+    "direction": "long",
+    "status": "planned",
+    "trader": "Martin Luk",
+    "entryDate": null,
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Double inside day after a high-volume gap-up",
+    "thesis": "Liked AEVA's reclaim. If it forms an inside day, the next day's breakout would be ideal.",
+    "outcome": "unknown",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "_ko_4ity85A",
+        "timestampSeconds": 2647,
+        "videoTitle": "IWM outperformance | 8 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-08",
+        "url": "https://www.youtube.com/watch?v=_ko_4ity85A&t=2647s"
+      },
+      {
+        "videoId": "t8DxEdoPhXE",
+        "timestampSeconds": 316,
+        "videoTitle": "AEVA $30 | 9 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-09",
+        "url": "https://www.youtube.com/watch?v=t8DxEdoPhXE&t=316s"
+      },
+      {
+        "videoId": "t8DxEdoPhXE",
+        "timestampSeconds": 2963,
+        "videoTitle": "AEVA $30 | 9 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-09",
+        "url": "https://www.youtube.com/watch?v=t8DxEdoPhXE&t=2963s"
+      },
+      {
+        "videoId": "t8DxEdoPhXE",
+        "timestampSeconds": 5160,
+        "videoTitle": "AEVA $30 | 9 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-09",
+        "url": "https://www.youtube.com/watch?v=t8DxEdoPhXE&t=5160s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "9 Jan: formed a rare double inside day after the high-volume gap-up, under the anchored VWAP but above the 9 EMA. He thinks it could run to 30 and doesn't want it to go without him.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-01-08-CRWV-short-plan",
+    "ticker": "CRWV",
+    "market": "US",
+    "direction": "short",
+    "status": "planned",
+    "trader": "Martin Luk",
+    "entryDate": null,
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": 85.5,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Rejection at the weekly 9 EMA, below prior swing low",
+    "thesis": "Looks shortable: a base with the 9 and 21 EMA tight together, repeated rejections at the weekly 9, near the prior swing low around 85-86.",
+    "outcome": "not-taken",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "_ko_4ity85A",
+        "timestampSeconds": 725,
+        "videoTitle": "IWM outperformance | 8 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-08",
+        "url": "https://www.youtube.com/watch?v=_ko_4ity85A&t=725s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "Captions say 'core wave'. Not taking shorts while the indices are above the EMAs. Trigger is the midpoint of the 85-86 level he mentions.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-01-08-PATH-long",
+    "ticker": "PATH",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-01-08",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": 0.3,
+    "setup": "5-minute breakout on a pullback",
+    "thesis": "He loves the weekly: a huge base since the 2022 bear market, early stage 1 turning into stage 2. Bought the 5-minute breakout off support rather than waiting for a deeper pullback to the daily 9. Stop about 1%, risking 0.3% of the account.",
+    "outcome": "open",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "_ko_4ity85A",
+        "timestampSeconds": 2647,
+        "videoTitle": "IWM outperformance | 8 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-08",
+        "url": "https://www.youtube.com/watch?v=_ko_4ity85A&t=2647s"
+      },
+      {
+        "videoId": "_ko_4ity85A",
+        "timestampSeconds": 4200,
+        "videoTitle": "IWM outperformance | 8 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-08",
+        "url": "https://www.youtube.com/watch?v=_ko_4ity85A&t=4200s"
+      },
+      {
+        "videoId": "_ko_4ity85A",
+        "timestampSeconds": 4719,
+        "videoTitle": "IWM outperformance | 8 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-08",
+        "url": "https://www.youtube.com/watch?v=_ko_4ity85A&t=4719s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "Says 'I'm going to buy the 5-minute breakout, I believe' but doesn't confirm the fill. The 0.3% risk is stated right after, probably for this trade. He plans to risk 0.3-0.4% per trade in 2026, down from 0.5% in 2025.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-01-08-RIVN-long",
+    "ticker": "RIVN",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-01-08",
+    "entryPrice": 20.01,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-01-08",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out before the close"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "1-minute opening range high, bounce at all the EMAs",
+    "thesis": "Held the 21 EMA early in a new weekly uptrend. Bought the 1-minute opening range high as it bounced off all the EMAs: the prior highs, the daily 9, and the hourly 21 and 50. Stop about 1.2%.",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "IgiOMLGVD_A",
+        "timestampSeconds": 1987,
+        "videoTitle": "26% Dec drawdown | 7 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-07",
+        "url": "https://www.youtube.com/watch?v=IgiOMLGVD_A&t=1987s"
+      },
+      {
+        "videoId": "IgiOMLGVD_A",
+        "timestampSeconds": 5432,
+        "videoTitle": "26% Dec drawdown | 7 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-07",
+        "url": "https://www.youtube.com/watch?v=IgiOMLGVD_A&t=5432s"
+      },
+      {
+        "videoId": "_ko_4ity85A",
+        "timestampSeconds": 3194,
+        "videoTitle": "IWM outperformance | 8 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-08",
+        "url": "https://www.youtube.com/watch?v=_ko_4ity85A&t=3194s"
+      },
+      {
+        "videoId": "t8DxEdoPhXE",
+        "timestampSeconds": 179,
+        "videoTitle": "AEVA $30 | 9 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-09",
+        "url": "https://www.youtube.com/watch?v=t8DxEdoPhXE&t=179s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "Captions say 'forians' and 'Rifian'. Planned 7 Jan, entered 8 Jan at 20.01 ('I bought it a little bit late'). Captions say 'refund'. He calls it a fair trade; the ideal version would have held above the anchored VWAP from the swing highs. On 9 Jan he says it stopped him out before the close and needs more time.",
+    "priceCheck": [
+      {
+        "field": "entry",
+        "date": "2026-01-08",
+        "price": 20.01,
+        "low": 19.7,
+        "high": 20.95,
+        "ok": true
+      }
+    ]
+  },
+  {
+    "id": "2026-01-08-RKLB-long",
+    "ticker": "RKLB",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-01-08",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Pullback to the prior high level and the 1-hour EMA",
+    "thesis": "RKLB showed big relative strength against the other space names, so he took a swing long on the pullback to the prior high and the hourly EMA. Not tight; he grades it a B. Raised the stop to a nearby low later in the stream.",
+    "outcome": "open",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "_ko_4ity85A",
+        "timestampSeconds": 2012,
+        "videoTitle": "IWM outperformance | 8 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-08",
+        "url": "https://www.youtube.com/watch?v=_ko_4ity85A&t=2012s"
+      },
+      {
+        "videoId": "_ko_4ity85A",
+        "timestampSeconds": 2482,
+        "videoTitle": "IWM outperformance | 8 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-08",
+        "url": "https://www.youtube.com/watch?v=_ko_4ity85A&t=2482s"
+      },
+      {
+        "videoId": "_ko_4ity85A",
+        "timestampSeconds": 3980,
+        "videoTitle": "IWM outperformance | 8 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-08",
+        "url": "https://www.youtube.com/watch?v=_ko_4ity85A&t=3980s"
+      },
+      {
+        "videoId": "VZnilD2O7N4",
+        "timestampSeconds": 664,
+        "videoTitle": "Buy pullbacks and Greenland | 20 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-20",
+        "url": "https://www.youtube.com/watch?v=VZnilD2O7N4&t=664s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "Could be an add to the 6 Jan position or a fresh entry; he doesn't say which. On 20 Jan he describes only one RKLB position, entered on the anchored VWAP pullback, so this may have been an add to the 6 Jan trade.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-01-09-ASTS-long",
+    "ticker": "ASTS",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-01-09",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-01-14",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out as it undercut Friday's low"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Base near all-time highs, entry as the market strengthened",
+    "thesis": "Space names are very strong. ASTS is a main name he wants an entry in later this week or next, once the right side of the base tightens.",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "IgiOMLGVD_A",
+        "timestampSeconds": 3083,
+        "videoTitle": "26% Dec drawdown | 7 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-07",
+        "url": "https://www.youtube.com/watch?v=IgiOMLGVD_A&t=3083s"
+      },
+      {
+        "videoId": "t8DxEdoPhXE",
+        "timestampSeconds": 273,
+        "videoTitle": "AEVA $30 | 9 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-09",
+        "url": "https://www.youtube.com/watch?v=t8DxEdoPhXE&t=273s"
+      },
+      {
+        "videoId": "VZnilD2O7N4",
+        "timestampSeconds": 864,
+        "videoTitle": "Buy pullbacks and Greenland | 20 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-20",
+        "url": "https://www.youtube.com/watch?v=VZnilD2O7N4&t=864s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "Captions say 'ESTs'. 9 Jan: very strong; wanted more sideways action for the 9 EMA to catch up, but might have to buy it if the market is strong. On 20 Jan he says he was stopped out on Wednesday (14 Jan) when it undercut Friday's low. The entry itself is not described; 9 Jan is inferred from 'maybe I have to buy this today'.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-01-09-BBAI-long",
+    "ticker": "BBAI",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-01-09",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Prior day high breakout",
+    "thesis": "A simple prior day high breakout. Price was above the 9 EMA after reclaiming the 9 and 21 the day before from below the prior day's low, with a sharp 20% move in three days into a small flag. The weekly is loose and the stock is choppy, so he plans to trail it with the 21 EMA or keep selling into strength.",
+    "outcome": "open",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "t8DxEdoPhXE",
+        "timestampSeconds": 396,
+        "videoTitle": "AEVA $30 | 9 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-09",
+        "url": "https://www.youtube.com/watch?v=t8DxEdoPhXE&t=396s"
+      },
+      {
+        "videoId": "t8DxEdoPhXE",
+        "timestampSeconds": 4273,
+        "videoTitle": "AEVA $30 | 9 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-09",
+        "url": "https://www.youtube.com/watch?v=t8DxEdoPhXE&t=4273s"
+      },
+      {
+        "videoId": "t8DxEdoPhXE",
+        "timestampSeconds": 4416,
+        "videoTitle": "AEVA $30 | 9 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-09",
+        "url": "https://www.youtube.com/watch?v=t8DxEdoPhXE&t=4416s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "Captions say 'BPI'. Entry is implied by how he talks about managing it, not stated.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-01-09-LUMN-long-plan",
+    "ticker": "LUMN",
+    "market": "US",
+    "direction": "long",
+    "status": "planned",
+    "trader": "Martin Luk",
+    "entryDate": null,
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": 9,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Flag in the upper part of the base, first pullback after breakout",
+    "thesis": "Basing above the 50 EMA but still under the anchored VWAP. He'd prefer the flag to form around $9, higher in the base, or to buy the first pullback after a breakout. A 50/50 trade now, so he skips it.",
+    "outcome": "not-taken",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "t8DxEdoPhXE",
+        "timestampSeconds": 861,
+        "videoTitle": "AEVA $30 | 9 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-09",
+        "url": "https://www.youtube.com/watch?v=t8DxEdoPhXE&t=861s"
+      },
+      {
+        "videoId": "t8DxEdoPhXE",
+        "timestampSeconds": 2813,
+        "videoTitle": "AEVA $30 | 9 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-09",
+        "url": "https://www.youtube.com/watch?v=t8DxEdoPhXE&t=2813s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "Part of his goal to trade less in 2026.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-01-09-OKLO-long-plan",
+    "ticker": "OKLO",
+    "market": "US",
+    "direction": "long",
+    "status": "planned",
+    "trader": "Martin Luk",
+    "entryDate": null,
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Gap-up into the anchored VWAP",
+    "thesis": "Considered the gap-up but skipped it: it gapped into the anchored VWAP and the right side of the base was too short to absorb the selling. Expects at least one pullback later.",
+    "outcome": "not-taken",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "t8DxEdoPhXE",
+        "timestampSeconds": 2226,
+        "videoTitle": "AEVA $30 | 9 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-09",
+        "url": "https://www.youtube.com/watch?v=t8DxEdoPhXE&t=2226s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "Captions say 'allow' and 'Olo'.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-01-UNKNOWN-long-shakeout",
+    "ticker": null,
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": null,
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": null,
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Shaken out before it went straight up"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": null,
+    "thesis": "A position that shook him out and then went straight up.",
+    "outcome": "loss",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "t8DxEdoPhXE",
+        "timestampSeconds": 2509,
+        "videoTitle": "AEVA $30 | 9 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-09",
+        "url": "https://www.youtube.com/watch?v=t8DxEdoPhXE&t=2509s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "Ticker unresolved: captions say 'VH'.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-01-13-GLXY-long",
+    "ticker": "GLXY",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-01-13",
+    "entryPrice": 26,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-01-14",
+        "price": null,
+        "sizeFraction": null,
+        "reason": "Reduced"
+      },
+      {
+        "date": "2026-01-15",
+        "price": null,
+        "sizeFraction": null,
+        "reason": "Sold more after the data center news gap-up"
+      },
+      {
+        "date": "2026-01-16",
+        "price": null,
+        "sizeFraction": null,
+        "reason": "Sold more; about 60% of the position left"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Prior day high breakout, crypto sympathy",
+    "thesis": "A sympathy trade on Bitcoin breaking out; he saw GLXY as the strongest crypto-linked name. The hourly was tight and the daily held the 9 and 21 EMA, but it was under the 50. A data center news gap-up came two days later.",
+    "outcome": "open",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "VZnilD2O7N4",
+        "timestampSeconds": 727,
+        "videoTitle": "Buy pullbacks and Greenland | 20 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-20",
+        "url": "https://www.youtube.com/watch?v=VZnilD2O7N4&t=727s"
+      },
+      {
+        "videoId": "VZnilD2O7N4",
+        "timestampSeconds": 799,
+        "videoTitle": "Buy pullbacks and Greenland | 20 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-20",
+        "url": "https://www.youtube.com/watch?v=VZnilD2O7N4&t=799s"
+      },
+      {
+        "videoId": "VZnilD2O7N4",
+        "timestampSeconds": 6305,
+        "videoTitle": "Buy pullbacks and Greenland | 20 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-20",
+        "url": "https://www.youtube.com/watch?v=VZnilD2O7N4&t=6305s"
+      }
+    ],
+    "confidence": "stated",
+    "notes": "Entry 'around 26-ish area'. Calls it a lucky one.",
+    "priceCheck": [
+      {
+        "field": "entry",
+        "date": "2026-01-13",
+        "price": 26,
+        "low": 25.47,
+        "high": 27.06,
+        "ok": true
+      }
+    ]
+  },
+  {
+    "id": "2026-01-14-ASTS-long",
+    "ticker": "ASTS",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-01-14",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-01-16",
+        "price": null,
+        "sizeFraction": null,
+        "reason": "Sold partials into strength, scaling out on the way up"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "15-minute breakout after a stop-out, as the indices pulled back to the 21/50 EMA",
+    "thesis": "Kept watching after being stopped. The market pulled back to the rising 21 EMA and QQQ to the 50, a level that had produced bounces all year. With RKLB strong, he bought the ASTS 15-minute breakout near its all-time-high base.",
+    "outcome": "open",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "VZnilD2O7N4",
+        "timestampSeconds": 947,
+        "videoTitle": "Buy pullbacks and Greenland | 20 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-20",
+        "url": "https://www.youtube.com/watch?v=VZnilD2O7N4&t=947s"
+      },
+      {
+        "videoId": "VZnilD2O7N4",
+        "timestampSeconds": 990,
+        "videoTitle": "Buy pullbacks and Greenland | 20 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-20",
+        "url": "https://www.youtube.com/watch?v=VZnilD2O7N4&t=990s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "Says the market bounce did most of the work rather than the setup. Thursday's first pullback to the 9 EMA and the hourly 50 was another buy point.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-01-16-SERV-long",
+    "ticker": "SERV",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-01-16",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Pullback to the anchored VWAP, 5-minute (or 1-minute) breakout",
+    "thesis": "Bought the pullback to the anchored VWAP with about a 2% stop. On 20 Jan it gapped down under the 9 EMA, near the prior highs and an unfilled gap that had held twice the week before.",
+    "outcome": "loss",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "VZnilD2O7N4",
+        "timestampSeconds": 1061,
+        "videoTitle": "Buy pullbacks and Greenland | 20 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-20",
+        "url": "https://www.youtube.com/watch?v=VZnilD2O7N4&t=1061s"
+      },
+      {
+        "videoId": "VZnilD2O7N4",
+        "timestampSeconds": 1166,
+        "videoTitle": "Buy pullbacks and Greenland | 20 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-20",
+        "url": "https://www.youtube.com/watch?v=VZnilD2O7N4&t=1166s"
+      },
+      {
+        "videoId": "aSOA8pW_GHc",
+        "timestampSeconds": 442,
+        "videoTitle": "Once in a decade | 30 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-30",
+        "url": "https://www.youtube.com/watch?v=aSOA8pW_GHc&t=442s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "Captions say 'Surf'. He expected to be stopped at the 20 Jan open but doesn't confirm it. On 30 Jan he lists a stop-out among January's losses; the ticker is garbled ('S S S S'), and matching it to SERV is inferred.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-01-20-GOLD-short-plan",
+    "ticker": "GLD",
+    "market": "US",
+    "direction": "short",
+    "status": "planned",
+    "trader": "Martin Luk",
+    "entryDate": null,
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Parabolic short on precious metals",
+    "thesis": "Sees a top coming in gold and silver, with retail queues at Hong Kong gold shops as one sign. He wants gold to accelerate to about 4,900-5,000 first, and won't short before a close below the 9 EMA.",
+    "outcome": "not-taken",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "VZnilD2O7N4",
+        "timestampSeconds": 451,
+        "videoTitle": "Buy pullbacks and Greenland | 20 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-20",
+        "url": "https://www.youtube.com/watch?v=VZnilD2O7N4&t=451s"
+      },
+      {
+        "videoId": "VZnilD2O7N4",
+        "timestampSeconds": 5907,
+        "videoTitle": "Buy pullbacks and Greenland | 20 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-20",
+        "url": "https://www.youtube.com/watch?v=VZnilD2O7N4&t=5907s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "No instrument named; GLD is a placeholder. The 4,900-5,000 level is gold spot, so it isn't stored as a trigger. Platinum is also mentioned, around 2,600.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-01-20-LITE-long-plan",
+    "ticker": "LITE",
+    "market": "US",
+    "direction": "long",
+    "status": "planned",
+    "trader": "Martin Luk",
+    "entryDate": null,
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": 305,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Pullback buy (or breakout near 330)",
+    "thesis": "Strong, but no pullback entry today. He wants it back to at least 305; a breakout around 330 could also work, but he prefers pullbacks.",
+    "outcome": "not-taken",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "VZnilD2O7N4",
+        "timestampSeconds": 2431,
+        "videoTitle": "Buy pullbacks and Greenland | 20 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-20",
+        "url": "https://www.youtube.com/watch?v=VZnilD2O7N4&t=2431s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "Captions say 'LU'; read as LITE, which traded 320-358 that day.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-01-20-UNKNOWN-long-EP",
+    "ticker": null,
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-01-20",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "EP, 1-minute candle breakout",
+    "thesis": "A small-cap EP gapping over prior highs after a long base, above the weekly EMAs. Moving too fast for a clean stop, so he bought a 1-minute candle breakout.",
+    "outcome": "open",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "VZnilD2O7N4",
+        "timestampSeconds": 4047,
+        "videoTitle": "Buy pullbacks and Greenland | 20 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-20",
+        "url": "https://www.youtube.com/watch?v=VZnilD2O7N4&t=4047s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "Ticker not named on the recording. Likely the second of his 'two new positions' that day.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-01-20-USAR-long",
+    "ticker": "USAR",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-01-20",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": "starter",
+    "riskPercent": 0.3,
+    "setup": "Opening range high breakout after a 2-week consolidation above all EMAs",
+    "thesis": "A change of character in early January: three straight gap-ups into the declining EMAs, which he reads as institutional buying. Then two weeks above all the EMAs, with undercuts and reclaims at the rising 21 near the anchored VWAP. The opening range was too wide, so he used the candle low as the stop and risked 0.3% as a starter.",
+    "outcome": "open",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "VZnilD2O7N4",
+        "timestampSeconds": 1398,
+        "videoTitle": "Buy pullbacks and Greenland | 20 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-20",
+        "url": "https://www.youtube.com/watch?v=VZnilD2O7N4&t=1398s"
+      },
+      {
+        "videoId": "VZnilD2O7N4",
+        "timestampSeconds": 2840,
+        "videoTitle": "Buy pullbacks and Greenland | 20 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-20",
+        "url": "https://www.youtube.com/watch?v=VZnilD2O7N4&t=2840s"
+      },
+      {
+        "videoId": "VZnilD2O7N4",
+        "timestampSeconds": 3256,
+        "videoTitle": "Buy pullbacks and Greenland | 20 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-20",
+        "url": "https://www.youtube.com/watch?v=VZnilD2O7N4&t=3256s"
+      },
+      {
+        "videoId": "VZnilD2O7N4",
+        "timestampSeconds": 3499,
+        "videoTitle": "Buy pullbacks and Greenland | 20 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-20",
+        "url": "https://www.youtube.com/watch?v=VZnilD2O7N4&t=3499s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "Captions say 'USA they are', 'USD up' and 'USR'. He thought he'd been stopped, then found the IB stop hadn't triggered by about 4 cents. One of 'my two new positions are working quite well' later in the stream.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-01-22-OPEN-short-example",
+    "ticker": "OPEN",
+    "market": "US",
+    "direction": "short",
+    "status": "reviewed",
+    "trader": "example",
+    "entryDate": "2026-01-22",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Gap-up into the anchored VWAP that fades",
+    "thesis": "Many traders bought the gap-up, but it ran into the anchored VWAP and faded, which made it a good short. He skipped it because it was still above the weekly 21.",
+    "outcome": "unknown",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "aSOA8pW_GHc",
+        "timestampSeconds": 691,
+        "videoTitle": "Once in a decade | 30 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-30",
+        "url": "https://www.youtube.com/watch?v=aSOA8pW_GHc&t=691s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "Captions say 'this open'.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-01-26-SLV-short",
+    "ticker": "SLV",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-01-26",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": null,
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Came back up; out at break-even"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Parabolic short",
+    "thesis": "First silver short on Monday, meant as a swing toward the daily 50. It chopped back up and he exited flat.",
+    "outcome": "scratch",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": "break even",
+    "sources": [
+      {
+        "videoId": "aSOA8pW_GHc",
+        "timestampSeconds": 1039,
+        "videoTitle": "Once in a decade | 30 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-30",
+        "url": "https://www.youtube.com/watch?v=aSOA8pW_GHc&t=1039s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "Instrument not named; SLV used for silver.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-01-26-U-short-example",
+    "ticker": "U",
+    "market": "US",
+    "direction": "short",
+    "status": "reviewed",
+    "trader": "example",
+    "entryDate": "2026-01-26",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "15- or 5-minute breakdown after losing the EMAs",
+    "thesis": "Unity lost its EMAs instead of holding the 50. Monday's 15- or 5-minute breakdown was a short entry and the next day looked good too; he missed both.",
+    "outcome": "unknown",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "aSOA8pW_GHc",
+        "timestampSeconds": 785,
+        "videoTitle": "Once in a decade | 30 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-30",
+        "url": "https://www.youtube.com/watch?v=aSOA8pW_GHc&t=785s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "He blames December's stop-outs for weakening his confidence on shorts.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-01-27-RR-long",
+    "ticker": "RR",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-01-27",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-01-29",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Sold after it gave back most of the gain and closed below the breakout day's low"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Breakout",
+    "thesis": "Bought Tuesday. It ran about 40%, then dropped 20% two days later and closed below the breakout day's low. He sold for a small gain after giving back about two thirds of the profit.",
+    "outcome": "win",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": "maybe a 10% gain",
+    "sources": [
+      {
+        "videoId": "aSOA8pW_GHc",
+        "timestampSeconds": 358,
+        "videoTitle": "Once in a decade | 30 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-30",
+        "url": "https://www.youtube.com/watch?v=aSOA8pW_GHc&t=358s"
+      },
+      {
+        "videoId": "aSOA8pW_GHc",
+        "timestampSeconds": 378,
+        "videoTitle": "Once in a decade | 30 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-30",
+        "url": "https://www.youtube.com/watch?v=aSOA8pW_GHc&t=378s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "Captions say 'RR' (Richtech Robotics). Setup name not stated beyond the breakout day.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-01-28-MSTR-short-example",
+    "ticker": "MSTR",
+    "market": "US",
+    "direction": "short",
+    "status": "reviewed",
+    "trader": "example",
+    "entryDate": "2026-01-28",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "5-minute breakdown",
+    "thesis": "Wednesday was a great short day for MSTR, but it moved too fast and he wasn't confident on the short side, so he skipped the 5-minute breakdown. It followed through hard the next day.",
+    "outcome": "unknown",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "aSOA8pW_GHc",
+        "timestampSeconds": 2548,
+        "videoTitle": "Once in a decade | 30 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-30",
+        "url": "https://www.youtube.com/watch?v=aSOA8pW_GHc&t=2548s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "Captions say 'MST'.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-01-29-GLD-short",
+    "ticker": "GLD",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-01-29",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": 0.5,
+    "setup": "Parabolic short, opening range breakdown after a retest of the anchored VWAP",
+    "thesis": "A once-in-a-decade setup in his view: a 30-trillion-dollar asset up about 30% in two to three weeks on enormous volume, far above its weekly EMAs. He shorted the opening range breakdown after the intraday VWAP held twice as resistance, and plans to swing it to at least the daily 50 EMA.",
+    "outcome": "open",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "aSOA8pW_GHc",
+        "timestampSeconds": 927,
+        "videoTitle": "Once in a decade | 30 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-30",
+        "url": "https://www.youtube.com/watch?v=aSOA8pW_GHc&t=927s"
+      },
+      {
+        "videoId": "aSOA8pW_GHc",
+        "timestampSeconds": 1166,
+        "videoTitle": "Once in a decade | 30 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-30",
+        "url": "https://www.youtube.com/watch?v=aSOA8pW_GHc&t=1166s"
+      },
+      {
+        "videoId": "aSOA8pW_GHc",
+        "timestampSeconds": 3259,
+        "videoTitle": "Once in a decade | 30 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-30",
+        "url": "https://www.youtube.com/watch?v=aSOA8pW_GHc&t=3259s"
+      },
+      {
+        "videoId": "aSOA8pW_GHc",
+        "timestampSeconds": 3299,
+        "videoTitle": "Once in a decade | 30 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-30",
+        "url": "https://www.youtube.com/watch?v=aSOA8pW_GHc&t=3299s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "Instrument not named; GLD used for gold. Risk stated as 'more than 0.5%' on each metal short because of high conviction, so 0.5 is a floor. Planned to cover some before the weekend, more if it hit the daily 21 EMA too fast. Gold futures fell from about 5,480 to 4,745 on 30 Jan.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-01-29-SLV-short",
+    "ticker": "SLV",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-01-29",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-01-30",
+        "price": 81.5,
+        "sizeFraction": 1,
+        "reason": "Covered all into the flush, 'near the 82 or 81ish'"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": 0.5,
+    "setup": "Parabolic short, opening range breakdown",
+    "thesis": "Silver was 50% above its weekly 50 EMA and 35% above the daily 50, more extended than any move in decades except 1979. After an earlier fake breakdown, he shorted the opening range breakdown and plans to swing most of it toward the daily 50. Any bounce into the declining hourly 21 near 106 is another short spot.",
+    "outcome": "win",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "aSOA8pW_GHc",
+        "timestampSeconds": 927,
+        "videoTitle": "Once in a decade | 30 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-30",
+        "url": "https://www.youtube.com/watch?v=aSOA8pW_GHc&t=927s"
+      },
+      {
+        "videoId": "aSOA8pW_GHc",
+        "timestampSeconds": 972,
+        "videoTitle": "Once in a decade | 30 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-30",
+        "url": "https://www.youtube.com/watch?v=aSOA8pW_GHc&t=972s"
+      },
+      {
+        "videoId": "aSOA8pW_GHc",
+        "timestampSeconds": 1166,
+        "videoTitle": "Once in a decade | 30 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-30",
+        "url": "https://www.youtube.com/watch?v=aSOA8pW_GHc&t=1166s"
+      },
+      {
+        "videoId": "aSOA8pW_GHc",
+        "timestampSeconds": 3299,
+        "videoTitle": "Once in a decade | 30 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-30",
+        "url": "https://www.youtube.com/watch?v=aSOA8pW_GHc&t=3299s"
+      },
+      {
+        "videoId": "4i0leXxP5zk",
+        "timestampSeconds": 1561,
+        "videoTitle": "SNDK LoD | 5 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-05",
+        "url": "https://www.youtube.com/watch?v=4i0leXxP5zk&t=1561s"
+      },
+      {
+        "videoId": "4i0leXxP5zk",
+        "timestampSeconds": 1583,
+        "videoTitle": "SNDK LoD | 5 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-05",
+        "url": "https://www.youtube.com/watch?v=4i0leXxP5zk&t=1583s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "Instrument not named; SLV used for silver. Risk 'more than 0.5%'. SLV fell from about 109 to 75 on 30 Jan. He calls the two metal shorts the best trades he took in January. On 5 Feb he says he covered it all on Friday (30 Jan) around 81-82 (81.5 recorded), short of his daily 50 target, because it fell so fast. He had called it one of his two best trades of January.",
+    "priceCheck": [
+      {
+        "field": "exit1",
+        "date": "2026-01-30",
+        "price": 81.5,
+        "low": 69.12,
+        "high": 92.14,
+        "ok": true
+      }
+    ]
+  },
+  {
+    "id": "2026-01-30-OKLO-short",
+    "ticker": "OKLO",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-01-30",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-02-04",
+        "price": 72,
+        "sizeFraction": 1,
+        "reason": "Covered 100% near the low of the reversal day to cut short exposure"
+      }
+    ],
+    "positionSize": "smaller than usual",
+    "riskPercent": null,
+    "setup": "Pullback to the declining 9/21 EMA, rejection from the 50-day",
+    "thesis": "Pulled back into the declining 9 and 21 with the moving averages tightly clustered. The weekly 9 had just crossed under the 21, and the prior day showed selling volume at the 50-day. Smaller size because its weekly is stronger than SMR's.",
+    "outcome": "win",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "aSOA8pW_GHc",
+        "timestampSeconds": 3011,
+        "videoTitle": "Once in a decade | 30 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-30",
+        "url": "https://www.youtube.com/watch?v=aSOA8pW_GHc&t=3011s"
+      },
+      {
+        "videoId": "aSOA8pW_GHc",
+        "timestampSeconds": 3456,
+        "videoTitle": "Once in a decade | 30 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-30",
+        "url": "https://www.youtube.com/watch?v=aSOA8pW_GHc&t=3456s"
+      },
+      {
+        "videoId": "4i0leXxP5zk",
+        "timestampSeconds": 1214,
+        "videoTitle": "SNDK LoD | 5 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-05",
+        "url": "https://www.youtube.com/watch?v=4i0leXxP5zk&t=1214s"
+      },
+      {
+        "videoId": "4i0leXxP5zk",
+        "timestampSeconds": 4496,
+        "videoTitle": "SNDK LoD | 5 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-05",
+        "url": "https://www.youtube.com/watch?v=4i0leXxP5zk&t=4496s"
+      },
+      {
+        "videoId": "4i0leXxP5zk",
+        "timestampSeconds": 5259,
+        "videoTitle": "SNDK LoD | 5 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-05",
+        "url": "https://www.youtube.com/watch?v=4i0leXxP5zk&t=5259s"
+      }
+    ],
+    "confidence": "stated",
+    "notes": "He says the metal shorts give him enough cushion to get more aggressive. Covered at about 72 on 4 Feb; it then fell another 10-15%. He's comfortable with the exit given his overall short exposure. A win follows from the 30 Jan range (78.9-88.7) but he doesn't state the result.",
+    "priceCheck": [
+      {
+        "field": "exit1",
+        "date": "2026-02-04",
+        "price": 72,
+        "low": 64.0,
+        "high": 77.26,
+        "ok": true
+      }
+    ]
+  },
+  {
+    "id": "2026-01-30-SMR-short",
+    "ticker": "SMR",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-01-30",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Short the bounce into the declining 9/21 EMA",
+    "thesis": "Weekly looks bad, with the 50 below the 150 and the weekly EMAs trending down. He shorted the bounce without waiting for the breakdown. If stopped, he'd try again, possibly on an overshoot to about 19.40.",
+    "outcome": "open",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "aSOA8pW_GHc",
+        "timestampSeconds": 1310,
+        "videoTitle": "Once in a decade | 30 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-30",
+        "url": "https://www.youtube.com/watch?v=aSOA8pW_GHc&t=1310s"
+      },
+      {
+        "videoId": "aSOA8pW_GHc",
+        "timestampSeconds": 2691,
+        "videoTitle": "Once in a decade | 30 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-30",
+        "url": "https://www.youtube.com/watch?v=aSOA8pW_GHc&t=2691s"
+      },
+      {
+        "videoId": "aSOA8pW_GHc",
+        "timestampSeconds": 2817,
+        "videoTitle": "Once in a decade | 30 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-30",
+        "url": "https://www.youtube.com/watch?v=aSOA8pW_GHc&t=2817s"
+      },
+      {
+        "videoId": "aSOA8pW_GHc",
+        "timestampSeconds": 2850,
+        "videoTitle": "Once in a decade | 30 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-30",
+        "url": "https://www.youtube.com/watch?v=aSOA8pW_GHc&t=2850s"
+      },
+      {
+        "videoId": "aSOA8pW_GHc",
+        "timestampSeconds": 3577,
+        "videoTitle": "Once in a decade | 30 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-30",
+        "url": "https://www.youtube.com/watch?v=aSOA8pW_GHc&t=3577s"
+      },
+      {
+        "videoId": "4i0leXxP5zk",
+        "timestampSeconds": 1279,
+        "videoTitle": "SNDK LoD | 5 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-05",
+        "url": "https://www.youtube.com/watch?v=4i0leXxP5zk&t=1279s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "Entry is implied by 'this is good enough for the entry' and 'if it stops me out today'. SMR traded 17.33-19.13 that day. Still holding on 5 Feb.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-01-30-SNDK-short-1",
+    "ticker": "SNDK",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-01-30",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-01-30",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Top short, break below the anchored VWAP",
+    "thesis": "Thinks SNDK is very close to a top. Shorted the move below the anchored VWAP and was stopped once.",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "aSOA8pW_GHc",
+        "timestampSeconds": 2252,
+        "videoTitle": "Once in a decade | 30 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-30",
+        "url": "https://www.youtube.com/watch?v=aSOA8pW_GHc&t=2252s"
+      },
+      {
+        "videoId": "aSOA8pW_GHc",
+        "timestampSeconds": 3011,
+        "videoTitle": "Once in a decade | 30 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-30",
+        "url": "https://www.youtube.com/watch?v=aSOA8pW_GHc&t=3011s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "Captions say 'S and T K'.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-01-30-SNDK-short-2",
+    "ticker": "SNDK",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-01-30",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Top short, second try",
+    "thesis": "Second attempt after the first stop-out.",
+    "outcome": "open",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "aSOA8pW_GHc",
+        "timestampSeconds": 2310,
+        "videoTitle": "Once in a decade | 30 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-30",
+        "url": "https://www.youtube.com/watch?v=aSOA8pW_GHc&t=2310s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "He says 'It's second try'.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-01-LMND-long",
+    "ticker": "LMND",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": null,
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": null,
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out two days later"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Gap-up day entry",
+    "thesis": "Traded LMND on a gap-up day. He thought the strong close meant more to come, but it reversed and stopped him two days later.",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "aSOA8pW_GHc",
+        "timestampSeconds": 474,
+        "videoTitle": "Once in a decade | 30 Jan 2026",
+        "videoType": "stream",
+        "date": "2026-01-30",
+        "url": "https://www.youtube.com/watch?v=aSOA8pW_GHc&t=474s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "Late January; exact date not stated.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-02-03-NVDA-short",
+    "ticker": "NVDA",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-02-03",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Gap-up that loses the intraday opening range",
+    "thesis": "Monday's candle looked very weak: it failed to reclaim the 9 EMA and closed below the 21 and the anchored VWAP from the swing high. On Tuesday it gapped up, lost the opening range, and he shorted.",
+    "outcome": "open",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "4i0leXxP5zk",
+        "timestampSeconds": 1303,
+        "videoTitle": "SNDK LoD | 5 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-05",
+        "url": "https://www.youtube.com/watch?v=4i0leXxP5zk&t=1303s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-02-03-PLTR-short",
+    "ticker": "PLTR",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-02-03",
+    "entryPrice": 160,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-02-03",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Took it off early when it reclaimed the anchored VWAP; already heavily short"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Breakdown candle (late entry)",
+    "thesis": "Shorted the breakdown around 160 with about a 2% stop, a bit late. It showed relative strength intraday, and when it reclaimed the anchored VWAP he closed it before the stop was hit because he already had a lot of short exposure. It then fell about 20% in two days.",
+    "outcome": "unknown",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "4i0leXxP5zk",
+        "timestampSeconds": 915,
+        "videoTitle": "SNDK LoD | 5 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-05",
+        "url": "https://www.youtube.com/watch?v=4i0leXxP5zk&t=915s"
+      },
+      {
+        "videoId": "4i0leXxP5zk",
+        "timestampSeconds": 956,
+        "videoTitle": "SNDK LoD | 5 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-05",
+        "url": "https://www.youtube.com/watch?v=4i0leXxP5zk&t=956s"
+      },
+      {
+        "videoId": "4i0leXxP5zk",
+        "timestampSeconds": 999,
+        "videoTitle": "SNDK LoD | 5 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-05",
+        "url": "https://www.youtube.com/watch?v=4i0leXxP5zk&t=999s"
+      },
+      {
+        "videoId": "4i0leXxP5zk",
+        "timestampSeconds": 3507,
+        "videoTitle": "SNDK LoD | 5 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-05",
+        "url": "https://www.youtube.com/watch?v=4i0leXxP5zk&t=3507s"
+      },
+      {
+        "videoId": "4i0leXxP5zk",
+        "timestampSeconds": 5280,
+        "videoTitle": "SNDK LoD | 5 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-05",
+        "url": "https://www.youtube.com/watch?v=4i0leXxP5zk&t=5280s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "Exit date inferred as the entry day. He estimates he left 7R or more on the table by not following his stop. Marios had posted PLTR respecting the anchored VWAP from the swing high.",
+    "priceCheck": [
+      {
+        "field": "entry",
+        "date": "2026-02-03",
+        "price": 160,
+        "low": 153.12,
+        "high": 165.078,
+        "ok": true
+      }
+    ]
+  },
+  {
+    "id": "2026-02-03-TSLQ-long",
+    "ticker": "TSLQ",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-02-03",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Short TSLA on the pullback into the gap, daily 9 EMA and earnings anchored VWAP",
+    "thesis": "Short Tesla via TSLQ. After Monday's gap down, TSLA rallied into the gap fill, the declining daily 9 EMA and the anchored VWAP from earnings, all at the same spot. He's very satisfied with the execution.",
+    "outcome": "open",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "4i0leXxP5zk",
+        "timestampSeconds": 1129,
+        "videoTitle": "SNDK LoD | 5 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-05",
+        "url": "https://www.youtube.com/watch?v=4i0leXxP5zk&t=1129s"
+      },
+      {
+        "videoId": "4i0leXxP5zk",
+        "timestampSeconds": 1150,
+        "videoTitle": "SNDK LoD | 5 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-05",
+        "url": "https://www.youtube.com/watch?v=4i0leXxP5zk&t=1150s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "TSLQ is the 2x inverse TSLA ETF, so buying it is a bearish TSLA bet.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-02-04-SLV-short",
+    "ticker": "SLV",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-02-04",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Rejection at the anchored VWAP from all-time highs and the declining 21 EMA",
+    "thesis": "Re-shorted silver when it rebounded exactly into the anchored VWAP from the all-time high and the 21 EMA, with a clean 5-minute rejection. This time he plans to hold to at least the weekly 21, maybe the weekly 50.",
+    "outcome": "open",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "4i0leXxP5zk",
+        "timestampSeconds": 1447,
+        "videoTitle": "SNDK LoD | 5 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-05",
+        "url": "https://www.youtube.com/watch?v=4i0leXxP5zk&t=1447s"
+      },
+      {
+        "videoId": "4i0leXxP5zk",
+        "timestampSeconds": 1494,
+        "videoTitle": "SNDK LoD | 5 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-05",
+        "url": "https://www.youtube.com/watch?v=4i0leXxP5zk&t=1494s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "Instrument not named; SLV used for silver. He says he traded it 'pretty perfectly' and had flagged the re-entry level on Twitter.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-02-04-SNDK-short",
+    "ticker": "SNDK",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-02-04",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Intraday bear flag, 1-minute breakdown below a failed breakout candle",
+    "thesis": "A memory name that retail kept buying on every dip, while he saw distribution volume for weeks. He shorted a 1-minute break of the prior candle low after a failed breakout, with a very tight stop. It worked right away.",
+    "outcome": "open",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "4i0leXxP5zk",
+        "timestampSeconds": 1346,
+        "videoTitle": "SNDK LoD | 5 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-05",
+        "url": "https://www.youtube.com/watch?v=4i0leXxP5zk&t=1346s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "Ticker not named in that passage. SNDK inferred from the memory-name context and the stream title 'SNDK LoD'.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-02-05-BTC-long-plan",
+    "ticker": "BTC-USD",
+    "market": "US",
+    "direction": "long",
+    "status": "planned",
+    "trader": "Martin Luk",
+    "entryDate": null,
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": 45000,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Parabolic long (capitulation)",
+    "thesis": "Crypto looks extended to the downside, but 20% in two weeks isn't enough for him. If Bitcoin drops to 40-45K next week, he'd consider a parabolic long.",
+    "outcome": "not-taken",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "4i0leXxP5zk",
+        "timestampSeconds": 4588,
+        "videoTitle": "SNDK LoD | 5 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-05",
+        "url": "https://www.youtube.com/watch?v=4i0leXxP5zk&t=4588s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "Upper end of '40 45K' used as the trigger. He also says '5K', likely a slip.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-02-05-SNDK-short",
+    "ticker": "SNDK",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-02-05",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": "small",
+    "riskPercent": null,
+    "setup": "Top short on a memory name",
+    "thesis": "He couldn't resist trying a small short even though the best entry was the day before, and expected he might be shaken out. He planned to end the stream when SNDK took out the day's low.",
+    "outcome": "open",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "4i0leXxP5zk",
+        "timestampSeconds": 3185,
+        "videoTitle": "SNDK LoD | 5 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-05",
+        "url": "https://www.youtube.com/watch?v=4i0leXxP5zk&t=3185s"
+      },
+      {
+        "videoId": "4i0leXxP5zk",
+        "timestampSeconds": 3205,
+        "videoTitle": "SNDK LoD | 5 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-05",
+        "url": "https://www.youtube.com/watch?v=4i0leXxP5zk&t=3205s"
+      },
+      {
+        "videoId": "4i0leXxP5zk",
+        "timestampSeconds": 5521,
+        "videoTitle": "SNDK LoD | 5 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-05",
+        "url": "https://www.youtube.com/watch?v=4i0leXxP5zk&t=5521s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "Ticker inferred from the surrounding memory talk and the end-of-stream line about SNDK's day low.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-02-ONDS-short",
+    "ticker": "ONDS",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": null,
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-02-05",
+        "price": null,
+        "sizeFraction": 0.3,
+        "reason": "Covered about 30% into weakness"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": null,
+    "thesis": "Expects a flush toward the 50 EMA if the market stays weak; heavy selling pressure since early January after a fast run-up.",
+    "outcome": "open",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "4i0leXxP5zk",
+        "timestampSeconds": 3415,
+        "videoTitle": "SNDK LoD | 5 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-05",
+        "url": "https://www.youtube.com/watch?v=4i0leXxP5zk&t=3415s"
+      },
+      {
+        "videoId": "4i0leXxP5zk",
+        "timestampSeconds": 5422,
+        "videoTitle": "SNDK LoD | 5 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-05",
+        "url": "https://www.youtube.com/watch?v=4i0leXxP5zk&t=5422s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "The entry isn't described; it shows up only when he covers part of it. 'OMDS' in the captions.",
     "priceCheck": null
   },
   {
