@@ -2939,7 +2939,14 @@
     "entryPrice": null,
     "stopPrice": null,
     "triggerLevel": null,
-    "exits": [],
+    "exits": [
+      {
+        "date": "2026-02-06",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Exited because gold closed very strong on Friday"
+      }
+    ],
     "positionSize": null,
     "riskPercent": 0.5,
     "setup": "Parabolic short, opening range breakdown after a retest of the anchored VWAP",
@@ -2980,10 +2987,18 @@
         "videoType": "stream",
         "date": "2026-01-30",
         "url": "https://www.youtube.com/watch?v=aSOA8pW_GHc&t=3299s"
+      },
+      {
+        "videoId": "h9QSoeXx7eM",
+        "timestampSeconds": 415,
+        "videoTitle": "Watchlists | 11 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-11",
+        "url": "https://www.youtube.com/watch?v=h9QSoeXx7eM&t=415s"
       }
     ],
     "confidence": "inferred",
-    "notes": "Instrument not named; GLD used for gold. Risk stated as 'more than 0.5%' on each metal short because of high conviction, so 0.5 is a floor. Planned to cover some before the weekend, more if it hit the daily 21 EMA too fast. Gold futures fell from about 5,480 to 4,745 on 30 Jan.",
+    "notes": "Instrument not named; GLD used for gold. Risk stated as 'more than 0.5%' on each metal short because of high conviction, so 0.5 is a floor. Planned to cover some before the weekend, more if it hit the daily 21 EMA too fast. Gold futures fell from about 5,480 to 4,745 on 30 Jan. On 11 Feb he says he exited the gold and silver shorts on Friday 6 Feb because gold closed very strong. Result not stated.",
     "priceCheck": null
   },
   {
@@ -3169,12 +3184,19 @@
     "entryPrice": null,
     "stopPrice": null,
     "triggerLevel": null,
-    "exits": [],
+    "exits": [
+      {
+        "date": "2026-02-06",
+        "price": 16.75,
+        "sizeFraction": 1,
+        "reason": "Covered on Friday around 16.70-16.80"
+      }
+    ],
     "positionSize": null,
     "riskPercent": null,
     "setup": "Short the bounce into the declining 9/21 EMA",
     "thesis": "Weekly looks bad, with the 50 below the 150 and the weekly EMAs trending down. He shorted the bounce without waiting for the breakdown. If stopped, he'd try again, possibly on an overshoot to about 19.40.",
-    "outcome": "open",
+    "outcome": "win",
     "outcomeStated": false,
     "rMultiple": null,
     "pnlStated": null,
@@ -3226,11 +3248,28 @@
         "videoType": "stream",
         "date": "2026-02-05",
         "url": "https://www.youtube.com/watch?v=4i0leXxP5zk&t=1279s"
+      },
+      {
+        "videoId": "h9QSoeXx7eM",
+        "timestampSeconds": 5840,
+        "videoTitle": "Watchlists | 11 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-11",
+        "url": "https://www.youtube.com/watch?v=h9QSoeXx7eM&t=5840s"
       }
     ],
     "confidence": "partial",
-    "notes": "Entry is implied by 'this is good enough for the entry' and 'if it stops me out today'. SMR traded 17.33-19.13 that day. Still holding on 5 Feb.",
-    "priceCheck": null
+    "notes": "Entry is implied by 'this is good enough for the entry' and 'if it stops me out today'. SMR traded 17.33-19.13 that day. Still holding on 5 Feb. On 11 Feb he says he covered around '1670 or 80 something' on Friday 6 Feb (16.75 recorded). A win follows from the 30 Jan range (17.33-19.13) but he doesn't state the result.",
+    "priceCheck": [
+      {
+        "field": "exit1",
+        "date": "2026-02-06",
+        "price": 16.75,
+        "low": 15.47,
+        "high": 17.878,
+        "ok": true
+      }
+    ]
   },
   {
     "id": "2026-01-30-SNDK-short-1",
@@ -3525,7 +3564,14 @@
     "entryPrice": null,
     "stopPrice": null,
     "triggerLevel": null,
-    "exits": [],
+    "exits": [
+      {
+        "date": "2026-02-06",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Exited on Friday after a strong close in metals"
+      }
+    ],
     "positionSize": null,
     "riskPercent": null,
     "setup": "Rejection at the anchored VWAP from all-time highs and the declining 21 EMA",
@@ -3550,10 +3596,18 @@
         "videoType": "stream",
         "date": "2026-02-05",
         "url": "https://www.youtube.com/watch?v=4i0leXxP5zk&t=1494s"
+      },
+      {
+        "videoId": "h9QSoeXx7eM",
+        "timestampSeconds": 415,
+        "videoTitle": "Watchlists | 11 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-11",
+        "url": "https://www.youtube.com/watch?v=h9QSoeXx7eM&t=415s"
       }
     ],
     "confidence": "inferred",
-    "notes": "Instrument not named; SLV used for silver. He says he traded it 'pretty perfectly' and had flagged the re-entry level on Twitter.",
+    "notes": "Instrument not named; SLV used for silver. He says he traded it 'pretty perfectly' and had flagged the re-entry level on Twitter. Exited Friday 6 Feb with the gold short (said on 11 Feb). Result not stated.",
     "priceCheck": null
   },
   {
@@ -3635,13 +3689,20 @@
     "entryPrice": null,
     "stopPrice": null,
     "triggerLevel": null,
-    "exits": [],
+    "exits": [
+      {
+        "date": null,
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Took it off at break even before the stop was hit"
+      }
+    ],
     "positionSize": "small",
     "riskPercent": null,
     "setup": "Top short on a memory name",
     "thesis": "He couldn't resist trying a small short even though the best entry was the day before, and expected he might be shaken out. He planned to end the stream when SNDK took out the day's low.",
-    "outcome": "open",
-    "outcomeStated": false,
+    "outcome": "scratch",
+    "outcomeStated": true,
     "rMultiple": null,
     "pnlStated": null,
     "sources": [
@@ -3668,10 +3729,26 @@
         "videoType": "stream",
         "date": "2026-02-05",
         "url": "https://www.youtube.com/watch?v=4i0leXxP5zk&t=5521s"
+      },
+      {
+        "videoId": "h9QSoeXx7eM",
+        "timestampSeconds": 5627,
+        "videoTitle": "Watchlists | 11 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-11",
+        "url": "https://www.youtube.com/watch?v=h9QSoeXx7eM&t=5627s"
+      },
+      {
+        "videoId": "h9QSoeXx7eM",
+        "timestampSeconds": 5649,
+        "videoTitle": "Watchlists | 11 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-11",
+        "url": "https://www.youtube.com/watch?v=h9QSoeXx7eM&t=5649s"
       }
     ],
     "confidence": "inferred",
-    "notes": "Ticker inferred from the surrounding memory talk and the end-of-stream line about SNDK's day low.",
+    "notes": "Ticker inferred from the surrounding memory talk and the end-of-stream line about SNDK's day low. On 11 Feb he says the Thursday short didn't stop him out; he took it off at break even with a very small gain. Exit date not given.",
     "priceCheck": null
   },
   {
@@ -3691,6 +3768,12 @@
         "price": null,
         "sizeFraction": 0.3,
         "reason": "Covered about 30% into weakness"
+      },
+      {
+        "date": "2026-02-06",
+        "price": null,
+        "sizeFraction": 0.7,
+        "reason": "Covered the rest on Friday's reversal day"
       }
     ],
     "positionSize": null,
@@ -3717,10 +3800,3200 @@
         "videoType": "stream",
         "date": "2026-02-05",
         "url": "https://www.youtube.com/watch?v=4i0leXxP5zk&t=5422s"
+      },
+      {
+        "videoId": "h9QSoeXx7eM",
+        "timestampSeconds": 5793,
+        "videoTitle": "Watchlists | 11 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-11",
+        "url": "https://www.youtube.com/watch?v=h9QSoeXx7eM&t=5793s"
       }
     ],
     "confidence": "partial",
-    "notes": "The entry isn't described; it shows up only when he covers part of it. 'OMDS' in the captions.",
+    "notes": "The entry isn't described; it shows up only when he covers part of it. 'OMDS' in the captions. On 11 Feb he says he covered ONDS on Friday 6 Feb on a reversal day and would still be holding had he just followed his stop. He takes profits faster on shorts than on longs. Result not stated; remaining size assumed to be the 70% left after the 5 Feb partial.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-02-10-SNDK-short",
+    "ticker": "SNDK",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-02-10",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Top short on a parabolic memory leader",
+    "thesis": "Entered the day before the stream. He thinks SNDK should at least pull back to the weekly 9 EMA after a run of more than 1,000%, with distribution volume after earnings and on a reversal day the previous Wednesday. On 11 Feb he expected the open to stop him out, then kept trying the short and planned to add if MU followed through.",
+    "outcome": "open",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "h9QSoeXx7eM",
+        "timestampSeconds": 247,
+        "videoTitle": "Watchlists | 11 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-11",
+        "url": "https://www.youtube.com/watch?v=h9QSoeXx7eM&t=247s"
+      },
+      {
+        "videoId": "h9QSoeXx7eM",
+        "timestampSeconds": 476,
+        "videoTitle": "Watchlists | 11 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-11",
+        "url": "https://www.youtube.com/watch?v=h9QSoeXx7eM&t=476s"
+      },
+      {
+        "videoId": "h9QSoeXx7eM",
+        "timestampSeconds": 3634,
+        "videoTitle": "Watchlists | 11 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-11",
+        "url": "https://www.youtube.com/watch?v=h9QSoeXx7eM&t=3634s"
+      },
+      {
+        "videoId": "h9QSoeXx7eM",
+        "timestampSeconds": 3757,
+        "videoTitle": "Watchlists | 11 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-11",
+        "url": "https://www.youtube.com/watch?v=h9QSoeXx7eM&t=3757s"
+      },
+      {
+        "videoId": "h9QSoeXx7eM",
+        "timestampSeconds": 4997,
+        "videoTitle": "Watchlists | 11 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-11",
+        "url": "https://www.youtube.com/watch?v=h9QSoeXx7eM&t=4997s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "He says shorting an uptrending momentum name needs precise timing and doesn't recommend it to newer traders. Whether the 11 Feb tries were adds to this position or new entries isn't clear.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-02-11-GLD-short",
+    "ticker": "GLD",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-02-11",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Metals short, premarket entry",
+    "thesis": "Re-entered the gold short premarket after exiting the previous one on Friday's strong close, looking for another opportunity on the short side.",
+    "outcome": "open",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "h9QSoeXx7eM",
+        "timestampSeconds": 247,
+        "videoTitle": "Watchlists | 11 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-11",
+        "url": "https://www.youtube.com/watch?v=h9QSoeXx7eM&t=247s"
+      },
+      {
+        "videoId": "h9QSoeXx7eM",
+        "timestampSeconds": 415,
+        "videoTitle": "Watchlists | 11 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-11",
+        "url": "https://www.youtube.com/watch?v=h9QSoeXx7eM&t=415s"
+      },
+      {
+        "videoId": "gpNtx3ZOZ-w",
+        "timestampSeconds": 568,
+        "videoTitle": "2 cents | 13 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-13",
+        "url": "https://www.youtube.com/watch?v=gpNtx3ZOZ-w&t=568s"
+      },
+      {
+        "videoId": "gpNtx3ZOZ-w",
+        "timestampSeconds": 3018,
+        "videoTitle": "2 cents | 13 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-13",
+        "url": "https://www.youtube.com/watch?v=gpNtx3ZOZ-w&t=3018s"
+      },
+      {
+        "videoId": "gpNtx3ZOZ-w",
+        "timestampSeconds": 4234,
+        "videoTitle": "2 cents | 13 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-13",
+        "url": "https://www.youtube.com/watch?v=gpNtx3ZOZ-w&t=4234s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "Instrument not named; GLD used for gold. On 13 Feb he's holding gold and silver for the weekly 50 EMA and admits that will be hard. He wanted to add but held back because of the long weekend (US holiday Monday) and gap risk.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-02-11-MU-short",
+    "ticker": "MU",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-02-11",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "5-minute breakdown after a rally into the anchored VWAP from the swing high",
+    "thesis": "Sees MU as a possible medium to long-term top for the run since last April. He waited out the first 15 minutes, then shorted the 5-minute breakdown. He'd have preferred an inverse ETF but the one available is low priced with a wide spread.",
+    "outcome": "open",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "h9QSoeXx7eM",
+        "timestampSeconds": 1423,
+        "videoTitle": "Watchlists | 11 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-11",
+        "url": "https://www.youtube.com/watch?v=h9QSoeXx7eM&t=1423s"
+      },
+      {
+        "videoId": "h9QSoeXx7eM",
+        "timestampSeconds": 2556,
+        "videoTitle": "Watchlists | 11 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-11",
+        "url": "https://www.youtube.com/watch?v=h9QSoeXx7eM&t=2556s"
+      },
+      {
+        "videoId": "h9QSoeXx7eM",
+        "timestampSeconds": 3585,
+        "videoTitle": "Watchlists | 11 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-11",
+        "url": "https://www.youtube.com/watch?v=h9QSoeXx7eM&t=3585s"
+      },
+      {
+        "videoId": "h9QSoeXx7eM",
+        "timestampSeconds": 3726,
+        "videoTitle": "Watchlists | 11 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-11",
+        "url": "https://www.youtube.com/watch?v=h9QSoeXx7eM&t=3726s"
+      },
+      {
+        "videoId": "h9QSoeXx7eM",
+        "timestampSeconds": 4997,
+        "videoTitle": "Watchlists | 11 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-11",
+        "url": "https://www.youtube.com/watch?v=h9QSoeXx7eM&t=4997s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "He also said a retest of the 9 EMA would be a very good entry if this is the top.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-02-11-SLV-short",
+    "ticker": "SLV",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-02-11",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": "small",
+    "riskPercent": null,
+    "setup": "Metals short",
+    "thesis": "Tried a small silver short alongside the gold short.",
+    "outcome": "open",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "h9QSoeXx7eM",
+        "timestampSeconds": 622,
+        "videoTitle": "Watchlists | 11 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-11",
+        "url": "https://www.youtube.com/watch?v=h9QSoeXx7eM&t=622s"
+      },
+      {
+        "videoId": "gpNtx3ZOZ-w",
+        "timestampSeconds": 568,
+        "videoTitle": "2 cents | 13 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-13",
+        "url": "https://www.youtube.com/watch?v=gpNtx3ZOZ-w&t=568s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "Instrument not named; SLV used for silver. Still held on 13 Feb with a weekly 50 EMA target.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-02-11-short-attempt",
+    "ticker": null,
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-02-11",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Pullback short on a gap-up into declining EMAs",
+    "thesis": "Took a first try shorting one of the weaker names after the gap up into declining EMAs. The day turned out to favour opening range breakdowns instead, which he called unfortunate, and shortly after he says he was stopped out.",
+    "outcome": "loss",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "h9QSoeXx7eM",
+        "timestampSeconds": 2748,
+        "videoTitle": "Watchlists | 11 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-11",
+        "url": "https://www.youtube.com/watch?v=h9QSoeXx7eM&t=2748s"
+      },
+      {
+        "videoId": "h9QSoeXx7eM",
+        "timestampSeconds": 2883,
+        "videoTitle": "Watchlists | 11 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-11",
+        "url": "https://www.youtube.com/watch?v=h9QSoeXx7eM&t=2883s"
+      },
+      {
+        "videoId": "h9QSoeXx7eM",
+        "timestampSeconds": 3034,
+        "videoTitle": "Watchlists | 11 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-11",
+        "url": "https://www.youtube.com/watch?v=h9QSoeXx7eM&t=3034s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "Ticker not named. The stop-out line comes right after he mentions UU pulling back, so it's unclear which position stopped out. outcomeStated left false for that reason.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-02-BTC-short-example",
+    "ticker": "BTC-USD",
+    "market": "US",
+    "direction": "short",
+    "status": "reviewed",
+    "trader": "example",
+    "entryDate": null,
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Pullback short",
+    "thesis": "Points to a recent Bitcoin pullback short as a beautiful setup in hindsight, with crypto very weak overall and Ethereum near the low of a five-year sideways channel.",
+    "outcome": "not-taken",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "h9QSoeXx7eM",
+        "timestampSeconds": 4287,
+        "videoTitle": "Watchlists | 11 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-11",
+        "url": "https://www.youtube.com/watch?v=h9QSoeXx7eM&t=4287s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "Date of the setup not given; it happened shortly before 11 Feb.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-02-12-SMR-short",
+    "ticker": "SMR",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-02-12",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-02-19",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out on a stop trailed to Wednesday's high"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Gap up into the declining 9 EMA and anchored VWAP",
+    "thesis": "His only new trade on 12 Feb. He missed the 1-minute breakdown and didn't want the wide stop a 5-minute breakdown entry would need, so he shorted a green candle trying to reclaim the 9 EMA near the anchored VWAP. Follow-through was very strong.",
+    "outcome": "win",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "gpNtx3ZOZ-w",
+        "timestampSeconds": 446,
+        "videoTitle": "2 cents | 13 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-13",
+        "url": "https://www.youtube.com/watch?v=gpNtx3ZOZ-w&t=446s"
+      },
+      {
+        "videoId": "gpNtx3ZOZ-w",
+        "timestampSeconds": 478,
+        "videoTitle": "2 cents | 13 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-13",
+        "url": "https://www.youtube.com/watch?v=gpNtx3ZOZ-w&t=478s"
+      },
+      {
+        "videoId": "wiyv0ISHiHk",
+        "timestampSeconds": 790,
+        "videoTitle": "Wait for the close | 18 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-18",
+        "url": "https://www.youtube.com/watch?v=wiyv0ISHiHk&t=790s"
+      },
+      {
+        "videoId": "J7kSj5ah2wQ",
+        "timestampSeconds": 399,
+        "videoTitle": "No trade | 23 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-23",
+        "url": "https://www.youtube.com/watch?v=J7kSj5ah2wQ&t=399s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "On 18 Feb SMR is the only short with follow-through. Trailed the stop to Wednesday 18 Feb's high (14.61 on Yahoo) and was stopped on Thursday 19 Feb. The entry was a gap up on 12 Feb into the 9 EMA, a day that traded 13.97-16.54 and closed at the low, so the trailed stop almost certainly locked in a gain. He doesn't state the result.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-02-13-COIN-long-plan",
+    "ticker": "COIN",
+    "market": "US",
+    "direction": "long",
+    "status": "planned",
+    "trader": "Martin Luk",
+    "entryDate": null,
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": 120,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Parabolic long (capitulation into prior swing high)",
+    "thesis": "Coinbase is too extended to the downside to short. If it keeps falling steeply and gaps lower next week toward 120, the prior swing-high level, he sees a solid parabolic long.",
+    "outcome": "not-taken",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "gpNtx3ZOZ-w",
+        "timestampSeconds": 4588,
+        "videoTitle": "2 cents | 13 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-13",
+        "url": "https://www.youtube.com/watch?v=gpNtx3ZOZ-w&t=4588s"
+      },
+      {
+        "videoId": "gpNtx3ZOZ-w",
+        "timestampSeconds": 4634,
+        "videoTitle": "2 cents | 13 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-13",
+        "url": "https://www.youtube.com/watch?v=gpNtx3ZOZ-w&t=4634s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "'coin' in the captions read as COIN. He mentions 120 to 100 as possible areas and 120 as the key level.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-02-13-LITE-short-plan",
+    "ticker": "LITE",
+    "market": "US",
+    "direction": "short",
+    "status": "planned",
+    "trader": "Martin Luk",
+    "entryDate": null,
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Rejection at a prior gap level",
+    "thesis": "Calls it a good short candidate: several rejections at the prior gap level, with most speculative names and its sector weak.",
+    "outcome": "not-taken",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "gpNtx3ZOZ-w",
+        "timestampSeconds": 4328,
+        "videoTitle": "2 cents | 13 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-13",
+        "url": "https://www.youtube.com/watch?v=gpNtx3ZOZ-w&t=4328s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "'Lumin' in the captions read as Lumentum (LITE).",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-02-13-SNDK-short",
+    "ticker": "SNDK",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-02-13",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": 620,
+    "exits": [
+      {
+        "date": "2026-02-13",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out above the day high"
+      }
+    ],
+    "positionSize": "small",
+    "riskPercent": 0.3,
+    "setup": "Short the bounce into the 1-minute 9 EMA after opening below the anchored VWAP",
+    "thesis": "SNDK opened below the anchored VWAP. He waited for a bounce toward the 1-minute 9 EMA, hoping for about 620, and shorted a bit with his stop above the day high. It came within two cents of the stop, held for a while, then stopped him out.",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "gpNtx3ZOZ-w",
+        "timestampSeconds": 1927,
+        "videoTitle": "2 cents | 13 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-13",
+        "url": "https://www.youtube.com/watch?v=gpNtx3ZOZ-w&t=1927s"
+      },
+      {
+        "videoId": "gpNtx3ZOZ-w",
+        "timestampSeconds": 4040,
+        "videoTitle": "2 cents | 13 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-13",
+        "url": "https://www.youtube.com/watch?v=gpNtx3ZOZ-w&t=4040s"
+      },
+      {
+        "videoId": "gpNtx3ZOZ-w",
+        "timestampSeconds": 4137,
+        "videoTitle": "2 cents | 13 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-13",
+        "url": "https://www.youtube.com/watch?v=gpNtx3ZOZ-w&t=4137s"
+      },
+      {
+        "videoId": "gpNtx3ZOZ-w",
+        "timestampSeconds": 4166,
+        "videoTitle": "2 cents | 13 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-13",
+        "url": "https://www.youtube.com/watch?v=gpNtx3ZOZ-w&t=4166s"
+      },
+      {
+        "videoId": "gpNtx3ZOZ-w",
+        "timestampSeconds": 6301,
+        "videoTitle": "2 cents | 13 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-13",
+        "url": "https://www.youtube.com/watch?v=gpNtx3ZOZ-w&t=6301s"
+      },
+      {
+        "videoId": "gpNtx3ZOZ-w",
+        "timestampSeconds": 8518,
+        "videoTitle": "2 cents | 13 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-13",
+        "url": "https://www.youtube.com/watch?v=gpNtx3ZOZ-w&t=8518s"
+      },
+      {
+        "videoId": "gpNtx3ZOZ-w",
+        "timestampSeconds": 8643,
+        "videoTitle": "2 cents | 13 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-13",
+        "url": "https://www.youtube.com/watch?v=gpNtx3ZOZ-w&t=8643s"
+      },
+      {
+        "videoId": "gpNtx3ZOZ-w",
+        "timestampSeconds": 9426,
+        "videoTitle": "2 cents | 13 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-13",
+        "url": "https://www.youtube.com/watch?v=gpNtx3ZOZ-w&t=9426s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "He calls this his fourth attempt at the SNDK short. 620 is pre-split (about 77.5 in today's split-adjusted prices, inside the day's range). The stream title '2 cents' refers to how close it came to the stop before it hit.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-02-13-SNDK-short-2",
+    "ticker": "SNDK",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-02-13",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": 0.3,
+    "setup": "Re-entry short after a pullback to the 9 EMA",
+    "thesis": "Fifth attempt the same day after the stop-out. He's risking 0.3% per try, so five straight losses would be a 1.5% drawdown, which he finds acceptable. He wants a close below the anchored VWAP from the swing high and let his stop decide.",
+    "outcome": "open",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "gpNtx3ZOZ-w",
+        "timestampSeconds": 9464,
+        "videoTitle": "2 cents | 13 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-13",
+        "url": "https://www.youtube.com/watch?v=gpNtx3ZOZ-w&t=9464s"
+      },
+      {
+        "videoId": "gpNtx3ZOZ-w",
+        "timestampSeconds": 10003,
+        "videoTitle": "2 cents | 13 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-13",
+        "url": "https://www.youtube.com/watch?v=gpNtx3ZOZ-w&t=10003s"
+      },
+      {
+        "videoId": "gpNtx3ZOZ-w",
+        "timestampSeconds": 10031,
+        "videoTitle": "2 cents | 13 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-13",
+        "url": "https://www.youtube.com/watch?v=gpNtx3ZOZ-w&t=10031s"
+      },
+      {
+        "videoId": "gpNtx3ZOZ-w",
+        "timestampSeconds": 10203,
+        "videoTitle": "2 cents | 13 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-13",
+        "url": "https://www.youtube.com/watch?v=gpNtx3ZOZ-w&t=10203s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "SNDK was relatively weaker than WDC and STX, making a lower high while they made higher highs.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-02-13-STX-short-plan",
+    "ticker": "STX",
+    "market": "US",
+    "direction": "short",
+    "status": "planned",
+    "trader": "Martin Luk",
+    "entryDate": "2026-02-13",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Memory short on a reversal",
+    "thesis": "Considered shorting WDC and STX if the market reversed. When the moment came he couldn't short STX because he had run out of buying power.",
+    "outcome": "not-taken",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "gpNtx3ZOZ-w",
+        "timestampSeconds": 7164,
+        "videoTitle": "2 cents | 13 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-13",
+        "url": "https://www.youtube.com/watch?v=gpNtx3ZOZ-w&t=7164s"
+      },
+      {
+        "videoId": "gpNtx3ZOZ-w",
+        "timestampSeconds": 8064,
+        "videoTitle": "2 cents | 13 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-13",
+        "url": "https://www.youtube.com/watch?v=gpNtx3ZOZ-w&t=8064s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-02-17-SNDK-short",
+    "ticker": "SNDK",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-02-17",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": null,
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": 0.3,
+    "setup": "15-minute breakdown (re-entry)",
+    "thesis": "Re-entered the SNDK short on the 15-minute breakdown. Even with a gap down on 18 Feb he doesn't feel safe because the stock is so strong; he wants two to three closes below the 9 EMA to confirm resistance.",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "wiyv0ISHiHk",
+        "timestampSeconds": 840,
+        "videoTitle": "Wait for the close | 18 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-18",
+        "url": "https://www.youtube.com/watch?v=wiyv0ISHiHk&t=840s"
+      },
+      {
+        "videoId": "wiyv0ISHiHk",
+        "timestampSeconds": 863,
+        "videoTitle": "Wait for the close | 18 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-18",
+        "url": "https://www.youtube.com/watch?v=wiyv0ISHiHk&t=863s"
+      },
+      {
+        "videoId": "J7kSj5ah2wQ",
+        "timestampSeconds": 300,
+        "videoTitle": "No trade | 23 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-23",
+        "url": "https://www.youtube.com/watch?v=J7kSj5ah2wQ&t=300s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "Risk per trade this year is about 0.3% of the account, which he says suits his aggressive lower-timeframe entries and protects him in losing streaks. On 23 Feb he says he got stopped out of SNDK again. Exit date not given (between 18 and 23 Feb).",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-02-17-short-NPS",
+    "ticker": null,
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": null,
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-02-17",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out on a strong bounce that closed above the 9 EMA"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": null,
+    "thesis": "Stopped out on 17 Feb when the stock bounced hard and closed above the 9 EMA. The EMAs are clustered and he expects it to pick a direction soon.",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "wiyv0ISHiHk",
+        "timestampSeconds": 718,
+        "videoTitle": "Wait for the close | 18 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-18",
+        "url": "https://www.youtube.com/watch?v=wiyv0ISHiHk&t=718s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "Captions say 'NPS'; the ticker can't be confirmed. Direction inferred from a bounce stopping him out.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-02-18-STX-short",
+    "ticker": "STX",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-02-18",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-02-18",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out as the market pushed higher"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Memory short with the group weak",
+    "thesis": "Shorted Seagate with the memory names weak early in the session. The market pushed higher and he was stopped out; he considered flipping long since the setup now looked good on that side, but held off with the indices still below their EMAs.",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "wiyv0ISHiHk",
+        "timestampSeconds": 1940,
+        "videoTitle": "Wait for the close | 18 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-18",
+        "url": "https://www.youtube.com/watch?v=wiyv0ISHiHk&t=1940s"
+      },
+      {
+        "videoId": "wiyv0ISHiHk",
+        "timestampSeconds": 2294,
+        "videoTitle": "Wait for the close | 18 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-18",
+        "url": "https://www.youtube.com/watch?v=wiyv0ISHiHk&t=2294s"
+      },
+      {
+        "videoId": "wiyv0ISHiHk",
+        "timestampSeconds": 2317,
+        "videoTitle": "Wait for the close | 18 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-18",
+        "url": "https://www.youtube.com/watch?v=wiyv0ISHiHk&t=2317s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "'sticks' in the captions read as STX.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-02-25-ONDS-long",
+    "ticker": "ONDS",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-02-25",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-02-25",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out when it faded late in the day"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": null,
+    "thesis": "Tried a long on the day the market gapped up and closed strong, with breadth broadening. It faded late in the day and stopped him out. The next day he didn't like it rejecting from the weekly 9 EMA and the daily EMAs again.",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "2TKdfQC8V2M",
+        "timestampSeconds": 209,
+        "videoTitle": "Chop chop chop | 26 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-26",
+        "url": "https://www.youtube.com/watch?v=2TKdfQC8V2M&t=209s"
+      },
+      {
+        "videoId": "2TKdfQC8V2M",
+        "timestampSeconds": 412,
+        "videoTitle": "Chop chop chop | 26 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-26",
+        "url": "https://www.youtube.com/watch?v=2TKdfQC8V2M&t=412s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-02-25-long-Recur",
+    "ticker": null,
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-02-25",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-02-25",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": null,
+    "thesis": "Another long he tried on 25 Feb that stopped him out. The weekly chart looked fine but it was dipping; he wanted the market to show strength at the 50 EMA.",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "2TKdfQC8V2M",
+        "timestampSeconds": 436,
+        "videoTitle": "Chop chop chop | 26 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-26",
+        "url": "https://www.youtube.com/watch?v=2TKdfQC8V2M&t=436s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "Captions say 'Recur Recur'; the ticker can't be confirmed.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-02-26-CRWV-short",
+    "ticker": "CRWV",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-02-26",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": null,
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Bounce into the 50 EMA",
+    "thesis": "Shorted CoreWeave on a bounce into the 50 EMA, with the weekly 9 EMA below the 21 after a fake-out to the upside. It stopped him out before the earnings gap down.",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "2TKdfQC8V2M",
+        "timestampSeconds": 3074,
+        "videoTitle": "Chop chop chop | 26 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-26",
+        "url": "https://www.youtube.com/watch?v=2TKdfQC8V2M&t=3074s"
+      },
+      {
+        "videoId": "XKO5J22-_O8",
+        "timestampSeconds": 2345,
+        "videoTitle": "No idea | 3 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-03",
+        "url": "https://www.youtube.com/watch?v=XKO5J22-_O8&t=2345s"
+      },
+      {
+        "videoId": "XKO5J22-_O8",
+        "timestampSeconds": 2409,
+        "videoTitle": "No idea | 3 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-03",
+        "url": "https://www.youtube.com/watch?v=XKO5J22-_O8&t=2409s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "On 26 Feb the captions garble the name ('short somehow ... on the 50 MA'). The 3 Mar walkthrough says the 50 EMA short was stopped and the re-entry came the next day on the gap down, which dates this attempt to 26 Feb.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-02-26-NVDA-long",
+    "ticker": "NVDA",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-02-26",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Pullback to the daily 9 EMA near the prior highs",
+    "thesis": "NVDA pulled back into the prior highs around 194 and the 9 EMA. He planned to buy the pullback if it found a bounce there. Twenty minutes later he expected to be stopped out as it kept falling.",
+    "outcome": "unknown",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "2TKdfQC8V2M",
+        "timestampSeconds": 1019,
+        "videoTitle": "Chop chop chop | 26 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-26",
+        "url": "https://www.youtube.com/watch?v=2TKdfQC8V2M&t=1019s"
+      },
+      {
+        "videoId": "2TKdfQC8V2M",
+        "timestampSeconds": 1281,
+        "videoTitle": "Chop chop chop | 26 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-26",
+        "url": "https://www.youtube.com/watch?v=2TKdfQC8V2M&t=1281s"
+      },
+      {
+        "videoId": "2TKdfQC8V2M",
+        "timestampSeconds": 1493,
+        "videoTitle": "Chop chop chop | 26 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-26",
+        "url": "https://www.youtube.com/watch?v=2TKdfQC8V2M&t=1493s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "The entry is implied by 'probably going to stop out on the Nvidia too' rather than stated.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-02-26-long-OS",
+    "ticker": null,
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-02-26",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-02-26",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": null,
+    "thesis": "A long taken early on 26 Feb that stopped out as the semis and memory names sold off.",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "2TKdfQC8V2M",
+        "timestampSeconds": 1281,
+        "videoTitle": "Chop chop chop | 26 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-26",
+        "url": "https://www.youtube.com/watch?v=2TKdfQC8V2M&t=1281s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "Captions say 'this OS'; the ticker can't be confirmed. He started the stream in cash, so this was opened during the session.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-02-27-SNDK-short-plan",
+    "ticker": "SNDK",
+    "market": "US",
+    "direction": "short",
+    "status": "planned",
+    "trader": "Martin Luk",
+    "entryDate": null,
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": 622,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Bounce short into the 9 EMA",
+    "thesis": "After the semis sold off hard, he wants SNDK to close between the 21 and 9 EMA and give a short entry the next day near the 9 EMA, or on an intraday bounce into about 620-623. He says he's always too early on shorts and should be more patient. WDC and STX are on the same list.",
+    "outcome": "not-taken",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "2TKdfQC8V2M",
+        "timestampSeconds": 3159,
+        "videoTitle": "Chop chop chop | 26 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-26",
+        "url": "https://www.youtube.com/watch?v=2TKdfQC8V2M&t=3159s"
+      },
+      {
+        "videoId": "2TKdfQC8V2M",
+        "timestampSeconds": 3560,
+        "videoTitle": "Chop chop chop | 26 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-26",
+        "url": "https://www.youtube.com/watch?v=2TKdfQC8V2M&t=3560s"
+      },
+      {
+        "videoId": "2TKdfQC8V2M",
+        "timestampSeconds": 3604,
+        "videoTitle": "Chop chop chop | 26 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-26",
+        "url": "https://www.youtube.com/watch?v=2TKdfQC8V2M&t=3604s"
+      },
+      {
+        "videoId": "2TKdfQC8V2M",
+        "timestampSeconds": 3701,
+        "videoTitle": "Chop chop chop | 26 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-26",
+        "url": "https://www.youtube.com/watch?v=2TKdfQC8V2M&t=3701s"
+      },
+      {
+        "videoId": "2TKdfQC8V2M",
+        "timestampSeconds": 4179,
+        "videoTitle": "Chop chop chop | 26 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-26",
+        "url": "https://www.youtube.com/watch?v=2TKdfQC8V2M&t=4179s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "Pre-split prices. Midpoint of '620 22 23' recorded. He says he has tried the SNDK short seven times since 4 Dec, more than half ending at break even or a small gain because he moves the stop to break even faster than usual on a short against an uptrend.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-01-LMND-short-example",
+    "ticker": "LMND",
+    "market": "US",
+    "direction": "short",
+    "status": "reviewed",
+    "trader": "example",
+    "entryDate": null,
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Gap up into the declining 50 EMA",
+    "thesis": "One of the January gap-ups into resistance he missed. He says gap-ups into declining EMAs had been working well and he didn't trade them well that month.",
+    "outcome": "not-taken",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "e0nRvaK2uUg",
+        "timestampSeconds": 1431,
+        "videoTitle": "IWM weakness | 27 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-27",
+        "url": "https://www.youtube.com/watch?v=e0nRvaK2uUg&t=1431s"
+      },
+      {
+        "videoId": "e0nRvaK2uUg",
+        "timestampSeconds": 1454,
+        "videoTitle": "IWM weakness | 27 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-27",
+        "url": "https://www.youtube.com/watch?v=e0nRvaK2uUg&t=1454s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "'lemonade' in the captions.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-02-27-AMD-short",
+    "ticker": "AMD",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-02-27",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-03-02",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Closed after the NVDA stop-out and a strong market bounce; didn't like the entry"
+      }
+    ],
+    "positionSize": "small",
+    "riskPercent": null,
+    "setup": "Semi sympathy short on the weakest name",
+    "thesis": "AMD was the weakest semi though a bit extended on the daily. If the sector got rejected, AMD would follow. He went in with smaller size and only a 1% stop.",
+    "outcome": "win",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "e0nRvaK2uUg",
+        "timestampSeconds": 1065,
+        "videoTitle": "IWM weakness | 27 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-27",
+        "url": "https://www.youtube.com/watch?v=e0nRvaK2uUg&t=1065s"
+      },
+      {
+        "videoId": "e0nRvaK2uUg",
+        "timestampSeconds": 6355,
+        "videoTitle": "IWM weakness | 27 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-27",
+        "url": "https://www.youtube.com/watch?v=e0nRvaK2uUg&t=6355s"
+      },
+      {
+        "videoId": "e0nRvaK2uUg",
+        "timestampSeconds": 6375,
+        "videoTitle": "IWM weakness | 27 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-27",
+        "url": "https://www.youtube.com/watch?v=e0nRvaK2uUg&t=6375s"
+      },
+      {
+        "videoId": "e0nRvaK2uUg",
+        "timestampSeconds": 6483,
+        "videoTitle": "IWM weakness | 27 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-27",
+        "url": "https://www.youtube.com/watch?v=e0nRvaK2uUg&t=6483s"
+      },
+      {
+        "videoId": "XKO5J22-_O8",
+        "timestampSeconds": 1821,
+        "videoTitle": "No idea | 3 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-03",
+        "url": "https://www.youtube.com/watch?v=XKO5J22-_O8&t=1821s"
+      },
+      {
+        "videoId": "XKO5J22-_O8",
+        "timestampSeconds": 1846,
+        "videoTitle": "No idea | 3 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-03",
+        "url": "https://www.youtube.com/watch?v=XKO5J22-_O8&t=1846s"
+      },
+      {
+        "videoId": "XKO5J22-_O8",
+        "timestampSeconds": 2058,
+        "videoTitle": "No idea | 3 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-03",
+        "url": "https://www.youtube.com/watch?v=XKO5J22-_O8&t=2058s"
+      },
+      {
+        "videoId": "XKO5J22-_O8",
+        "timestampSeconds": 2164,
+        "videoTitle": "No idea | 3 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-03",
+        "url": "https://www.youtube.com/watch?v=XKO5J22-_O8&t=2164s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "The 1% line follows straight after the AMD talk but doesn't name the stock. He mentions AMDD, the inverse ETF, but calls it illiquid and low priced. An earlier '1% on this trade' at 1:16:55 may be the same or a different trade. Confirmed on 3 Mar: he shorted AMD itself on Friday 27 Feb and closed it on 2 Mar for a small gain. In his review the entry was the main mistake: SMH hadn't even bounced to its hourly 9 EMA, so he was shorting extended from resistance. He'd have preferred to short the sector ETF, or AMD a day earlier.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-02-27-ARM-short",
+    "ticker": "ARM",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-02-27",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-02-27",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "First bounce into the 50 EMA after a sharp sell-off (possible lower high)",
+    "thesis": "On the weekly, ARM was at the 50 EMA and prior swing-low level, the first bounce into the 50 after a heavy sell-off, so a lower high should find resistance there. It stopped him out and he thought he might be too early on the semi shorts.",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "e0nRvaK2uUg",
+        "timestampSeconds": 1161,
+        "videoTitle": "IWM weakness | 27 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-27",
+        "url": "https://www.youtube.com/watch?v=e0nRvaK2uUg&t=1161s"
+      },
+      {
+        "videoId": "e0nRvaK2uUg",
+        "timestampSeconds": 1182,
+        "videoTitle": "IWM weakness | 27 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-27",
+        "url": "https://www.youtube.com/watch?v=e0nRvaK2uUg&t=1182s"
+      },
+      {
+        "videoId": "e0nRvaK2uUg",
+        "timestampSeconds": 5540,
+        "videoTitle": "IWM weakness | 27 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-27",
+        "url": "https://www.youtube.com/watch?v=e0nRvaK2uUg&t=5540s"
+      },
+      {
+        "videoId": "e0nRvaK2uUg",
+        "timestampSeconds": 5563,
+        "videoTitle": "IWM weakness | 27 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-27",
+        "url": "https://www.youtube.com/watch?v=e0nRvaK2uUg&t=5563s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-02-27-CRCL-short",
+    "ticker": "CRCL",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-02-27",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-03-02",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out on the push right at the open"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Weak bounce into the 21 EMA and anchored VWAP",
+    "thesis": "Weak bounce into the 21 EMA, with the anchored VWAP already rejecting it twice; slightly stronger than MSTR and COIN. He'd flagged the earnings the following Wednesday as a risk. Late in the session it came very close to stopping him out.",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "e0nRvaK2uUg",
+        "timestampSeconds": 2243,
+        "videoTitle": "IWM weakness | 27 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-27",
+        "url": "https://www.youtube.com/watch?v=e0nRvaK2uUg&t=2243s"
+      },
+      {
+        "videoId": "e0nRvaK2uUg",
+        "timestampSeconds": 2331,
+        "videoTitle": "IWM weakness | 27 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-27",
+        "url": "https://www.youtube.com/watch?v=e0nRvaK2uUg&t=2331s"
+      },
+      {
+        "videoId": "e0nRvaK2uUg",
+        "timestampSeconds": 7486,
+        "videoTitle": "IWM weakness | 27 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-27",
+        "url": "https://www.youtube.com/watch?v=e0nRvaK2uUg&t=7486s"
+      },
+      {
+        "videoId": "f2cY0ph_0FE",
+        "timestampSeconds": 907,
+        "videoTitle": "Memory shorts | 2 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-02",
+        "url": "https://www.youtube.com/watch?v=f2cY0ph_0FE&t=907s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "Entry implied by 'almost got stopped out from circle'. He took it despite saying it was risky so close to earnings. Stopped out at the open on 2 Mar when it took out the previous bar high.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-02-27-CRWV-short-2",
+    "ticker": "CRWV",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-02-27",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-03-03",
+        "price": null,
+        "sizeFraction": 0.25,
+        "reason": "Covered 25% into weakness"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Inverse EP: earnings gap down, first 5-minute breakdown",
+    "thesis": "After the stop-out, CoreWeave gapped down on earnings, flipping the weekly candle and losing the 87 support area and the weekly 9 EMA. He shorted the first 5-minute breakdown and is confident enough to hold it longer.",
+    "outcome": "open",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "XKO5J22-_O8",
+        "timestampSeconds": 1708,
+        "videoTitle": "No idea | 3 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-03",
+        "url": "https://www.youtube.com/watch?v=XKO5J22-_O8&t=1708s"
+      },
+      {
+        "videoId": "XKO5J22-_O8",
+        "timestampSeconds": 2345,
+        "videoTitle": "No idea | 3 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-03",
+        "url": "https://www.youtube.com/watch?v=XKO5J22-_O8&t=2345s"
+      },
+      {
+        "videoId": "XKO5J22-_O8",
+        "timestampSeconds": 2366,
+        "videoTitle": "No idea | 3 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-03",
+        "url": "https://www.youtube.com/watch?v=XKO5J22-_O8&t=2366s"
+      },
+      {
+        "videoId": "XKO5J22-_O8",
+        "timestampSeconds": 2409,
+        "videoTitle": "No idea | 3 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-03",
+        "url": "https://www.youtube.com/watch?v=XKO5J22-_O8&t=2409s"
+      },
+      {
+        "videoId": "XKO5J22-_O8",
+        "timestampSeconds": 4565,
+        "videoTitle": "No idea | 3 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-03",
+        "url": "https://www.youtube.com/watch?v=XKO5J22-_O8&t=4565s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "'core width' and 'core we' in the captions.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-02-27-NFLX-short",
+    "ticker": "NFLX",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-02-27",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Rally into the weekly 21 EMA",
+    "thesis": "Netflix was rallying into the weekly 21 EMA. It dropped straight after the open without giving him an entry, then bounced to hold the anchored VWAP. He calls his later trade the second try, so there was a first attempt.",
+    "outcome": "unknown",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "e0nRvaK2uUg",
+        "timestampSeconds": 2374,
+        "videoTitle": "IWM weakness | 27 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-27",
+        "url": "https://www.youtube.com/watch?v=e0nRvaK2uUg&t=2374s"
+      },
+      {
+        "videoId": "e0nRvaK2uUg",
+        "timestampSeconds": 2741,
+        "videoTitle": "IWM weakness | 27 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-27",
+        "url": "https://www.youtube.com/watch?v=e0nRvaK2uUg&t=2741s"
+      },
+      {
+        "videoId": "e0nRvaK2uUg",
+        "timestampSeconds": 3938,
+        "videoTitle": "IWM weakness | 27 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-27",
+        "url": "https://www.youtube.com/watch?v=e0nRvaK2uUg&t=3938s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "The first attempt is only implied by 'second try'; its entry and exit aren't described.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-02-27-NFLX-short-2",
+    "ticker": "NFLX",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-02-27",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Second attempt, weekly setup still valid",
+    "thesis": "Gave Netflix a second chance because the weekly setup was still in play, hoping it would follow if QQQ was rejected at its declining EMAs.",
+    "outcome": "open",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "e0nRvaK2uUg",
+        "timestampSeconds": 6830,
+        "videoTitle": "IWM weakness | 27 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-27",
+        "url": "https://www.youtube.com/watch?v=e0nRvaK2uUg&t=6830s"
+      },
+      {
+        "videoId": "e0nRvaK2uUg",
+        "timestampSeconds": 7157,
+        "videoTitle": "IWM weakness | 27 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-27",
+        "url": "https://www.youtube.com/watch?v=e0nRvaK2uUg&t=7157s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-02-27-ONDS-long-plan",
+    "ticker": "ONDS",
+    "market": "US",
+    "direction": "long",
+    "status": "planned",
+    "trader": "Martin Luk",
+    "entryDate": null,
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": 10.4,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Hourly breakout after an open near 10.40",
+    "thesis": "From his overnight scan he leaned long: if it opened near 10.40 and broke the previous hourly candle high, the hourly chart looked good. The market gapped down instead and the long ideas lost their appeal.",
+    "outcome": "not-taken",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "e0nRvaK2uUg",
+        "timestampSeconds": 377,
+        "videoTitle": "IWM weakness | 27 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-27",
+        "url": "https://www.youtube.com/watch?v=e0nRvaK2uUg&t=377s"
+      },
+      {
+        "videoId": "e0nRvaK2uUg",
+        "timestampSeconds": 448,
+        "videoTitle": "IWM weakness | 27 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-27",
+        "url": "https://www.youtube.com/watch?v=e0nRvaK2uUg&t=448s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "Captions say 'likeds'; ONDS inferred from '1040ish' and the 26 Feb range (9.95-10.78).",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-02-27-QBTS-short",
+    "ticker": "QBTS",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-02-27",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-02-27",
+        "price": null,
+        "sizeFraction": null,
+        "reason": "Covered some in case the market reversed up"
+      },
+      {
+        "date": "2026-02-27",
+        "price": null,
+        "sizeFraction": null,
+        "reason": "Covered more on a dip"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Gap up into the anchored VWAP and declining EMAs",
+    "thesis": "Shorting gap ups into declining EMAs or the anchored VWAP had been working, so he tried it after a 20% bounce off the bottom. He covered part when SNDK refused to go down, more on a dip, and later noted good downside follow-through.",
+    "outcome": "open",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "e0nRvaK2uUg",
+        "timestampSeconds": 873,
+        "videoTitle": "IWM weakness | 27 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-27",
+        "url": "https://www.youtube.com/watch?v=e0nRvaK2uUg&t=873s"
+      },
+      {
+        "videoId": "e0nRvaK2uUg",
+        "timestampSeconds": 893,
+        "videoTitle": "IWM weakness | 27 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-27",
+        "url": "https://www.youtube.com/watch?v=e0nRvaK2uUg&t=893s"
+      },
+      {
+        "videoId": "e0nRvaK2uUg",
+        "timestampSeconds": 2944,
+        "videoTitle": "IWM weakness | 27 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-27",
+        "url": "https://www.youtube.com/watch?v=e0nRvaK2uUg&t=2944s"
+      },
+      {
+        "videoId": "e0nRvaK2uUg",
+        "timestampSeconds": 4185,
+        "videoTitle": "IWM weakness | 27 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-27",
+        "url": "https://www.youtube.com/watch?v=e0nRvaK2uUg&t=4185s"
+      },
+      {
+        "videoId": "e0nRvaK2uUg",
+        "timestampSeconds": 6914,
+        "videoTitle": "IWM weakness | 27 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-27",
+        "url": "https://www.youtube.com/watch?v=e0nRvaK2uUg&t=6914s"
+      },
+      {
+        "videoId": "XKO5J22-_O8",
+        "timestampSeconds": 1728,
+        "videoTitle": "No idea | 3 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-03",
+        "url": "https://www.youtube.com/watch?v=XKO5J22-_O8&t=1728s"
+      },
+      {
+        "videoId": "XKO5J22-_O8",
+        "timestampSeconds": 2324,
+        "videoTitle": "No idea | 3 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-03",
+        "url": "https://www.youtube.com/watch?v=XKO5J22-_O8&t=2324s"
+      },
+      {
+        "videoId": "WwGjyp-XC4I",
+        "timestampSeconds": 1768,
+        "videoTitle": "Should have skipped the first 15mins | 5 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-05",
+        "url": "https://www.youtube.com/watch?v=WwGjyp-XC4I&t=1768s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "The early 'give it a try' line doesn't name the stock; QBTS is the short he later covers. Cover sizes not given. 3 Mar: setup is a bounce into the declining weekly 9 EMA with the daily EMAs trending down. Not covering more yet. 5 Mar: stop lowered to the high of the gap-down day.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-02-27-SMCI-short-plan",
+    "ticker": "SMCI",
+    "market": "US",
+    "direction": "short",
+    "status": "planned",
+    "trader": "Martin Luk",
+    "entryDate": null,
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": 32,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Bounce into the 9 EMA",
+    "thesis": "Listed as a possible short on a bounce into the 9 EMA around 32. Later in the session SMCI held up surprisingly well against the other semis.",
+    "outcome": "not-taken",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "e0nRvaK2uUg",
+        "timestampSeconds": 1097,
+        "videoTitle": "IWM weakness | 27 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-27",
+        "url": "https://www.youtube.com/watch?v=e0nRvaK2uUg&t=1097s"
+      },
+      {
+        "videoId": "e0nRvaK2uUg",
+        "timestampSeconds": 1126,
+        "videoTitle": "IWM weakness | 27 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-27",
+        "url": "https://www.youtube.com/watch?v=e0nRvaK2uUg&t=1126s"
+      },
+      {
+        "videoId": "e0nRvaK2uUg",
+        "timestampSeconds": 4263,
+        "videoTitle": "IWM weakness | 27 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-27",
+        "url": "https://www.youtube.com/watch?v=e0nRvaK2uUg&t=4263s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "'SMC' in the captions.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-02-27-STX-short",
+    "ticker": "STX",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-02-27",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-02-27",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": 0.3,
+    "setup": "Bounce into the 5 or 15-minute 9 EMA after a gap down",
+    "thesis": "With indices gapping below the prior day's low, he planned to short the weaker semis (MU, STX, WDC) on a bounce into the short-term 9 EMA. Seagate stopped him out as the market bounced.",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "e0nRvaK2uUg",
+        "timestampSeconds": 1000,
+        "videoTitle": "IWM weakness | 27 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-27",
+        "url": "https://www.youtube.com/watch?v=e0nRvaK2uUg&t=1000s"
+      },
+      {
+        "videoId": "e0nRvaK2uUg",
+        "timestampSeconds": 1020,
+        "videoTitle": "IWM weakness | 27 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-27",
+        "url": "https://www.youtube.com/watch?v=e0nRvaK2uUg&t=1020s"
+      },
+      {
+        "videoId": "e0nRvaK2uUg",
+        "timestampSeconds": 4418,
+        "videoTitle": "IWM weakness | 27 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-27",
+        "url": "https://www.youtube.com/watch?v=e0nRvaK2uUg&t=4418s"
+      },
+      {
+        "videoId": "e0nRvaK2uUg",
+        "timestampSeconds": 4673,
+        "videoTitle": "IWM weakness | 27 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-27",
+        "url": "https://www.youtube.com/watch?v=e0nRvaK2uUg&t=4673s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "Risk per trade that day was about 0.3% or less, per his comment at 1:05:13.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-02-27-short-W",
+    "ticker": null,
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-02-27",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": 0.3,
+    "setup": "5-minute candle breakdown",
+    "thesis": "Tried a short on a 5-minute candle with a very tight stop, risking under 0.3%, so a market bounce that stopped out most of his positions wouldn't hurt much.",
+    "outcome": "unknown",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "e0nRvaK2uUg",
+        "timestampSeconds": 3799,
+        "videoTitle": "IWM weakness | 27 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-27",
+        "url": "https://www.youtube.com/watch?v=e0nRvaK2uUg&t=3799s"
+      },
+      {
+        "videoId": "e0nRvaK2uUg",
+        "timestampSeconds": 3913,
+        "videoTitle": "IWM weakness | 27 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-27",
+        "url": "https://www.youtube.com/watch?v=e0nRvaK2uUg&t=3913s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "Captions say 'try W'. Shortly after he says he still wanted to short Western Digital, so this probably isn't WDC.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-DUOL-short-example",
+    "ticker": "DUOL",
+    "market": "US",
+    "direction": "short",
+    "status": "reviewed",
+    "trader": "example",
+    "entryDate": null,
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Consolidation under clustered declining EMAs",
+    "thesis": "Duolingo fell about 83% in eight months and he watched without trading it. The best short was when it consolidated under all the EMAs with them close together; the other bounces into the EMAs weren't clean.",
+    "outcome": "not-taken",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "e0nRvaK2uUg",
+        "timestampSeconds": 5781,
+        "videoTitle": "IWM weakness | 27 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-27",
+        "url": "https://www.youtube.com/watch?v=e0nRvaK2uUg&t=5781s"
+      },
+      {
+        "videoId": "e0nRvaK2uUg",
+        "timestampSeconds": 5801,
+        "videoTitle": "IWM weakness | 27 Feb 2026",
+        "videoType": "stream",
+        "date": "2026-02-27",
+        "url": "https://www.youtube.com/watch?v=e0nRvaK2uUg&t=5801s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "'dual lingo' in the captions. Date of the setup not given.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-02-MSTR-short",
+    "ticker": "MSTR",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": null,
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-03-02",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out at the open"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": null,
+    "thesis": "A crypto-related short that stopped out right after the open on 2 Mar, when crypto pushed higher.",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "f2cY0ph_0FE",
+        "timestampSeconds": 845,
+        "videoTitle": "Memory shorts | 2 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-02",
+        "url": "https://www.youtube.com/watch?v=f2cY0ph_0FE&t=845s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "The entry isn't described in the captioned streams; it shows up only when stopped. On 27 Feb he had compared CRCL against MSTR and COIN.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-03-02-NVDA-short",
+    "ticker": "NVDA",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-03-02",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-03-02",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": 0.3,
+    "setup": "Bounce into the declining weekly 9 and 21 EMA after a bearish engulfing week",
+    "thesis": "Last week's candle was a big bearish engulfing that closed below the weekly 9 and 21. He'd planned to short a gap up toward about 182 the next day, but took a try on 2 Mar and said he'd try again the next day if stopped. He was stopped out later in the session.",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "f2cY0ph_0FE",
+        "timestampSeconds": 2467,
+        "videoTitle": "Memory shorts | 2 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-02",
+        "url": "https://www.youtube.com/watch?v=f2cY0ph_0FE&t=2467s"
+      },
+      {
+        "videoId": "f2cY0ph_0FE",
+        "timestampSeconds": 2508,
+        "videoTitle": "Memory shorts | 2 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-02",
+        "url": "https://www.youtube.com/watch?v=f2cY0ph_0FE&t=2508s"
+      },
+      {
+        "videoId": "f2cY0ph_0FE",
+        "timestampSeconds": 3301,
+        "videoTitle": "Memory shorts | 2 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-02",
+        "url": "https://www.youtube.com/watch?v=f2cY0ph_0FE&t=3301s"
+      },
+      {
+        "videoId": "f2cY0ph_0FE",
+        "timestampSeconds": 4559,
+        "videoTitle": "Memory shorts | 2 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-02",
+        "url": "https://www.youtube.com/watch?v=f2cY0ph_0FE&t=4559s"
+      },
+      {
+        "videoId": "f2cY0ph_0FE",
+        "timestampSeconds": 5093,
+        "videoTitle": "Memory shorts | 2 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-02",
+        "url": "https://www.youtube.com/watch?v=f2cY0ph_0FE&t=5093s"
+      },
+      {
+        "videoId": "XKO5J22-_O8",
+        "timestampSeconds": 3142,
+        "videoTitle": "No idea | 3 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-03",
+        "url": "https://www.youtube.com/watch?v=XKO5J22-_O8&t=3142s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "He says he's risking about 0.3% per trade, with a 3% daily mental stop on new trades. He estimated total short exposure at about 300% that day. On 3 Mar he calls this trade overtrading: a bounce into the declining daily 9 EMA alone doesn't have a high win rate. One try is fine, but not two or three.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-03-02-SNDK-short",
+    "ticker": "SNDK",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-03-02",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": 630,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Retest of the anchored VWAP from the all-time high after a gap below the prior day low",
+    "thesis": "SNDK opened below the prior day low, under the anchored VWAP from the all-time high and the 9 EMA. He expected a bounce to 625-635 to act as resistance and added on the anchored VWAP retest. Later it tried to push higher and failed, which he sees as a first step down, but he wants another retest of the daily 9 EMA to confirm.",
+    "outcome": "open",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "f2cY0ph_0FE",
+        "timestampSeconds": 356,
+        "videoTitle": "Memory shorts | 2 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-02",
+        "url": "https://www.youtube.com/watch?v=f2cY0ph_0FE&t=356s"
+      },
+      {
+        "videoId": "f2cY0ph_0FE",
+        "timestampSeconds": 382,
+        "videoTitle": "Memory shorts | 2 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-02",
+        "url": "https://www.youtube.com/watch?v=f2cY0ph_0FE&t=382s"
+      },
+      {
+        "videoId": "f2cY0ph_0FE",
+        "timestampSeconds": 1784,
+        "videoTitle": "Memory shorts | 2 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-02",
+        "url": "https://www.youtube.com/watch?v=f2cY0ph_0FE&t=1784s"
+      },
+      {
+        "videoId": "f2cY0ph_0FE",
+        "timestampSeconds": 2084,
+        "videoTitle": "Memory shorts | 2 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-02",
+        "url": "https://www.youtube.com/watch?v=f2cY0ph_0FE&t=2084s"
+      },
+      {
+        "videoId": "f2cY0ph_0FE",
+        "timestampSeconds": 2723,
+        "videoTitle": "Memory shorts | 2 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-02",
+        "url": "https://www.youtube.com/watch?v=f2cY0ph_0FE&t=2723s"
+      },
+      {
+        "videoId": "f2cY0ph_0FE",
+        "timestampSeconds": 4078,
+        "videoTitle": "Memory shorts | 2 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-02",
+        "url": "https://www.youtube.com/watch?v=f2cY0ph_0FE&t=4078s"
+      },
+      {
+        "videoId": "XKO5J22-_O8",
+        "timestampSeconds": 2438,
+        "videoTitle": "No idea | 3 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-03",
+        "url": "https://www.youtube.com/watch?v=XKO5J22-_O8&t=2438s"
+      },
+      {
+        "videoId": "XKO5J22-_O8",
+        "timestampSeconds": 2636,
+        "videoTitle": "No idea | 3 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-03",
+        "url": "https://www.youtube.com/watch?v=XKO5J22-_O8&t=2636s"
+      },
+      {
+        "videoId": "XKO5J22-_O8",
+        "timestampSeconds": 4204,
+        "videoTitle": "No idea | 3 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-03",
+        "url": "https://www.youtube.com/watch?v=XKO5J22-_O8&t=4204s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "Pre-split prices; trigger is the midpoint of 625-635. He says 'added', so he may already have been short. On 3 Mar he says the 2 Mar SNDK shorts were a 5-minute breakdown plus a 1-minute breakdown on the anchored VWAP rejection. First profit-taking level is the weekly 9 EMA, around 530 pre-split.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-03-02-STX-short",
+    "ticker": "STX",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-03-02",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Memory short on the weaker name",
+    "thesis": "After noting Seagate was weaker than Western Digital, he shorted STX and held it alongside SNDK and WDC.",
+    "outcome": "open",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "f2cY0ph_0FE",
+        "timestampSeconds": 2037,
+        "videoTitle": "Memory shorts | 2 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-02",
+        "url": "https://www.youtube.com/watch?v=f2cY0ph_0FE&t=2037s"
+      },
+      {
+        "videoId": "f2cY0ph_0FE",
+        "timestampSeconds": 3601,
+        "videoTitle": "Memory shorts | 2 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-02",
+        "url": "https://www.youtube.com/watch?v=f2cY0ph_0FE&t=3601s"
+      },
+      {
+        "videoId": "XKO5J22-_O8",
+        "timestampSeconds": 1728,
+        "videoTitle": "No idea | 3 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-03",
+        "url": "https://www.youtube.com/watch?v=XKO5J22-_O8&t=1728s"
+      },
+      {
+        "videoId": "XKO5J22-_O8",
+        "timestampSeconds": 2483,
+        "videoTitle": "No idea | 3 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-03",
+        "url": "https://www.youtube.com/watch?v=XKO5J22-_O8&t=2483s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "On 3 Mar: entered on a pullback into the declining 9 EMA, and he isn't covering any yet.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-03-WDC-short",
+    "ticker": "WDC",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": null,
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-03-03",
+        "price": null,
+        "sizeFraction": 0.25,
+        "reason": "Covered about 25% into the gap down"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Memory short",
+    "thesis": "Held as one of three memory shorts with SNDK and STX on 2 Mar. He says Seagate was the weaker one and he should have shorted it instead of Western Digital, calling it his mistake.",
+    "outcome": "open",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "f2cY0ph_0FE",
+        "timestampSeconds": 1405,
+        "videoTitle": "Memory shorts | 2 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-02",
+        "url": "https://www.youtube.com/watch?v=f2cY0ph_0FE&t=1405s"
+      },
+      {
+        "videoId": "f2cY0ph_0FE",
+        "timestampSeconds": 1451,
+        "videoTitle": "Memory shorts | 2 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-02",
+        "url": "https://www.youtube.com/watch?v=f2cY0ph_0FE&t=1451s"
+      },
+      {
+        "videoId": "f2cY0ph_0FE",
+        "timestampSeconds": 3601,
+        "videoTitle": "Memory shorts | 2 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-02",
+        "url": "https://www.youtube.com/watch?v=f2cY0ph_0FE&t=3601s"
+      },
+      {
+        "videoId": "XKO5J22-_O8",
+        "timestampSeconds": 1188,
+        "videoTitle": "No idea | 3 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-03",
+        "url": "https://www.youtube.com/watch?v=XKO5J22-_O8&t=1188s"
+      },
+      {
+        "videoId": "XKO5J22-_O8",
+        "timestampSeconds": 1210,
+        "videoTitle": "No idea | 3 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-03",
+        "url": "https://www.youtube.com/watch?v=XKO5J22-_O8&t=1210s"
+      },
+      {
+        "videoId": "XKO5J22-_O8",
+        "timestampSeconds": 1708,
+        "videoTitle": "No idea | 3 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-03",
+        "url": "https://www.youtube.com/watch?v=XKO5J22-_O8&t=1708s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "Entry date not given. It may be the 27 Feb 5-minute short captioned as 'try W' (2026-02-27-short-W).",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-03-03-BATL-short-plan",
+    "ticker": "BATL",
+    "market": "US",
+    "direction": "short",
+    "status": "planned",
+    "trader": "Martin Luk",
+    "entryDate": "2026-03-03",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": null,
+    "thesis": "Wanted to short BATL but his broker had no shares to borrow.",
+    "outcome": "not-taken",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "XKO5J22-_O8",
+        "timestampSeconds": 691,
+        "videoTitle": "No idea | 3 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-03",
+        "url": "https://www.youtube.com/watch?v=XKO5J22-_O8&t=691s"
+      },
+      {
+        "videoId": "XKO5J22-_O8",
+        "timestampSeconds": 2955,
+        "videoTitle": "No idea | 3 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-03",
+        "url": "https://www.youtube.com/watch?v=XKO5J22-_O8&t=2955s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "Ticker as captioned.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-03-03-CRCL-short",
+    "ticker": "CRCL",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-03-03",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-03-03",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Opening range breakdown",
+    "thesis": "Shorted Circle on the opening range breakdown, though he didn't like it. The plan was a rally into the gap that fades, so the weekly candle closes below the weekly 21 EMA. It bounced and stopped him out.",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "XKO5J22-_O8",
+        "timestampSeconds": 758,
+        "videoTitle": "No idea | 3 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-03",
+        "url": "https://www.youtube.com/watch?v=XKO5J22-_O8&t=758s"
+      },
+      {
+        "videoId": "XKO5J22-_O8",
+        "timestampSeconds": 1139,
+        "videoTitle": "No idea | 3 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-03",
+        "url": "https://www.youtube.com/watch?v=XKO5J22-_O8&t=1139s"
+      },
+      {
+        "videoId": "XKO5J22-_O8",
+        "timestampSeconds": 1168,
+        "videoTitle": "No idea | 3 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-03",
+        "url": "https://www.youtube.com/watch?v=XKO5J22-_O8&t=1168s"
+      },
+      {
+        "videoId": "XKO5J22-_O8",
+        "timestampSeconds": 1366,
+        "videoTitle": "No idea | 3 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-03",
+        "url": "https://www.youtube.com/watch?v=XKO5J22-_O8&t=1366s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "'I stop again' at 22:46 follows straight after the ARM comment, so it's possible this line refers to ARM instead. He tried Circle again later the same session.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-03-03-CRCL-short-2",
+    "ticker": "CRCL",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-03-03",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-03-03",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Re-entry after the first bounce into the 21 EMA",
+    "thesis": "Still liked Circle on the first bounce into the 21 EMA and tried again. It bounced into the prior day's gap and stopped him out; afterwards it reversed lower and he said he had simply been too early and should have waited for the gap fill.",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "XKO5J22-_O8",
+        "timestampSeconds": 1489,
+        "videoTitle": "No idea | 3 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-03",
+        "url": "https://www.youtube.com/watch?v=XKO5J22-_O8&t=1489s"
+      },
+      {
+        "videoId": "XKO5J22-_O8",
+        "timestampSeconds": 2123,
+        "videoTitle": "No idea | 3 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-03",
+        "url": "https://www.youtube.com/watch?v=XKO5J22-_O8&t=2123s"
+      },
+      {
+        "videoId": "XKO5J22-_O8",
+        "timestampSeconds": 2244,
+        "videoTitle": "No idea | 3 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-03",
+        "url": "https://www.youtube.com/watch?v=XKO5J22-_O8&t=2244s"
+      },
+      {
+        "videoId": "XKO5J22-_O8",
+        "timestampSeconds": 2275,
+        "videoTitle": "No idea | 3 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-03",
+        "url": "https://www.youtube.com/watch?v=XKO5J22-_O8&t=2275s"
+      },
+      {
+        "videoId": "XKO5J22-_O8",
+        "timestampSeconds": 3022,
+        "videoTitle": "No idea | 3 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-03",
+        "url": "https://www.youtube.com/watch?v=XKO5J22-_O8&t=3022s"
+      },
+      {
+        "videoId": "XKO5J22-_O8",
+        "timestampSeconds": 3636,
+        "videoTitle": "No idea | 3 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-03",
+        "url": "https://www.youtube.com/watch?v=XKO5J22-_O8&t=3636s"
+      },
+      {
+        "videoId": "XKO5J22-_O8",
+        "timestampSeconds": 3798,
+        "videoTitle": "No idea | 3 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-03",
+        "url": "https://www.youtube.com/watch?v=XKO5J22-_O8&t=3798s"
+      },
+      {
+        "videoId": "XKO5J22-_O8",
+        "timestampSeconds": 3900,
+        "videoTitle": "No idea | 3 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-03",
+        "url": "https://www.youtube.com/watch?v=XKO5J22-_O8&t=3900s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-03-ARM-short-2",
+    "ticker": "ARM",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": null,
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-03-04",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Exited partly because SMCI was very strong"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Weekly reversal at the 50 EMA, hourly bounce into the declining 9 EMA",
+    "thesis": "Re-entered ARM after the 27 Feb stop. The weekly candle is breaking down after several tests of the weekly 50 EMA, and the entry was an hourly bounce into the declining 9 EMA. He hopes to hold it to about 110.",
+    "outcome": "open",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "XKO5J22-_O8",
+        "timestampSeconds": 1269,
+        "videoTitle": "No idea | 3 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-03",
+        "url": "https://www.youtube.com/watch?v=XKO5J22-_O8&t=1269s"
+      },
+      {
+        "videoId": "XKO5J22-_O8",
+        "timestampSeconds": 2438,
+        "videoTitle": "No idea | 3 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-03",
+        "url": "https://www.youtube.com/watch?v=XKO5J22-_O8&t=2438s"
+      },
+      {
+        "videoId": "WwGjyp-XC4I",
+        "timestampSeconds": 1244,
+        "videoTitle": "Should have skipped the first 15mins | 5 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-05",
+        "url": "https://www.youtube.com/watch?v=WwGjyp-XC4I&t=1244s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "Entry date not given; it's between 27 Feb and 3 Mar. On 2 Mar he mentioned ARM among positions that might gap up only about 3%. Exited on 4 Mar; SMCI's strength that day was one of the reasons. Result not stated.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-03-IONQ-short",
+    "ticker": "IONQ",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": null,
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-03-04",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Covered to cut short exposure and lock in profit on the strong bounce"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": null,
+    "thesis": "Held into 3 Mar. He wanted to cover some into the gap area in the high 34s but wasn't sure it would get there, and planned to cover more late in the day unless it bounced.",
+    "outcome": "win",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "XKO5J22-_O8",
+        "timestampSeconds": 1728,
+        "videoTitle": "No idea | 3 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-03",
+        "url": "https://www.youtube.com/watch?v=XKO5J22-_O8&t=1728s"
+      },
+      {
+        "videoId": "XKO5J22-_O8",
+        "timestampSeconds": 4298,
+        "videoTitle": "No idea | 3 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-03",
+        "url": "https://www.youtube.com/watch?v=XKO5J22-_O8&t=4298s"
+      },
+      {
+        "videoId": "XKO5J22-_O8",
+        "timestampSeconds": 4565,
+        "videoTitle": "No idea | 3 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-03",
+        "url": "https://www.youtube.com/watch?v=XKO5J22-_O8&t=4565s"
+      },
+      {
+        "videoId": "XKO5J22-_O8",
+        "timestampSeconds": 4712,
+        "videoTitle": "No idea | 3 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-03",
+        "url": "https://www.youtube.com/watch?v=XKO5J22-_O8&t=4712s"
+      },
+      {
+        "videoId": "WwGjyp-XC4I",
+        "timestampSeconds": 618,
+        "videoTitle": "Should have skipped the first 15mins | 5 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-05",
+        "url": "https://www.youtube.com/watch?v=WwGjyp-XC4I&t=618s"
+      },
+      {
+        "videoId": "WwGjyp-XC4I",
+        "timestampSeconds": 639,
+        "videoTitle": "Should have skipped the first 15mins | 5 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-05",
+        "url": "https://www.youtube.com/watch?v=WwGjyp-XC4I&t=639s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "Captions say 'OQ', 'INQ' and 'IQ'. IONQ fits the 34-44 price talk (3 Mar range 35.29-38.12). Entry not described. On 5 Mar he says he took off the IONQ short ('went queue' in the captions) on 4 Mar to reduce exposure and lock in some profit, keeping most of his other shorts.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-03-04-GLD-short",
+    "ticker": "GLD",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-03-04",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-03-04",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out before the US premarket"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "First pullback into the declining 9 EMA",
+    "thesis": "Still looking to short gold and silver, but only after they lose the 9 EMA and give a first pullback into a declining 9 EMA.",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "f2cY0ph_0FE",
+        "timestampSeconds": 5196,
+        "videoTitle": "Memory shorts | 2 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-02",
+        "url": "https://www.youtube.com/watch?v=f2cY0ph_0FE&t=5196s"
+      },
+      {
+        "videoId": "XKO5J22-_O8",
+        "timestampSeconds": 516,
+        "videoTitle": "No idea | 3 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-03",
+        "url": "https://www.youtube.com/watch?v=XKO5J22-_O8&t=516s"
+      },
+      {
+        "videoId": "XKO5J22-_O8",
+        "timestampSeconds": 539,
+        "videoTitle": "No idea | 3 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-03",
+        "url": "https://www.youtube.com/watch?v=XKO5J22-_O8&t=539s"
+      },
+      {
+        "videoId": "XKO5J22-_O8",
+        "timestampSeconds": 1546,
+        "videoTitle": "No idea | 3 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-03",
+        "url": "https://www.youtube.com/watch?v=XKO5J22-_O8&t=1546s"
+      },
+      {
+        "videoId": "OaX6WjZhFaw",
+        "timestampSeconds": 372,
+        "videoTitle": "GLD SLV pullback short | 4 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-04",
+        "url": "https://www.youtube.com/watch?v=OaX6WjZhFaw&t=372s"
+      },
+      {
+        "videoId": "OaX6WjZhFaw",
+        "timestampSeconds": 392,
+        "videoTitle": "GLD SLV pullback short | 4 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-04",
+        "url": "https://www.youtube.com/watch?v=OaX6WjZhFaw&t=392s"
+      },
+      {
+        "videoId": "OaX6WjZhFaw",
+        "timestampSeconds": 415,
+        "videoTitle": "GLD SLV pullback short | 4 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-04",
+        "url": "https://www.youtube.com/watch?v=OaX6WjZhFaw&t=415s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "Instrument not named; GLD used for gold. The same plan applies to silver. 3 Mar: metals are breaking down as expected. He plans to size big on the pullback short, having waited a month since the first breakdown in late January, and worries he missed the entry. Taken on 4 Mar: the first attempt was an overnight order entered before the US premarket, and it stopped out shortly after. He re-entered gold and silver the same morning (see the next rows). It isn't clear whether silver was also part of this first attempt.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-03-04-GLD-short-2",
+    "ticker": "GLD",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-03-04",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Bounce into the 50 EMA, then a 15-minute breakdown",
+    "thesis": "Re-entered gold on the bounce into the 50 EMA, triggering on the 15-minute breakdown. He's very confident in the trade and the entry and says he'd be fine taking the loss if stopped, though the bouncing market worries him.",
+    "outcome": "open",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "OaX6WjZhFaw",
+        "timestampSeconds": 444,
+        "videoTitle": "GLD SLV pullback short | 4 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-04",
+        "url": "https://www.youtube.com/watch?v=OaX6WjZhFaw&t=444s"
+      },
+      {
+        "videoId": "OaX6WjZhFaw",
+        "timestampSeconds": 517,
+        "videoTitle": "GLD SLV pullback short | 4 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-04",
+        "url": "https://www.youtube.com/watch?v=OaX6WjZhFaw&t=517s"
+      },
+      {
+        "videoId": "OaX6WjZhFaw",
+        "timestampSeconds": 537,
+        "videoTitle": "GLD SLV pullback short | 4 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-04",
+        "url": "https://www.youtube.com/watch?v=OaX6WjZhFaw&t=537s"
+      },
+      {
+        "videoId": "WwGjyp-XC4I",
+        "timestampSeconds": 1795,
+        "videoTitle": "Should have skipped the first 15mins | 5 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-05",
+        "url": "https://www.youtube.com/watch?v=WwGjyp-XC4I&t=1795s"
+      },
+      {
+        "videoId": "WwGjyp-XC4I",
+        "timestampSeconds": 1832,
+        "videoTitle": "Should have skipped the first 15mins | 5 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-05",
+        "url": "https://www.youtube.com/watch?v=WwGjyp-XC4I&t=1832s"
+      },
+      {
+        "videoId": "WwGjyp-XC4I",
+        "timestampSeconds": 4474,
+        "videoTitle": "Should have skipped the first 15mins | 5 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-05",
+        "url": "https://www.youtube.com/watch?v=WwGjyp-XC4I&t=4474s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "Instrument not named; GLD used for gold. Entered before the US open. 5 Mar: working, after nearly stopping him out in the overnight session. He's very confident and compares gold to the 1980 parabolic top, where bounces into the declining 9 EMA were the best short entries all the way down.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-03-04-SLV-short",
+    "ticker": "SLV",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-03-04",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Close below the 15-minute 9 EMA after gold broke down",
+    "thesis": "Shorted silver after gold broke down, on a 15-minute close below the 9 EMA. Same reasoning as the gold re-entry, which he rates as one of his better entries.",
+    "outcome": "open",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "OaX6WjZhFaw",
+        "timestampSeconds": 466,
+        "videoTitle": "GLD SLV pullback short | 4 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-04",
+        "url": "https://www.youtube.com/watch?v=OaX6WjZhFaw&t=466s"
+      },
+      {
+        "videoId": "OaX6WjZhFaw",
+        "timestampSeconds": 517,
+        "videoTitle": "GLD SLV pullback short | 4 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-04",
+        "url": "https://www.youtube.com/watch?v=OaX6WjZhFaw&t=517s"
+      },
+      {
+        "videoId": "WwGjyp-XC4I",
+        "timestampSeconds": 1795,
+        "videoTitle": "Should have skipped the first 15mins | 5 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-05",
+        "url": "https://www.youtube.com/watch?v=WwGjyp-XC4I&t=1795s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "Instrument not named; SLV used for silver. 5 Mar: moving his way.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-03-05-AVGO-short",
+    "ticker": "AVGO",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-03-05",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-03-05",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Gap up into the declining daily and weekly EMAs, entry on a bounce into the anchored VWAP",
+    "thesis": "Broadcom gapped up into declining EMAs on both the daily and weekly. It bounced back into the anchored VWAP, which gave him the entry, then stopped him out. He considered re-entering on a close below the 9 EMA or a bounce into the anchored VWAP from the day high, but ran out of buying power.",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "WwGjyp-XC4I",
+        "timestampSeconds": 366,
+        "videoTitle": "Should have skipped the first 15mins | 5 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-05",
+        "url": "https://www.youtube.com/watch?v=WwGjyp-XC4I&t=366s"
+      },
+      {
+        "videoId": "WwGjyp-XC4I",
+        "timestampSeconds": 1517,
+        "videoTitle": "Should have skipped the first 15mins | 5 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-05",
+        "url": "https://www.youtube.com/watch?v=WwGjyp-XC4I&t=1517s"
+      },
+      {
+        "videoId": "WwGjyp-XC4I",
+        "timestampSeconds": 1621,
+        "videoTitle": "Should have skipped the first 15mins | 5 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-05",
+        "url": "https://www.youtube.com/watch?v=WwGjyp-XC4I&t=1621s"
+      },
+      {
+        "videoId": "WwGjyp-XC4I",
+        "timestampSeconds": 2101,
+        "videoTitle": "Should have skipped the first 15mins | 5 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-05",
+        "url": "https://www.youtube.com/watch?v=WwGjyp-XC4I&t=2101s"
+      },
+      {
+        "videoId": "WwGjyp-XC4I",
+        "timestampSeconds": 2251,
+        "videoTitle": "Should have skipped the first 15mins | 5 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-05",
+        "url": "https://www.youtube.com/watch?v=WwGjyp-XC4I&t=2251s"
+      },
+      {
+        "videoId": "WwGjyp-XC4I",
+        "timestampSeconds": 2346,
+        "videoTitle": "Should have skipped the first 15mins | 5 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-05",
+        "url": "https://www.youtube.com/watch?v=WwGjyp-XC4I&t=2346s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-03-05-CRCL-short-plan",
+    "ticker": "CRCL",
+    "market": "US",
+    "direction": "short",
+    "status": "planned",
+    "trader": "Martin Luk",
+    "entryDate": "2026-03-05",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Rally into the anchored VWAP from July and the 150 EMA",
+    "thesis": "Circle reached the anchored VWAP from July 2025 and the 150 EMA. He saw a very good risk-reward short and expected a big reversal, but didn't have enough buying power left.",
+    "outcome": "not-taken",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "WwGjyp-XC4I",
+        "timestampSeconds": 3042,
+        "videoTitle": "Should have skipped the first 15mins | 5 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-05",
+        "url": "https://www.youtube.com/watch?v=WwGjyp-XC4I&t=3042s"
+      },
+      {
+        "videoId": "WwGjyp-XC4I",
+        "timestampSeconds": 3064,
+        "videoTitle": "Should have skipped the first 15mins | 5 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-05",
+        "url": "https://www.youtube.com/watch?v=WwGjyp-XC4I&t=3064s"
+      },
+      {
+        "videoId": "WwGjyp-XC4I",
+        "timestampSeconds": 3376,
+        "videoTitle": "Should have skipped the first 15mins | 5 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-05",
+        "url": "https://www.youtube.com/watch?v=WwGjyp-XC4I&t=3376s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-03-05-NVDA-short",
+    "ticker": "NVDA",
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-03-05",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Rejection at the 184 gap level and 50 EMA",
+    "thesis": "NVDA bounced exactly to the 184 level (prior gap and 50 EMA) the day before and gapped down. Right after the PL stop-out he shorted it, still below the hourly EMAs.",
+    "outcome": "unknown",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "WwGjyp-XC4I",
+        "timestampSeconds": 386,
+        "videoTitle": "Should have skipped the first 15mins | 5 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-05",
+        "url": "https://www.youtube.com/watch?v=WwGjyp-XC4I&t=386s"
+      },
+      {
+        "videoId": "WwGjyp-XC4I",
+        "timestampSeconds": 2833,
+        "videoTitle": "Should have skipped the first 15mins | 5 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-05",
+        "url": "https://www.youtube.com/watch?v=WwGjyp-XC4I&t=2833s"
+      },
+      {
+        "videoId": "WwGjyp-XC4I",
+        "timestampSeconds": 2974,
+        "videoTitle": "Should have skipped the first 15mins | 5 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-05",
+        "url": "https://www.youtube.com/watch?v=WwGjyp-XC4I&t=2974s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-03-05-PL-long",
+    "ticker": "PL",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-03-05",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-03-05",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out right after entry"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Double inside day breakout",
+    "thesis": "Planet Labs was one of only three long ideas from his scan, a double inside day and very strong. He bought it and was stopped out almost immediately. Later he said it was still a good risk-reward play: a stop of about 1% against a large upside if the market followed through.",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "WwGjyp-XC4I",
+        "timestampSeconds": 236,
+        "videoTitle": "Should have skipped the first 15mins | 5 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-05",
+        "url": "https://www.youtube.com/watch?v=WwGjyp-XC4I&t=236s"
+      },
+      {
+        "videoId": "WwGjyp-XC4I",
+        "timestampSeconds": 2690,
+        "videoTitle": "Should have skipped the first 15mins | 5 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-05",
+        "url": "https://www.youtube.com/watch?v=WwGjyp-XC4I&t=2690s"
+      },
+      {
+        "videoId": "WwGjyp-XC4I",
+        "timestampSeconds": 2901,
+        "videoTitle": "Should have skipped the first 15mins | 5 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-05",
+        "url": "https://www.youtube.com/watch?v=WwGjyp-XC4I&t=2901s"
+      },
+      {
+        "videoId": "WwGjyp-XC4I",
+        "timestampSeconds": 5317,
+        "videoTitle": "Should have skipped the first 15mins | 5 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-05",
+        "url": "https://www.youtube.com/watch?v=WwGjyp-XC4I&t=5317s"
+      },
+      {
+        "videoId": "WwGjyp-XC4I",
+        "timestampSeconds": 5339,
+        "videoTitle": "Should have skipped the first 15mins | 5 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-05",
+        "url": "https://www.youtube.com/watch?v=WwGjyp-XC4I&t=5339s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "His first long in a while; he had been tracking longs without taking them.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-03-05-UVXY-long-example",
+    "ticker": "UVXY",
+    "market": "US",
+    "direction": "long",
+    "status": "reviewed",
+    "trader": "example",
+    "entryDate": "2026-03-05",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Pullback into the rising hourly 9 EMA",
+    "thesis": "He was looking to buy UVXY on a bounce and missed it. In review, the pullback into the rising hourly 9 EMA was the play, and he calls that day a valid one for UVXY with good risk-reward.",
+    "outcome": "not-taken",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "WwGjyp-XC4I",
+        "timestampSeconds": 4167,
+        "videoTitle": "Should have skipped the first 15mins | 5 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-05",
+        "url": "https://www.youtube.com/watch?v=WwGjyp-XC4I&t=4167s"
+      },
+      {
+        "videoId": "WwGjyp-XC4I",
+        "timestampSeconds": 4416,
+        "videoTitle": "Should have skipped the first 15mins | 5 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-05",
+        "url": "https://www.youtube.com/watch?v=WwGjyp-XC4I&t=4416s"
+      },
+      {
+        "videoId": "WwGjyp-XC4I",
+        "timestampSeconds": 4436,
+        "videoTitle": "Should have skipped the first 15mins | 5 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-05",
+        "url": "https://www.youtube.com/watch?v=WwGjyp-XC4I&t=4436s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "'UXY' in the captions at first, then UVXY.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-03-05-short-retails",
+    "ticker": null,
+    "market": "US",
+    "direction": "short",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-03-05",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-03-05",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": null,
+    "thesis": "One of three trades stopped out in the first part of the session. He says he was too aggressive in the first 15 minutes.",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "WwGjyp-XC4I",
+        "timestampSeconds": 455,
+        "videoTitle": "Should have skipped the first 15mins | 5 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-05",
+        "url": "https://www.youtube.com/watch?v=WwGjyp-XC4I&t=455s"
+      },
+      {
+        "videoId": "WwGjyp-XC4I",
+        "timestampSeconds": 2559,
+        "videoTitle": "Should have skipped the first 15mins | 5 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-05",
+        "url": "https://www.youtube.com/watch?v=WwGjyp-XC4I&t=2559s"
+      },
+      {
+        "videoId": "WwGjyp-XC4I",
+        "timestampSeconds": 2901,
+        "videoTitle": "Should have skipped the first 15mins | 5 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-05",
+        "url": "https://www.youtube.com/watch?v=WwGjyp-XC4I&t=2901s"
+      },
+      {
+        "videoId": "WwGjyp-XC4I",
+        "timestampSeconds": 3315,
+        "videoTitle": "Should have skipped the first 15mins | 5 Mar 2026",
+        "videoType": "stream",
+        "date": "2026-03-05",
+        "url": "https://www.youtube.com/watch?v=WwGjyp-XC4I&t=3315s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "Captions say 'retails have got stopped out too'; neither the ticker nor the direction can be confirmed. He counts three losing trades by 48:21: this one, AVGO and PL. Direction assumed short: at the start of the session he said he was only looking at the short side.",
     "priceCheck": null
   },
   {
