@@ -7155,12 +7155,19 @@
     "entryPrice": null,
     "stopPrice": null,
     "triggerLevel": null,
-    "exits": [],
+    "exits": [
+      {
+        "date": "2026-04-27",
+        "price": 215,
+        "sizeFraction": 1,
+        "reason": "Sold at 215 as too slow, to move capital into faster names, on the day he sold nearly everything"
+      }
+    ],
     "positionSize": null,
     "riskPercent": null,
     "setup": "Reclaim of the 1-minute 9 EMA after reclaiming the anchored VWAP",
     "thesis": "After the stop-out, Dell found support near the EP day's low and recovered sharply, which he read as very bullish. He waited for the anchored VWAP reclaim, then bought the reclaim of the 1-minute 9 EMA after a pullback to the 1-minute 50 EMA. He'd have preferred 138-139. It's his only long, and he'll hold it to the stop even if that gives back the open profit.",
-    "outcome": "open",
+    "outcome": "unknown",
     "outcomeStated": false,
     "rMultiple": null,
     "pnlStated": null,
@@ -7348,11 +7355,76 @@
         "videoType": "stream",
         "date": "2026-04-22",
         "url": "https://www.youtube.com/watch?v=70HSadiCjPw&t=2654s"
+      },
+      {
+        "videoId": "p59drmcumy4",
+        "timestampSeconds": 193,
+        "videoTitle": "Dip buys not working | 28 Apr 2026",
+        "videoType": "stream",
+        "date": "2026-04-28",
+        "url": "https://www.youtube.com/watch?v=p59drmcumy4&t=193s"
+      },
+      {
+        "videoId": "NhlSoNsb5vg",
+        "timestampSeconds": 2963,
+        "videoTitle": "Free money market | 11 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-11",
+        "url": "https://www.youtube.com/watch?v=NhlSoNsb5vg&t=2963s"
+      },
+      {
+        "videoId": "NhlSoNsb5vg",
+        "timestampSeconds": 2984,
+        "videoTitle": "Free money market | 11 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-11",
+        "url": "https://www.youtube.com/watch?v=NhlSoNsb5vg&t=2984s"
+      },
+      {
+        "videoId": "NhlSoNsb5vg",
+        "timestampSeconds": 3008,
+        "videoTitle": "Free money market | 11 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-11",
+        "url": "https://www.youtube.com/watch?v=NhlSoNsb5vg&t=3008s"
+      },
+      {
+        "videoId": "NhlSoNsb5vg",
+        "timestampSeconds": 3046,
+        "videoTitle": "Free money market | 11 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-11",
+        "url": "https://www.youtube.com/watch?v=NhlSoNsb5vg&t=3046s"
+      },
+      {
+        "videoId": "NhlSoNsb5vg",
+        "timestampSeconds": 3066,
+        "videoTitle": "Free money market | 11 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-11",
+        "url": "https://www.youtube.com/watch?v=NhlSoNsb5vg&t=3066s"
+      },
+      {
+        "videoId": "NhlSoNsb5vg",
+        "timestampSeconds": 3091,
+        "videoTitle": "Free money market | 11 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-11",
+        "url": "https://www.youtube.com/watch?v=NhlSoNsb5vg&t=3091s"
       }
     ],
     "confidence": "partial",
-    "notes": "Earnings were the Tuesday before (3 Mar). 'Dow' in some captions. On 1 Apr he still holds the full position from the 10 Mar entry and hasn't sold any, even after a few rough days, as practice at sitting through pullbacks and riding winners. Dell is breaking out of a two-year weekly base and he's now managing it on the weekly chart. 6 Apr: raised the stop the previous week to the low of a weekly bar just under the weekly 9 EMA, and will keep trailing it below each week's low as the weekly 9 rises. No profit taken yet. 9 Apr: hasn't sold any of his positions, practising holding winners with size coming out of a roughly 12% market correction. 22 Apr: held for about seven weeks without selling a share, one of the longest holds he's had, which he counts as one of his biggest improvements this year. Raised the stop a little.",
-    "priceCheck": null
+    "notes": "Earnings were the Tuesday before (3 Mar). 'Dow' in some captions. On 1 Apr he still holds the full position from the 10 Mar entry and hasn't sold any, even after a few rough days, as practice at sitting through pullbacks and riding winners. Dell is breaking out of a two-year weekly base and he's now managing it on the weekly chart. 6 Apr: raised the stop the previous week to the low of a weekly bar just under the weekly 9 EMA, and will keep trailing it below each week's low as the weekly 9 rises. No profit taken yet. 9 Apr: hasn't sold any of his positions, practising holding winners with size coming out of a roughly 12% market correction. 22 Apr: held for about seven weeks without selling a share, one of the longest holds he's had, which he counts as one of his biggest improvements this year. Raised the stop a little. 28 Apr: he says he sold all his positions and went to cash the day before. This row is closed on that statement; the result isn't given. 11 May: he calls selling DELL at 215 one of his biggest mistakes this year. It accelerated right after, and holding through pullbacks would have worked better. Selling nearly everything that day was fear of extension, though it freed up buying power.",
+    "priceCheck": [
+      {
+        "field": "exit1",
+        "date": "2026-04-27",
+        "price": 215,
+        "low": 212.76,
+        "high": 221.5,
+        "ok": true
+      }
+    ]
   },
   {
     "id": "2026-03-10-NBIS-long",
@@ -8035,12 +8107,19 @@
     "entryPrice": null,
     "stopPrice": null,
     "triggerLevel": null,
-    "exits": [],
+    "exits": [
+      {
+        "date": "2026-04-27",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Sold everything and went to cash"
+      }
+    ],
     "positionSize": null,
     "riskPercent": null,
     "setup": "Gap up on news, pullback into the daily 9 EMA and prior swing high, 5-minute breakout",
     "thesis": "Marvell had built higher lows since its early March earnings while the market made lower highs, making it the stronger name in the leading sector. On 31 Mar it gapped up on Nvidia news to near the prior red candle's high, above all EMAs. He waited for the intraday pullback to the daily 9 EMA and prior swing high and bought the 5-minute breakout. It came within 4 cents of his stop without breaking the low of day. The weekly looks like a VCP and he wants to hold it longer as a leader breaking out of a big base.",
-    "outcome": "open",
+    "outcome": "unknown",
     "outcomeStated": false,
     "rMultiple": null,
     "pnlStated": null,
@@ -8236,10 +8315,18 @@
         "videoType": "stream",
         "date": "2026-04-15",
         "url": "https://www.youtube.com/watch?v=6jYbU2k6gBc&t=6079s"
+      },
+      {
+        "videoId": "p59drmcumy4",
+        "timestampSeconds": 193,
+        "videoTitle": "Dip buys not working | 28 Apr 2026",
+        "videoType": "stream",
+        "date": "2026-04-28",
+        "url": "https://www.youtube.com/watch?v=p59drmcumy4&t=193s"
       }
     ],
     "confidence": "partial",
-    "notes": "'MFA' in the captions at first, later 'Marvell'. He lists it among his recent winners. 6 Apr: stop raised to break even. If it starts closing below the 9 EMA he'll exit without waiting for the stop. 14 Apr: about 15% above the 9 EMA. He planned to trim about 15% and hold the rest at least five weeks, trailing the 9 EMA, after selling SMCI far too early in 2024. In the end he didn't trim during the stream, saying he'd consider it if it reached the high 130s. 15 Apr: reached the high 130s and he decided not to sell, as he can handle a 10% pullback. His one-line summary is 'a pullback to the 9 EMA'. The reasons: he expected a market bottom around 30 Mar; MRVL had relative strength since earnings; the weekly showed a VCP-like structure with a long wick into the 21 EMA; and it trades over 1 billion dollars a day.",
+    "notes": "'MFA' in the captions at first, later 'Marvell'. He lists it among his recent winners. 6 Apr: stop raised to break even. If it starts closing below the 9 EMA he'll exit without waiting for the stop. 14 Apr: about 15% above the 9 EMA. He planned to trim about 15% and hold the rest at least five weeks, trailing the 9 EMA, after selling SMCI far too early in 2024. In the end he didn't trim during the stream, saying he'd consider it if it reached the high 130s. 15 Apr: reached the high 130s and he decided not to sell, as he can handle a 10% pullback. His one-line summary is 'a pullback to the 9 EMA'. The reasons: he expected a market bottom around 30 Mar; MRVL had relative strength since earnings; the weekly showed a VCP-like structure with a long wick into the 21 EMA; and it trades over 1 billion dollars a day. 28 Apr: he says he sold all his positions and went to cash the day before. This row is closed on that statement; the result isn't given.",
     "priceCheck": null
   },
   {
@@ -8455,12 +8542,19 @@
     "entryPrice": null,
     "stopPrice": null,
     "triggerLevel": null,
-    "exits": [],
+    "exits": [
+      {
+        "date": "2026-04-27",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Sold everything and went to cash"
+      }
+    ],
     "positionSize": null,
     "riskPercent": null,
     "setup": "Pullback to the anchored VWAP, 21 EMA and unfilled gap, 5-minute breakout",
     "thesis": "Corning has a nice multi-week flag above the weekly 9 EMA. With the market gapping above its 9 EMA he's long-biased but wants a pullback: ideally GLW pulls back to its 9 or 21 EMA along with the market. He passed on the tight-stop opening range breakout because his pre-market plan was to wait.",
-    "outcome": "open",
+    "outcome": "unknown",
     "outcomeStated": false,
     "rMultiple": null,
     "pnlStated": null,
@@ -8552,10 +8646,18 @@
         "videoType": "stream",
         "date": "2026-04-06",
         "url": "https://www.youtube.com/watch?v=SRbfFeUeWeY&t=6407s"
+      },
+      {
+        "videoId": "p59drmcumy4",
+        "timestampSeconds": 193,
+        "videoTitle": "Dip buys not working | 28 Apr 2026",
+        "videoType": "stream",
+        "date": "2026-04-28",
+        "url": "https://www.youtube.com/watch?v=p59drmcumy4&t=193s"
       }
     ],
     "confidence": "partial",
-    "notes": "Taken on Thursday 2 Apr after the market gapped about 1.75% below the 9 EMA. GLW opened right at the anchored VWAP from the swing high, the 21 EMA and the unfilled gap, found support, pulled back, and he bought the intraday 5-minute breakout. He'd planned it days before and skipped Wednesday's breakout to wait for this pullback.",
+    "notes": "Taken on Thursday 2 Apr after the market gapped about 1.75% below the 9 EMA. GLW opened right at the anchored VWAP from the swing high, the 21 EMA and the unfilled gap, found support, pulled back, and he bought the intraday 5-minute breakout. He'd planned it days before and skipped Wednesday's breakout to wait for this pullback. 28 Apr: he says he sold all his positions and went to cash the day before. This row is closed on that statement; the result isn't given.",
     "priceCheck": null
   },
   {
@@ -8642,12 +8744,19 @@
     "entryPrice": null,
     "stopPrice": null,
     "triggerLevel": null,
-    "exits": [],
+    "exits": [
+      {
+        "date": "2026-04-27",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Sold on a feeling of a short-term pullback in semis"
+      }
+    ],
     "positionSize": null,
     "riskPercent": null,
     "setup": "5-minute breakout off the 15-minute 9 EMA and prior swing high",
     "thesis": "Second attempt after a pullback he liked, entering on a 5-minute breakout off the 15-minute 9 EMA and prior swing high with a stop under 2%.",
-    "outcome": "open",
+    "outcome": "unknown",
     "outcomeStated": false,
     "rMultiple": null,
     "pnlStated": null,
@@ -8731,10 +8840,26 @@
         "videoType": "stream",
         "date": "2026-04-22",
         "url": "https://www.youtube.com/watch?v=70HSadiCjPw&t=2747s"
+      },
+      {
+        "videoId": "297D7gVsLY4",
+        "timestampSeconds": 1829,
+        "videoTitle": "Short term extension and oil strength | 27 Apr 2026",
+        "videoType": "stream",
+        "date": "2026-04-27",
+        "url": "https://www.youtube.com/watch?v=297D7gVsLY4&t=1829s"
+      },
+      {
+        "videoId": "297D7gVsLY4",
+        "timestampSeconds": 2034,
+        "videoTitle": "Short term extension and oil strength | 27 Apr 2026",
+        "videoType": "stream",
+        "date": "2026-04-27",
+        "url": "https://www.youtube.com/watch?v=297D7gVsLY4&t=2034s"
       }
     ],
     "confidence": "partial",
-    "notes": "Still held on 15 Apr. He'd consider a second bite on a pullback, but wants AAOI near 200 first, and admits he isn't used to adding: if an add stops out he tends to sell the original early too. 22 Apr: AAOI looked like it might crack below the 9 EMA. A year or two ago he'd have sold; this time he decided to hold.",
+    "notes": "Still held on 15 Apr. He'd consider a second bite on a pullback, but wants AAOI near 200 first, and admits he isn't used to adding: if an add stops out he tends to sell the original early too. 22 Apr: AAOI looked like it might crack below the 9 EMA. A year or two ago he'd have sold; this time he decided to hold. 27 Apr: sold along with Q, NBIS and ARM; he wonders if he panic sold and says selling winners early may be one of his biggest mistakes of 2026. The captions say 'a Y'.",
     "priceCheck": null
   },
   {
@@ -8748,12 +8873,19 @@
     "entryPrice": null,
     "stopPrice": null,
     "triggerLevel": null,
-    "exits": [],
+    "exits": [
+      {
+        "date": "2026-04-27",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Sold everything and went to cash"
+      }
+    ],
     "positionSize": "about 25-27% of account",
     "riskPercent": 0.3,
     "setup": "Crypto names after BTC and ETH reclaimed and held the 9 and 21 EMA",
     "thesis": "Second of the three crypto positions opened on 6 Apr; same thesis and sizing.",
-    "outcome": "open",
+    "outcome": "unknown",
     "outcomeStated": false,
     "rMultiple": null,
     "pnlStated": null,
@@ -8797,10 +8929,18 @@
         "videoType": "stream",
         "date": "2026-04-09",
         "url": "https://www.youtube.com/watch?v=4Kt7AtQ4Dto&t=4646s"
+      },
+      {
+        "videoId": "p59drmcumy4",
+        "timestampSeconds": 193,
+        "videoTitle": "Dip buys not working | 28 Apr 2026",
+        "videoType": "stream",
+        "date": "2026-04-28",
+        "url": "https://www.youtube.com/watch?v=p59drmcumy4&t=193s"
       }
     ],
     "confidence": "partial",
-    "notes": "The 6 Apr stream doesn't name it. Identified on 7 Apr as BMNR ('Bit Mine', 'PMR'). Late in the 7 Apr session he expected it to stop out. 9 Apr: still held; he'd sell if the Bitcoin 4-hour candle closed below the 9 EMA.",
+    "notes": "The 6 Apr stream doesn't name it. Identified on 7 Apr as BMNR ('Bit Mine', 'PMR'). Late in the 7 Apr session he expected it to stop out. 9 Apr: still held; he'd sell if the Bitcoin 4-hour candle closed below the 9 EMA. 28 Apr: he says he sold all his positions and went to cash the day before. This row is closed on that statement; the result isn't given.",
     "priceCheck": null
   },
   {
@@ -9164,12 +9304,19 @@
     "entryPrice": 113,
     "stopPrice": null,
     "triggerLevel": null,
-    "exits": [],
+    "exits": [
+      {
+        "date": "2026-04-27",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Sold everything and went to cash"
+      }
+    ],
     "positionSize": null,
     "riskPercent": 2,
     "setup": "Intraday flat breakout (15-minute candle breakout)",
     "thesis": "Had been on his radar since last Thursday's undercut and reclaim. He entered when oil printed a 15-minute reversal below its 9 EMA, using a tight intraday stop of about 1%.",
-    "outcome": "open",
+    "outcome": "unknown",
     "outcomeStated": false,
     "rMultiple": null,
     "pnlStated": null,
@@ -9189,10 +9336,18 @@
         "videoType": "stream",
         "date": "2026-04-08",
         "url": "https://www.youtube.com/watch?v=oxkdLQZoef0&t=2913s"
+      },
+      {
+        "videoId": "p59drmcumy4",
+        "timestampSeconds": 193,
+        "videoTitle": "Dip buys not working | 28 Apr 2026",
+        "videoType": "stream",
+        "date": "2026-04-28",
+        "url": "https://www.youtube.com/watch?v=p59drmcumy4&t=193s"
       }
     ],
     "confidence": "inferred",
-    "notes": "Captions say 'NBS', 'Nius' and 'napas'; read as NBIS (Nebius). Entry 'around 113 level', near 11:15. Risk given as 'maybe 2% of my account' with a 1% stop.",
+    "notes": "Captions say 'NBS', 'Nius' and 'napas'; read as NBIS (Nebius). Entry 'around 113 level', near 11:15. Risk given as 'maybe 2% of my account' with a 1% stop. 28 Apr: he says he sold all his positions and went to cash the day before. This row is closed on that statement; the result isn't given.",
     "priceCheck": [
       {
         "field": "entry",
@@ -9898,12 +10053,19 @@
     "entryPrice": null,
     "stopPrice": null,
     "triggerLevel": null,
-    "exits": [],
+    "exits": [
+      {
+        "date": "2026-04-27",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Sold everything and went to cash"
+      }
+    ],
     "positionSize": null,
     "riskPercent": null,
     "setup": "Pullback near the 9 EMA",
     "thesis": "A fast mover at about 13% ADR and very liquid, which he sees as a potential new leader. It nearly stopped him out on Monday (6 Apr).",
-    "outcome": "open",
+    "outcome": "unknown",
     "outcomeStated": false,
     "rMultiple": null,
     "pnlStated": null,
@@ -9915,10 +10077,18 @@
         "videoType": "stream",
         "date": "2026-04-08",
         "url": "https://www.youtube.com/watch?v=oxkdLQZoef0&t=5133s"
+      },
+      {
+        "videoId": "p59drmcumy4",
+        "timestampSeconds": 193,
+        "videoTitle": "Dip buys not working | 28 Apr 2026",
+        "videoType": "stream",
+        "date": "2026-04-28",
+        "url": "https://www.youtube.com/watch?v=p59drmcumy4&t=193s"
       }
     ],
     "confidence": "inferred",
-    "notes": "Captions say 'AOI'; read as AAOI (Applied Optoelectronics). Entry date not stated, but it was before 6 Apr.",
+    "notes": "Captions say 'AOI'; read as AAOI (Applied Optoelectronics). Entry date not stated, but it was before 6 Apr. 28 Apr: he says he sold all his positions and went to cash the day before. This row is closed on that statement; the result isn't given.",
     "priceCheck": null
   },
   {
@@ -10047,12 +10217,19 @@
     "entryPrice": null,
     "stopPrice": null,
     "triggerLevel": null,
-    "exits": [],
+    "exits": [
+      {
+        "date": "2026-04-27",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Sold: crypto rejected at the 150 EMA and stayed below the 4-hour 9 EMA, with altcoins weaker"
+      }
+    ],
     "positionSize": null,
     "riskPercent": 0.3,
     "setup": "5-minute breakout after a missed pullback",
     "thesis": "Missed the better entry, waited for a pullback that didn't reach the 9 EMA, then chased a 5-minute candle breakout after the stream on Thursday with a tight stop of about 1.3%, risking 0.3%. Crypto strength and the market recovering from its first-hour dip made him more aggressive. By 14 Apr it was up more than 20%.",
-    "outcome": "open",
+    "outcome": "unknown",
     "outcomeStated": false,
     "rMultiple": null,
     "pnlStated": null,
@@ -10096,10 +10273,34 @@
         "videoType": "stream",
         "date": "2026-04-15",
         "url": "https://www.youtube.com/watch?v=6jYbU2k6gBc&t=1133s"
+      },
+      {
+        "videoId": "297D7gVsLY4",
+        "timestampSeconds": 110,
+        "videoTitle": "Short term extension and oil strength | 27 Apr 2026",
+        "videoType": "stream",
+        "date": "2026-04-27",
+        "url": "https://www.youtube.com/watch?v=297D7gVsLY4&t=110s"
+      },
+      {
+        "videoId": "297D7gVsLY4",
+        "timestampSeconds": 151,
+        "videoTitle": "Short term extension and oil strength | 27 Apr 2026",
+        "videoType": "stream",
+        "date": "2026-04-27",
+        "url": "https://www.youtube.com/watch?v=297D7gVsLY4&t=151s"
+      },
+      {
+        "videoId": "297D7gVsLY4",
+        "timestampSeconds": 605,
+        "videoTitle": "Short term extension and oil strength | 27 Apr 2026",
+        "videoType": "stream",
+        "date": "2026-04-27",
+        "url": "https://www.youtube.com/watch?v=297D7gVsLY4&t=605s"
       }
     ],
     "confidence": "partial",
-    "notes": "15 Apr: crypto stocks pulling back; stop raised to below the gap.",
+    "notes": "15 Apr: crypto stocks pulling back; stop raised to below the gap. 27 Apr: sold; the captions read 'sold my Google share in Galaxy'. The result isn't stated.",
     "priceCheck": null
   },
   {
@@ -10113,12 +10314,19 @@
     "entryPrice": null,
     "stopPrice": null,
     "triggerLevel": null,
-    "exits": [],
+    "exits": [
+      {
+        "date": "2026-04-27",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Sold everything and went to cash"
+      }
+    ],
     "positionSize": null,
     "riskPercent": 0.3,
     "setup": "Re-entry as crypto held the 4-hour 9 EMA and hourly 50 EMA",
     "thesis": "Crypto was holding the 4-hour 9 EMA and hourly 50 EMA above the prior swing high, and MSTR looked strong after undercutting the weekly 9 EMA. He wanted a pullback to the 9 EMA that didn't come, and pushed the buy button anyway. He treats MSTR as leveraged Bitcoin.",
-    "outcome": "open",
+    "outcome": "unknown",
     "outcomeStated": false,
     "rMultiple": null,
     "pnlStated": null,
@@ -10234,10 +10442,42 @@
         "videoType": "stream",
         "date": "2026-04-15",
         "url": "https://www.youtube.com/watch?v=6jYbU2k6gBc&t=1186s"
+      },
+      {
+        "videoId": "297D7gVsLY4",
+        "timestampSeconds": 151,
+        "videoTitle": "Short term extension and oil strength | 27 Apr 2026",
+        "videoType": "stream",
+        "date": "2026-04-27",
+        "url": "https://www.youtube.com/watch?v=297D7gVsLY4&t=151s"
+      },
+      {
+        "videoId": "297D7gVsLY4",
+        "timestampSeconds": 663,
+        "videoTitle": "Short term extension and oil strength | 27 Apr 2026",
+        "videoType": "stream",
+        "date": "2026-04-27",
+        "url": "https://www.youtube.com/watch?v=297D7gVsLY4&t=663s"
+      },
+      {
+        "videoId": "297D7gVsLY4",
+        "timestampSeconds": 4790,
+        "videoTitle": "Short term extension and oil strength | 27 Apr 2026",
+        "videoType": "stream",
+        "date": "2026-04-27",
+        "url": "https://www.youtube.com/watch?v=297D7gVsLY4&t=4790s"
+      },
+      {
+        "videoId": "p59drmcumy4",
+        "timestampSeconds": 193,
+        "videoTitle": "Dip buys not working | 28 Apr 2026",
+        "videoType": "stream",
+        "date": "2026-04-28",
+        "url": "https://www.youtube.com/watch?v=p59drmcumy4&t=193s"
       }
     ],
     "confidence": "partial",
-    "notes": "The buy line at 1:47:01 doesn't name the stock; MSTR inferred from the surrounding talk. Confirmed as MSTR on 14 Apr. On 13 Apr it opened very close to his roughly 1.6% stop. Instead of being shaken out in the first minute, he waited 30 minutes with a mental stop below the gap around 123.9. That would have cost about 2.5x his original 0.3% risk, around 0.75%. It reclaimed the EMAs and held. 15 Apr: stop raised to below the gap.",
+    "notes": "The buy line at 1:47:01 doesn't name the stock; MSTR inferred from the surrounding talk. Confirmed as MSTR on 14 Apr. On 13 Apr it opened very close to his roughly 1.6% stop. Instead of being shaken out in the first minute, he waited 30 minutes with a mental stop below the gap around 123.9. That would have cost about 2.5x his original 0.3% risk, around 0.75%. It reclaimed the EMAs and held. 15 Apr: stop raised to below the gap. 27 Apr: thinking about reducing or exiting with crypto weak; set a hard stop below the candle or the 21 EMA instead. MSTR was back to green late in the session. 28 Apr: he says he sold all his positions and went to cash the day before. This row is closed on that statement; the result isn't given.",
     "priceCheck": null
   },
   {
@@ -10373,12 +10613,19 @@
     "entryPrice": null,
     "stopPrice": null,
     "triggerLevel": null,
-    "exits": [],
+    "exits": [
+      {
+        "date": "2026-04-27",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Sold on a feeling of a short-term pullback in semis"
+      }
+    ],
     "positionSize": null,
     "riskPercent": null,
     "setup": "1-minute opening range high breakout",
     "thesis": "Re-entered ARM on Monday on the 1-minute opening range high, in the second minute, something he hadn't done in a long time. It worked and he's happy with it. It was his only new entry after the gap up.",
-    "outcome": "open",
+    "outcome": "unknown",
     "outcomeStated": false,
     "rMultiple": null,
     "pnlStated": null,
@@ -10406,10 +10653,18 @@
         "videoType": "stream",
         "date": "2026-04-14",
         "url": "https://www.youtube.com/watch?v=auNHhMtknWw&t=2286s"
+      },
+      {
+        "videoId": "297D7gVsLY4",
+        "timestampSeconds": 1829,
+        "videoTitle": "Short term extension and oil strength | 27 Apr 2026",
+        "videoType": "stream",
+        "date": "2026-04-27",
+        "url": "https://www.youtube.com/watch?v=297D7gVsLY4&t=1829s"
       }
     ],
     "confidence": "partial",
-    "notes": "",
+    "notes": "27 Apr: sold.",
     "priceCheck": null
   },
   {
@@ -10479,13 +10734,19 @@
         "price": null,
         "sizeFraction": 0.15,
         "reason": "Trimmed 15% into strength on a high-volume first 15-minute candle"
+      },
+      {
+        "date": "2026-04-27",
+        "price": null,
+        "sizeFraction": 0.85,
+        "reason": "Sold the rest on a feeling of a short-term pullback in semis"
       }
     ],
     "positionSize": null,
     "riskPercent": null,
     "setup": null,
     "thesis": "An NBIS long held into the April rally. On 14 Apr he trimmed 15% into strength and plans to ride the rest.",
-    "outcome": "open",
+    "outcome": "unknown",
     "outcomeStated": false,
     "rMultiple": null,
     "pnlStated": null,
@@ -10513,10 +10774,18 @@
         "videoType": "stream",
         "date": "2026-04-14",
         "url": "https://www.youtube.com/watch?v=auNHhMtknWw&t=2111s"
+      },
+      {
+        "videoId": "297D7gVsLY4",
+        "timestampSeconds": 1829,
+        "videoTitle": "Short term extension and oil strength | 27 Apr 2026",
+        "videoType": "stream",
+        "date": "2026-04-27",
+        "url": "https://www.youtube.com/watch?v=297D7gVsLY4&t=1829s"
       }
     ],
     "confidence": "inferred",
-    "notes": "'nappies' and 'NPI' in the captions. The entry isn't described in the captioned streams; on 7 Apr he passed on NBIS because it sat just below the anchored VWAP.",
+    "notes": "'nappies' and 'NPI' in the captions. The entry isn't described in the captioned streams; on 7 Apr he passed on NBIS because it sat just below the anchored VWAP. 27 Apr: sold ('NBI's' in the captions). Recorded as the rest of the position after the 14 Apr trim; he doesn't say how much was left.",
     "priceCheck": null
   },
   {
@@ -10530,12 +10799,19 @@
     "entryPrice": null,
     "stopPrice": null,
     "triggerLevel": null,
-    "exits": [],
+    "exits": [
+      {
+        "date": "2026-04-27",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Sold everything and went to cash"
+      }
+    ],
     "positionSize": null,
     "riskPercent": null,
     "setup": "Breakout from a six-month base on a strong weekly candle",
     "thesis": "NetApp has a six-month base and a weekly candle so bullish he couldn't resist. He prefers breakouts from long bases and compares NetApp and Marvell to SMCI's 2023-24 run.",
-    "outcome": "open",
+    "outcome": "unknown",
     "outcomeStated": false,
     "rMultiple": null,
     "pnlStated": null,
@@ -10563,10 +10839,18 @@
         "videoType": "stream",
         "date": "2026-04-15",
         "url": "https://www.youtube.com/watch?v=6jYbU2k6gBc&t=6202s"
+      },
+      {
+        "videoId": "p59drmcumy4",
+        "timestampSeconds": 193,
+        "videoTitle": "Dip buys not working | 28 Apr 2026",
+        "videoType": "stream",
+        "date": "2026-04-28",
+        "url": "https://www.youtube.com/watch?v=p59drmcumy4&t=193s"
       }
     ],
     "confidence": "partial",
-    "notes": "Entry date not given; it was before 14 Apr, when he compared NetApp and Marvell. He may also mean NetApp by 'NET' on 14 Apr.",
+    "notes": "Entry date not given; it was before 14 Apr, when he compared NetApp and Marvell. He may also mean NetApp by 'NET' on 14 Apr. 28 Apr: he says he sold all his positions and went to cash the day before. This row is closed on that statement; the result isn't given.",
     "priceCheck": null
   },
   {
@@ -10710,12 +10994,19 @@
     "entryPrice": null,
     "stopPrice": null,
     "triggerLevel": null,
-    "exits": [],
+    "exits": [
+      {
+        "date": "2026-04-21",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out at the raised stop"
+      }
+    ],
     "positionSize": null,
     "riskPercent": null,
     "setup": "5-minute candle entry (chased)",
     "thesis": "Entered COIN on Thursday and says he probably chased it a little. Stop raised to break-even by 21 Apr.",
-    "outcome": "open",
+    "outcome": "scratch",
     "outcomeStated": false,
     "rMultiple": null,
     "pnlStated": null,
@@ -10735,10 +11026,18 @@
         "videoType": "stream",
         "date": "2026-04-21",
         "url": "https://www.youtube.com/watch?v=px4qapfqQ9E&t=3243s"
+      },
+      {
+        "videoId": "70HSadiCjPw",
+        "timestampSeconds": 413,
+        "videoTitle": "Manchester is green | 22 Apr 2026",
+        "videoType": "stream",
+        "date": "2026-04-22",
+        "url": "https://www.youtube.com/watch?v=70HSadiCjPw&t=413s"
       }
     ],
     "confidence": "partial",
-    "notes": "Date resolved from 'Thursday' relative to the 21 Apr stream. Could be the same position as 2026-04-07-COIN-long.",
+    "notes": "Date resolved from 'Thursday' relative to the 21 Apr stream. Could be the same position as 2026-04-07-COIN-long. On 22 Apr he says COIN stopped him out the day before ('I can stop those coin yesterday' in the captions). The stop had been raised to break-even, so this is recorded as a scratch; he doesn't state the result.",
     "priceCheck": null
   },
   {
@@ -10786,12 +11085,19 @@
     "entryPrice": null,
     "stopPrice": null,
     "triggerLevel": null,
-    "exits": [],
+    "exits": [
+      {
+        "date": "2026-04-23",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Shaken out late in the session"
+      }
+    ],
     "positionSize": null,
     "riskPercent": null,
     "setup": "Pullback to the 9 EMA with all EMAs clustered",
     "thesis": "Bought the pullback to the 9 EMA where the moving averages were bunched together.",
-    "outcome": "open",
+    "outcome": "unknown",
     "outcomeStated": false,
     "rMultiple": null,
     "pnlStated": null,
@@ -10803,10 +11109,18 @@
         "videoType": "stream",
         "date": "2026-04-21",
         "url": "https://www.youtube.com/watch?v=px4qapfqQ9E&t=453s"
+      },
+      {
+        "videoId": "297D7gVsLY4",
+        "timestampSeconds": 404,
+        "videoTitle": "Short term extension and oil strength | 27 Apr 2026",
+        "videoType": "stream",
+        "date": "2026-04-27",
+        "url": "https://www.youtube.com/watch?v=297D7gVsLY4&t=404s"
       }
     ],
     "confidence": "inferred",
-    "notes": "Captions say 'Net'; read as NET (Cloudflare). The same sentence mentions a second entry at the hourly 50 EMA ('call with'), ticker unresolved and not recorded.",
+    "notes": "Captions say 'Net'; read as NET (Cloudflare). The same sentence mentions a second entry at the hourly 50 EMA ('call with'), ticker unresolved and not recorded. 27 Apr: says he got shaken out late Thursday (23 Apr), after which NET found support and looked strong. The result isn't stated.",
     "priceCheck": null
   },
   {
@@ -10996,7 +11310,7 @@
     "ticker": "CAR",
     "market": "US",
     "direction": "short",
-    "status": "taken",
+    "status": "planned",
     "trader": "Martin Luk",
     "entryDate": "2026-04-21",
     "entryPrice": null,
@@ -11007,7 +11321,7 @@
     "riskPercent": null,
     "setup": "Parabolic short",
     "thesis": "A last attempt once the indices started pulling back and CAR began building lower highs under the 9 EMA. Held into the end of the stream.",
-    "outcome": "open",
+    "outcome": "not-taken",
     "outcomeStated": false,
     "rMultiple": null,
     "pnlStated": null,
@@ -11030,7 +11344,7 @@
       }
     ],
     "confidence": "inferred",
-    "notes": "He says 'trying this thing for the last time' without saying he filled. The end-of-stream jokes about being long suggest he was short and hiding it. Later streams should settle this.",
+    "notes": "He says 'trying this thing for the last time' without saying he filled. The end-of-stream jokes about being long suggest he was short and hiding it. Later streams should settle this. Recorded as not filled: on 22 Apr IBKR had no shares to borrow all session, and on 23 Apr he says he couldn't get in and mentions no CAR position.",
     "priceCheck": null
   },
   {
@@ -11044,12 +11358,19 @@
     "entryPrice": null,
     "stopPrice": null,
     "triggerLevel": null,
-    "exits": [],
+    "exits": [
+      {
+        "date": "2026-04-27",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Sold everything and went to cash"
+      }
+    ],
     "positionSize": null,
     "riskPercent": null,
     "setup": "1-minute breakout on a gap up",
     "thesis": "Bought with COIN on a 1-minute breakout, similar setup but on a gap up.",
-    "outcome": "open",
+    "outcome": "unknown",
     "outcomeStated": false,
     "rMultiple": null,
     "pnlStated": null,
@@ -11069,10 +11390,18 @@
         "videoType": "stream",
         "date": "2026-04-22",
         "url": "https://www.youtube.com/watch?v=70HSadiCjPw&t=1783s"
+      },
+      {
+        "videoId": "p59drmcumy4",
+        "timestampSeconds": 193,
+        "videoTitle": "Dip buys not working | 28 Apr 2026",
+        "videoType": "stream",
+        "date": "2026-04-28",
+        "url": "https://www.youtube.com/watch?v=p59drmcumy4&t=193s"
       }
     ],
     "confidence": "partial",
-    "notes": "'B M N O' and 'BMR' in the captions. Whether the 6 Apr BMNR position was still open isn't stated.",
+    "notes": "'B M N O' and 'BMR' in the captions. Whether the 6 Apr BMNR position was still open isn't stated. 28 Apr: he says he sold all his positions and went to cash the day before. This row is closed on that statement; the result isn't given.",
     "priceCheck": null
   },
   {
@@ -11216,51 +11545,58 @@
         "videoType": "stream",
         "date": "2026-04-22",
         "url": "https://www.youtube.com/watch?v=70HSadiCjPw&t=4606s"
-      }
-    ],
-    "confidence": "inferred",
-    "notes": "Instrument not named; GLD used for gold. Same plan for silver.",
-    "priceCheck": null
-  },
-  {
-    "id": "2026-04-COIN-long-2",
-    "ticker": "COIN",
-    "market": "US",
-    "direction": "long",
-    "status": "taken",
-    "trader": "Martin Luk",
-    "entryDate": null,
-    "entryPrice": null,
-    "stopPrice": null,
-    "triggerLevel": null,
-    "exits": [
+      },
       {
-        "date": "2026-04-21",
-        "price": null,
-        "sizeFraction": 1,
-        "reason": "Stopped out"
-      }
-    ],
-    "positionSize": null,
-    "riskPercent": null,
-    "setup": null,
-    "thesis": "A COIN long that stopped out on 21 Apr, the day before he re-entered.",
-    "outcome": "loss",
-    "outcomeStated": true,
-    "rMultiple": null,
-    "pnlStated": null,
-    "sources": [
-      {
-        "videoId": "70HSadiCjPw",
-        "timestampSeconds": 413,
-        "videoTitle": "Manchester is green | 22 Apr 2026",
+        "videoId": "p59drmcumy4",
+        "timestampSeconds": 237,
+        "videoTitle": "Dip buys not working | 28 Apr 2026",
         "videoType": "stream",
-        "date": "2026-04-22",
-        "url": "https://www.youtube.com/watch?v=70HSadiCjPw&t=413s"
+        "date": "2026-04-28",
+        "url": "https://www.youtube.com/watch?v=p59drmcumy4&t=237s"
+      },
+      {
+        "videoId": "p59drmcumy4",
+        "timestampSeconds": 259,
+        "videoTitle": "Dip buys not working | 28 Apr 2026",
+        "videoType": "stream",
+        "date": "2026-04-28",
+        "url": "https://www.youtube.com/watch?v=p59drmcumy4&t=259s"
+      },
+      {
+        "videoId": "603RKPXwd3Y",
+        "timestampSeconds": 744,
+        "videoTitle": "Aggressive exposure | 20 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-20",
+        "url": "https://www.youtube.com/watch?v=603RKPXwd3Y&t=744s"
+      },
+      {
+        "videoId": "603RKPXwd3Y",
+        "timestampSeconds": 770,
+        "videoTitle": "Aggressive exposure | 20 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-20",
+        "url": "https://www.youtube.com/watch?v=603RKPXwd3Y&t=770s"
+      },
+      {
+        "videoId": "603RKPXwd3Y",
+        "timestampSeconds": 791,
+        "videoTitle": "Aggressive exposure | 20 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-20",
+        "url": "https://www.youtube.com/watch?v=603RKPXwd3Y&t=791s"
+      },
+      {
+        "videoId": "603RKPXwd3Y",
+        "timestampSeconds": 813,
+        "videoTitle": "Aggressive exposure | 20 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-20",
+        "url": "https://www.youtube.com/watch?v=603RKPXwd3Y&t=813s"
       }
     ],
     "confidence": "inferred",
-    "notes": "Captions say 'I can stop those coin yesterday', read as 'I got stopped out of COIN yesterday'. The entry isn't in the captioned streams (the 6 Apr COIN position stopped out on 9 Apr).",
+    "notes": "Instrument not named; GLD used for gold. Same plan for silver. 28 Apr: in hindsight he thinks he should have taken the gold and silver shorts instead of waiting for the 150 and 50 EMAs to converge. 20 May: silver printed an ugly weekly reversal and sits under all the daily EMAs, gold is weaker still. He'd short both on a bounce into the declining weekly 9 or 21 EMA.",
     "priceCheck": null
   },
   {
@@ -11340,7 +11676,14 @@
     "entryPrice": null,
     "stopPrice": null,
     "triggerLevel": null,
-    "exits": [],
+    "exits": [
+      {
+        "date": "2026-04-27",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Sold everything and went to cash"
+      }
+    ],
     "positionSize": null,
     "riskPercent": null,
     "setup": "Bounce at the daily 9 EMA and hourly 50 EMA with the EMAs converging",
@@ -11381,10 +11724,18 @@
         "videoType": "stream",
         "date": "2026-04-23",
         "url": "https://www.youtube.com/watch?v=ooGFDI2AZ0M&t=4952s"
+      },
+      {
+        "videoId": "p59drmcumy4",
+        "timestampSeconds": 193,
+        "videoTitle": "Dip buys not working | 28 Apr 2026",
+        "videoType": "stream",
+        "date": "2026-04-28",
+        "url": "https://www.youtube.com/watch?v=p59drmcumy4&t=193s"
       }
     ],
     "confidence": "inferred",
-    "notes": "He says he is going to buy; the fill isn't confirmed on stream. Earlier he planned a stop below the 1-minute breakout candle, about 1.5%.",
+    "notes": "He says he is going to buy; the fill isn't confirmed on stream. Earlier he planned a stop below the 1-minute breakout candle, about 1.5%. 28 Apr: he says he sold all his positions and went to cash the day before. This row is closed on that statement; the result isn't given.",
     "priceCheck": null
   },
   {
@@ -11434,6 +11785,2500 @@
     ],
     "confidence": "partial",
     "notes": "Stopped out within the first 20 minutes. He took it as a reminder to sit out the first 15 minutes, which he says has a low win rate for him.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-04-Q-long-3",
+    "ticker": "Q",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": null,
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-04-27",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Sold on a feeling of a short-term pullback in semis"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": null,
+    "thesis": "A Qnity long held through the April rally. On 23 Apr he thought about selling it as a slower mover to fund faster names, then kept it until it stopped out or he chose to sell.",
+    "outcome": "unknown",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "ooGFDI2AZ0M",
+        "timestampSeconds": 1507,
+        "videoTitle": "Halted | 23 Apr 2026",
+        "videoType": "stream",
+        "date": "2026-04-23",
+        "url": "https://www.youtube.com/watch?v=ooGFDI2AZ0M&t=1507s"
+      },
+      {
+        "videoId": "ooGFDI2AZ0M",
+        "timestampSeconds": 2842,
+        "videoTitle": "Halted | 23 Apr 2026",
+        "videoType": "stream",
+        "date": "2026-04-23",
+        "url": "https://www.youtube.com/watch?v=ooGFDI2AZ0M&t=2842s"
+      },
+      {
+        "videoId": "297D7gVsLY4",
+        "timestampSeconds": 1829,
+        "videoTitle": "Short term extension and oil strength | 27 Apr 2026",
+        "videoType": "stream",
+        "date": "2026-04-27",
+        "url": "https://www.youtube.com/watch?v=297D7gVsLY4&t=1829s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "The entry isn't described in the captioned streams; both 7 Apr Q attempts stopped out the same day. The captions say 'the Q'.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-04-24-INTC-long",
+    "ticker": "INTC",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-04-24",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-04-24",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Earnings episodic pivot",
+    "thesis": "Intel gapped up after earnings; he tried it from his phone while away from the desk.",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "297D7gVsLY4",
+        "timestampSeconds": 68,
+        "videoTitle": "Short term extension and oil strength | 27 Apr 2026",
+        "videoType": "stream",
+        "date": "2026-04-27",
+        "url": "https://www.youtube.com/watch?v=297D7gVsLY4&t=68s"
+      },
+      {
+        "videoId": "297D7gVsLY4",
+        "timestampSeconds": 3231,
+        "videoTitle": "Short term extension and oil strength | 27 Apr 2026",
+        "videoType": "stream",
+        "date": "2026-04-27",
+        "url": "https://www.youtube.com/watch?v=297D7gVsLY4&t=3231s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "First of two attempts that day; both stopped out.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-04-24-INTC-long-2",
+    "ticker": "INTC",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-04-24",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-04-24",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Earnings episodic pivot, re-entry",
+    "thesis": "Second try on the Intel earnings gap the same day, also from his phone.",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "297D7gVsLY4",
+        "timestampSeconds": 3231,
+        "videoTitle": "Short term extension and oil strength | 27 Apr 2026",
+        "videoType": "stream",
+        "date": "2026-04-27",
+        "url": "https://www.youtube.com/watch?v=297D7gVsLY4&t=3231s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "After the second stop he left it alone.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-04-27-LITE-short-plan",
+    "ticker": "LITE",
+    "market": "US",
+    "direction": "short",
+    "status": "planned",
+    "trader": "Martin Luk",
+    "entryDate": null,
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Short the rebound after a close below the 21 EMA",
+    "thesis": "If the market starts turning lower, he wants LITE to close below the 21 EMA first, then short any rebound. He calls it too early to tell.",
+    "outcome": "not-taken",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "297D7gVsLY4",
+        "timestampSeconds": 4087,
+        "videoTitle": "Short term extension and oil strength | 27 Apr 2026",
+        "videoType": "stream",
+        "date": "2026-04-27",
+        "url": "https://www.youtube.com/watch?v=297D7gVsLY4&t=4087s"
+      },
+      {
+        "videoId": "297D7gVsLY4",
+        "timestampSeconds": 4120,
+        "videoTitle": "Short term extension and oil strength | 27 Apr 2026",
+        "videoType": "stream",
+        "date": "2026-04-27",
+        "url": "https://www.youtube.com/watch?v=297D7gVsLY4&t=4120s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "'Lights' in the captions.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-04-28-FSLY-long",
+    "ticker": "FSLY",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-04-28",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-04-28",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Breakout",
+    "thesis": "First pullback to the daily 9 EMA after a strong uptrend; he wanted to buy the dip. FSLY was breaking out early in the session.",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "p59drmcumy4",
+        "timestampSeconds": 789,
+        "videoTitle": "Dip buys not working | 28 Apr 2026",
+        "videoType": "stream",
+        "date": "2026-04-28",
+        "url": "https://www.youtube.com/watch?v=p59drmcumy4&t=789s"
+      },
+      {
+        "videoId": "p59drmcumy4",
+        "timestampSeconds": 1965,
+        "videoTitle": "Dip buys not working | 28 Apr 2026",
+        "videoType": "stream",
+        "date": "2026-04-28",
+        "url": "https://www.youtube.com/watch?v=p59drmcumy4&t=1965s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "'Fast' and 'fastly' in the captions.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-04-28-INTC-long",
+    "ticker": "INTC",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-04-28",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-04-28",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Dip buy",
+    "thesis": "Part of the 28 Apr dip buys. In hindsight he'd have waited for the semi ETF to actually reach its 9 EMA.",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "vN8yKUoA7gs",
+        "timestampSeconds": 3848,
+        "videoTitle": "No trade | 29 Apr 2026",
+        "videoType": "stream",
+        "date": "2026-04-29",
+        "url": "https://www.youtube.com/watch?v=vN8yKUoA7gs&t=3848s"
+      },
+      {
+        "videoId": "vN8yKUoA7gs",
+        "timestampSeconds": 3870,
+        "videoTitle": "No trade | 29 Apr 2026",
+        "videoType": "stream",
+        "date": "2026-04-29",
+        "url": "https://www.youtube.com/watch?v=vN8yKUoA7gs&t=3870s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "On 29 Apr, right after saying Intel was pushing higher, he says he got stopped out the day before. Read as an INTC long on 28 Apr; the ticker isn't repeated with the stop.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-04-28-IONQ-long",
+    "ticker": "IONQ",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-04-28",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-04-28",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Undercut and reclaim of the 9 EMA",
+    "thesis": "Strongest name in quantum. He liked the prior day's undercut and reclaim of the 9 EMA with support at the previous swing highs, and saw a big potential reward on a breakout.",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "p59drmcumy4",
+        "timestampSeconds": 4294,
+        "videoTitle": "Dip buys not working | 28 Apr 2026",
+        "videoType": "stream",
+        "date": "2026-04-28",
+        "url": "https://www.youtube.com/watch?v=p59drmcumy4&t=4294s"
+      },
+      {
+        "videoId": "p59drmcumy4",
+        "timestampSeconds": 4316,
+        "videoTitle": "Dip buys not working | 28 Apr 2026",
+        "videoType": "stream",
+        "date": "2026-04-28",
+        "url": "https://www.youtube.com/watch?v=p59drmcumy4&t=4316s"
+      },
+      {
+        "videoId": "p59drmcumy4",
+        "timestampSeconds": 4342,
+        "videoTitle": "Dip buys not working | 28 Apr 2026",
+        "videoType": "stream",
+        "date": "2026-04-28",
+        "url": "https://www.youtube.com/watch?v=p59drmcumy4&t=4342s"
+      },
+      {
+        "videoId": "p59drmcumy4",
+        "timestampSeconds": 4367,
+        "videoTitle": "Dip buys not working | 28 Apr 2026",
+        "videoType": "stream",
+        "date": "2026-04-28",
+        "url": "https://www.youtube.com/watch?v=p59drmcumy4&t=4367s"
+      },
+      {
+        "videoId": "p59drmcumy4",
+        "timestampSeconds": 4463,
+        "videoTitle": "Dip buys not working | 28 Apr 2026",
+        "videoType": "stream",
+        "date": "2026-04-28",
+        "url": "https://www.youtube.com/watch?v=p59drmcumy4&t=4463s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "'IOWNQ' in the captions. After the stop he said quantum might be better on the short side.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-04-28-ONDS-long",
+    "ticker": "ONDS",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-04-28",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-04-28",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Dip buy",
+    "thesis": "First pullback to the daily 9 EMA after a strong uptrend; he wanted to buy the dip.",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "p59drmcumy4",
+        "timestampSeconds": 3677,
+        "videoTitle": "Dip buys not working | 28 Apr 2026",
+        "videoType": "stream",
+        "date": "2026-04-28",
+        "url": "https://www.youtube.com/watch?v=p59drmcumy4&t=3677s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "First of two ONDS attempts that day.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-04-28-ONDS-long-2",
+    "ticker": "ONDS",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-04-28",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-04-28",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Dip buy, re-entry",
+    "thesis": "Re-entered right after the first stop.",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "p59drmcumy4",
+        "timestampSeconds": 3677,
+        "videoTitle": "Dip buys not working | 28 Apr 2026",
+        "videoType": "stream",
+        "date": "2026-04-28",
+        "url": "https://www.youtube.com/watch?v=p59drmcumy4&t=3677s"
+      },
+      {
+        "videoId": "p59drmcumy4",
+        "timestampSeconds": 3858,
+        "videoTitle": "Dip buys not working | 28 Apr 2026",
+        "videoType": "stream",
+        "date": "2026-04-28",
+        "url": "https://www.youtube.com/watch?v=p59drmcumy4&t=3858s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "Stopped out again.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-04-28-UNKNOWN-long",
+    "ticker": "UNKNOWN",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-04-28",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-04-28",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Dip buy at the 9 EMA",
+    "thesis": "First pullback to the daily 9 EMA after a strong uptrend; he wanted to buy the dip.",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "p59drmcumy4",
+        "timestampSeconds": 628,
+        "videoTitle": "Dip buys not working | 28 Apr 2026",
+        "videoType": "stream",
+        "date": "2026-04-28",
+        "url": "https://www.youtube.com/watch?v=p59drmcumy4&t=628s"
+      },
+      {
+        "videoId": "p59drmcumy4",
+        "timestampSeconds": 1907,
+        "videoTitle": "Dip buys not working | 28 Apr 2026",
+        "videoType": "stream",
+        "date": "2026-04-28",
+        "url": "https://www.youtube.com/watch?v=p59drmcumy4&t=1907s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "Ticker unclear: the captions say 'stopped out on the abyss'. One of more than five stops that day.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-04-30-AAOI-long-3",
+    "ticker": "AAOI",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-04-30",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-05-07",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Sold before earnings after hours; not enough profit cushion"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Anchored VWAP and 9 EMA pullback, 5-minute entry",
+    "thesis": "AAOI is always on his watch list: liquid, about 12% ADR, one of the best stocks right now, with rising volume through the uptrend. On the daily it pulled back to the anchored VWAP and 9 EMA; he bought after a 5-minute candle closed.",
+    "outcome": "unknown",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "cu2qxjXIfPc",
+        "timestampSeconds": 2535,
+        "videoTitle": "Back on margin and many yapping | 5 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-05",
+        "url": "https://www.youtube.com/watch?v=cu2qxjXIfPc&t=2535s"
+      },
+      {
+        "videoId": "cu2qxjXIfPc",
+        "timestampSeconds": 2556,
+        "videoTitle": "Back on margin and many yapping | 5 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-05",
+        "url": "https://www.youtube.com/watch?v=cu2qxjXIfPc&t=2556s"
+      },
+      {
+        "videoId": "cu2qxjXIfPc",
+        "timestampSeconds": 2580,
+        "videoTitle": "Back on margin and many yapping | 5 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-05",
+        "url": "https://www.youtube.com/watch?v=cu2qxjXIfPc&t=2580s"
+      },
+      {
+        "videoId": "cu2qxjXIfPc",
+        "timestampSeconds": 2602,
+        "videoTitle": "Back on margin and many yapping | 5 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-05",
+        "url": "https://www.youtube.com/watch?v=cu2qxjXIfPc&t=2602s"
+      },
+      {
+        "videoId": "HbBRhvwW6tM",
+        "timestampSeconds": 545,
+        "videoTitle": "Not euphoric enough | 8 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-08",
+        "url": "https://www.youtube.com/watch?v=HbBRhvwW6tM&t=545s"
+      },
+      {
+        "videoId": "HbBRhvwW6tM",
+        "timestampSeconds": 565,
+        "videoTitle": "Not euphoric enough | 8 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-08",
+        "url": "https://www.youtube.com/watch?v=HbBRhvwW6tM&t=565s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "Entry day resolved from 'last Thursday' in the 5 May stream. 'AI' and 'AOI' in the captions. 8 May: AAOI fell almost 15% on 7 May and he took it off ahead of earnings that evening. It then gapped up about 10%.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-04-30-AEHR-long",
+    "ticker": "AEHR",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-04-30",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": null,
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out at break-even after a round trip"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Breakout from the previous candle high",
+    "thesis": "Bought Thursday on the same candle as the QQQ and MRVL breakouts. It nearly stopped him out on 4 May but he held. He'd want about a 10% cushion above the stop to hold all of it into earnings, given it's only about a 3 billion market cap.",
+    "outcome": "scratch",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "cu2qxjXIfPc",
+        "timestampSeconds": 2469,
+        "videoTitle": "Back on margin and many yapping | 5 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-05",
+        "url": "https://www.youtube.com/watch?v=cu2qxjXIfPc&t=2469s"
+      },
+      {
+        "videoId": "cu2qxjXIfPc",
+        "timestampSeconds": 2494,
+        "videoTitle": "Back on margin and many yapping | 5 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-05",
+        "url": "https://www.youtube.com/watch?v=cu2qxjXIfPc&t=2494s"
+      },
+      {
+        "videoId": "cu2qxjXIfPc",
+        "timestampSeconds": 4817,
+        "videoTitle": "Back on margin and many yapping | 5 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-05",
+        "url": "https://www.youtube.com/watch?v=cu2qxjXIfPc&t=4817s"
+      },
+      {
+        "videoId": "cu2qxjXIfPc",
+        "timestampSeconds": 4841,
+        "videoTitle": "Back on margin and many yapping | 5 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-05",
+        "url": "https://www.youtube.com/watch?v=cu2qxjXIfPc&t=4841s"
+      },
+      {
+        "videoId": "603RKPXwd3Y",
+        "timestampSeconds": 242,
+        "videoTitle": "Aggressive exposure | 20 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-20",
+        "url": "https://www.youtube.com/watch?v=603RKPXwd3Y&t=242s"
+      },
+      {
+        "videoId": "603RKPXwd3Y",
+        "timestampSeconds": 262,
+        "videoTitle": "Aggressive exposure | 20 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-20",
+        "url": "https://www.youtube.com/watch?v=603RKPXwd3Y&t=262s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "Entry day resolved from 'last Thursday' in the 5 May stream. Ticker garbled: 'a shi' and 'a shroud' in the captions. AEHR is a guess from the sound and the stated 3 billion market cap. 20 May: while he was sick the week before, it gave back the whole gain and stopped out at break-even ('A E H O' in the captions). The exit day isn't stated.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-04-30-MRVL-long",
+    "ticker": "MRVL",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-04-30",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-05-19",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Shaken out"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Tight two-candle range breakout after a gap up and intraday fade",
+    "thesis": "Bought again on Thursday on a 5- or 15-minute breakout after the gap up and an intraday pullback, timed with QQQ finding support and breaking out intraday. A bit aggressive, he says, but MRVL is one of the leaders.",
+    "outcome": "unknown",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "cu2qxjXIfPc",
+        "timestampSeconds": 2359,
+        "videoTitle": "Back on margin and many yapping | 5 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-05",
+        "url": "https://www.youtube.com/watch?v=cu2qxjXIfPc&t=2359s"
+      },
+      {
+        "videoId": "cu2qxjXIfPc",
+        "timestampSeconds": 2379,
+        "videoTitle": "Back on margin and many yapping | 5 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-05",
+        "url": "https://www.youtube.com/watch?v=cu2qxjXIfPc&t=2379s"
+      },
+      {
+        "videoId": "cu2qxjXIfPc",
+        "timestampSeconds": 2403,
+        "videoTitle": "Back on margin and many yapping | 5 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-05",
+        "url": "https://www.youtube.com/watch?v=cu2qxjXIfPc&t=2403s"
+      },
+      {
+        "videoId": "cu2qxjXIfPc",
+        "timestampSeconds": 2426,
+        "videoTitle": "Back on margin and many yapping | 5 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-05",
+        "url": "https://www.youtube.com/watch?v=cu2qxjXIfPc&t=2426s"
+      },
+      {
+        "videoId": "603RKPXwd3Y",
+        "timestampSeconds": 563,
+        "videoTitle": "Aggressive exposure | 20 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-20",
+        "url": "https://www.youtube.com/watch?v=603RKPXwd3Y&t=563s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "Entry day resolved from 'last Thursday' in the 5 May stream. 'Marvel' in the captions. 20 May: MRVL shook him out on Tuesday (19 May). Result not stated.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-04-30-MSTR-long",
+    "ticker": "MSTR",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-04-30",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-05-07",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Sold: Bitcoin rejected at the weekly 21 EMA and Ethereum closed below the daily 9 EMA"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Breakout after a pullback, 5- or 15-minute candle",
+    "thesis": "He had tracked MSTR since the lows. Bitcoin's weekly closed above the 9 EMA, then pulled back to it on Thursday, which he saw as great risk/reward: either it holds and the uptrend continues or it fails fast. He bought after the first 60-minute candle closed above the 60-minute 9 EMA.",
+    "outcome": "unknown",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "cu2qxjXIfPc",
+        "timestampSeconds": 2148,
+        "videoTitle": "Back on margin and many yapping | 5 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-05",
+        "url": "https://www.youtube.com/watch?v=cu2qxjXIfPc&t=2148s"
+      },
+      {
+        "videoId": "cu2qxjXIfPc",
+        "timestampSeconds": 2170,
+        "videoTitle": "Back on margin and many yapping | 5 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-05",
+        "url": "https://www.youtube.com/watch?v=cu2qxjXIfPc&t=2170s"
+      },
+      {
+        "videoId": "cu2qxjXIfPc",
+        "timestampSeconds": 2232,
+        "videoTitle": "Back on margin and many yapping | 5 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-05",
+        "url": "https://www.youtube.com/watch?v=cu2qxjXIfPc&t=2232s"
+      },
+      {
+        "videoId": "cu2qxjXIfPc",
+        "timestampSeconds": 2284,
+        "videoTitle": "Back on margin and many yapping | 5 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-05",
+        "url": "https://www.youtube.com/watch?v=cu2qxjXIfPc&t=2284s"
+      },
+      {
+        "videoId": "cu2qxjXIfPc",
+        "timestampSeconds": 2331,
+        "videoTitle": "Back on margin and many yapping | 5 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-05",
+        "url": "https://www.youtube.com/watch?v=cu2qxjXIfPc&t=2331s"
+      },
+      {
+        "videoId": "HbBRhvwW6tM",
+        "timestampSeconds": 915,
+        "videoTitle": "Not euphoric enough | 8 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-08",
+        "url": "https://www.youtube.com/watch?v=HbBRhvwW6tM&t=915s"
+      },
+      {
+        "videoId": "HbBRhvwW6tM",
+        "timestampSeconds": 936,
+        "videoTitle": "Not euphoric enough | 8 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-08",
+        "url": "https://www.youtube.com/watch?v=HbBRhvwW6tM&t=936s"
+      },
+      {
+        "videoId": "HbBRhvwW6tM",
+        "timestampSeconds": 956,
+        "videoTitle": "Not euphoric enough | 8 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-08",
+        "url": "https://www.youtube.com/watch?v=HbBRhvwW6tM&t=956s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "Entry day resolved from 'last Thursday' in the 5 May stream. He isn't sure whether it was the 5- or 15-minute breakout. Sold 7 May with CRCL. He wanted a faster push off the lows instead of a grind near the prior lower highs.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-05-01-IONQ-long",
+    "ticker": "IONQ",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-05-01",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Intraday pullback to the anchored VWAP and 9 EMA",
+    "thesis": "He missed the first-day breakout in quantum. The weekly undercut the 9 EMA and closed strong, which could start a weekly uptrend. He bought the intraday pullback into the anchored VWAP from a small base's swing high.",
+    "outcome": "open",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "cu2qxjXIfPc",
+        "timestampSeconds": 2964,
+        "videoTitle": "Back on margin and many yapping | 5 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-05",
+        "url": "https://www.youtube.com/watch?v=cu2qxjXIfPc&t=2964s"
+      },
+      {
+        "videoId": "cu2qxjXIfPc",
+        "timestampSeconds": 2985,
+        "videoTitle": "Back on margin and many yapping | 5 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-05",
+        "url": "https://www.youtube.com/watch?v=cu2qxjXIfPc&t=2985s"
+      },
+      {
+        "videoId": "cu2qxjXIfPc",
+        "timestampSeconds": 3006,
+        "videoTitle": "Back on margin and many yapping | 5 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-05",
+        "url": "https://www.youtube.com/watch?v=cu2qxjXIfPc&t=3006s"
+      },
+      {
+        "videoId": "cu2qxjXIfPc",
+        "timestampSeconds": 3027,
+        "videoTitle": "Back on margin and many yapping | 5 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-05",
+        "url": "https://www.youtube.com/watch?v=cu2qxjXIfPc&t=3027s"
+      },
+      {
+        "videoId": "cu2qxjXIfPc",
+        "timestampSeconds": 3048,
+        "videoTitle": "Back on margin and many yapping | 5 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-05",
+        "url": "https://www.youtube.com/watch?v=cu2qxjXIfPc&t=3048s"
+      },
+      {
+        "videoId": "HbBRhvwW6tM",
+        "timestampSeconds": 5556,
+        "videoTitle": "Not euphoric enough | 8 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-08",
+        "url": "https://www.youtube.com/watch?v=HbBRhvwW6tM&t=5556s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "'IQ' in the captions. Friday resolved as 1 May. 8 May: still held.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-05-01-NBIS-long",
+    "ticker": "NBIS",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-05-01",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-05-19",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Sold the rest with the panic selling on 19 May"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Opening range high breakout above the 60-minute 9 EMA",
+    "thesis": "NBIS held the anchored VWAP from the swing low and the prior high of its long base. With Thursday's longs working, he bought Friday's opening range high, a gap above the 60-minute 9 EMA that also lined up with the 21.",
+    "outcome": "unknown",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "cu2qxjXIfPc",
+        "timestampSeconds": 2821,
+        "videoTitle": "Back on margin and many yapping | 5 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-05",
+        "url": "https://www.youtube.com/watch?v=cu2qxjXIfPc&t=2821s"
+      },
+      {
+        "videoId": "cu2qxjXIfPc",
+        "timestampSeconds": 2842,
+        "videoTitle": "Back on margin and many yapping | 5 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-05",
+        "url": "https://www.youtube.com/watch?v=cu2qxjXIfPc&t=2842s"
+      },
+      {
+        "videoId": "cu2qxjXIfPc",
+        "timestampSeconds": 2862,
+        "videoTitle": "Back on margin and many yapping | 5 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-05",
+        "url": "https://www.youtube.com/watch?v=cu2qxjXIfPc&t=2862s"
+      },
+      {
+        "videoId": "cu2qxjXIfPc",
+        "timestampSeconds": 2883,
+        "videoTitle": "Back on margin and many yapping | 5 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-05",
+        "url": "https://www.youtube.com/watch?v=cu2qxjXIfPc&t=2883s"
+      },
+      {
+        "videoId": "cu2qxjXIfPc",
+        "timestampSeconds": 2906,
+        "videoTitle": "Back on margin and many yapping | 5 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-05",
+        "url": "https://www.youtube.com/watch?v=cu2qxjXIfPc&t=2906s"
+      },
+      {
+        "videoId": "603RKPXwd3Y",
+        "timestampSeconds": 314,
+        "videoTitle": "Aggressive exposure | 20 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-20",
+        "url": "https://www.youtube.com/watch?v=603RKPXwd3Y&t=314s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "'naps' and 'Napius' in the captions. Friday resolved as 1 May. 20 May: 'sold the remaining like NE PS' on 19 May; read as NBIS, though it could be NVTS. Result not stated.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-05-01-QBTS-long",
+    "ticker": "QBTS",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-05-01",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Previous day high breakout",
+    "thesis": "QBTS was stronger on the daily on Wednesday and Thursday, so he bought it too, on the breakout of the previous day's high.",
+    "outcome": "open",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "cu2qxjXIfPc",
+        "timestampSeconds": 3048,
+        "videoTitle": "Back on margin and many yapping | 5 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-05",
+        "url": "https://www.youtube.com/watch?v=cu2qxjXIfPc&t=3048s"
+      },
+      {
+        "videoId": "cu2qxjXIfPc",
+        "timestampSeconds": 3069,
+        "videoTitle": "Back on margin and many yapping | 5 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-05",
+        "url": "https://www.youtube.com/watch?v=cu2qxjXIfPc&t=3069s"
+      },
+      {
+        "videoId": "cu2qxjXIfPc",
+        "timestampSeconds": 3089,
+        "videoTitle": "Back on margin and many yapping | 5 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-05",
+        "url": "https://www.youtube.com/watch?v=cu2qxjXIfPc&t=3089s"
+      },
+      {
+        "videoId": "HbBRhvwW6tM",
+        "timestampSeconds": 5556,
+        "videoTitle": "Not euphoric enough | 8 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-08",
+        "url": "https://www.youtube.com/watch?v=HbBRhvwW6tM&t=5556s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "Entry day inferred from context; the captions say 'in the third'. 8 May: still held; he'd raise the stop a little more on QBTS than on IONQ.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-05-01-SNDK-long",
+    "ticker": "SNDK",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-05-01",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-05-07",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Trailing stop: closed below the prior day low"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": null,
+    "thesis": "A viewer describes his SNDK long: bought 1 May and sold 7 May when it broke below the 6 May low. He answers that you can't tell if a back stop was early until the top forms.",
+    "outcome": "unknown",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "HbBRhvwW6tM",
+        "timestampSeconds": 6836,
+        "videoTitle": "Not euphoric enough | 8 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-08",
+        "url": "https://www.youtube.com/watch?v=HbBRhvwW6tM&t=6836s"
+      },
+      {
+        "videoId": "HbBRhvwW6tM",
+        "timestampSeconds": 6856,
+        "videoTitle": "Not euphoric enough | 8 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-08",
+        "url": "https://www.youtube.com/watch?v=HbBRhvwW6tM&t=6856s"
+      },
+      {
+        "videoId": "HbBRhvwW6tM",
+        "timestampSeconds": 6888,
+        "videoTitle": "Not euphoric enough | 8 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-08",
+        "url": "https://www.youtube.com/watch?v=HbBRhvwW6tM&t=6888s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "The entry and exit come from a viewer's question, which he doesn't dispute. Result not stated.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-05-AFRM-long",
+    "ticker": "AFRM",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-05-01",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Wick play, 5-minute breakout of the previous day high",
+    "thesis": "One of the strongest names, about a 5% ADR. He liked the undercut and rally on the 9 EMA on Wednesday and Thursday, then bought when it opened in the upper wick of the previous day and took out the previous high.",
+    "outcome": "open",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "cu2qxjXIfPc",
+        "timestampSeconds": 3089,
+        "videoTitle": "Back on margin and many yapping | 5 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-05",
+        "url": "https://www.youtube.com/watch?v=cu2qxjXIfPc&t=3089s"
+      },
+      {
+        "videoId": "cu2qxjXIfPc",
+        "timestampSeconds": 3112,
+        "videoTitle": "Back on margin and many yapping | 5 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-05",
+        "url": "https://www.youtube.com/watch?v=cu2qxjXIfPc&t=3112s"
+      },
+      {
+        "videoId": "cu2qxjXIfPc",
+        "timestampSeconds": 3135,
+        "videoTitle": "Back on margin and many yapping | 5 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-05",
+        "url": "https://www.youtube.com/watch?v=cu2qxjXIfPc&t=3135s"
+      },
+      {
+        "videoId": "cu2qxjXIfPc",
+        "timestampSeconds": 4289,
+        "videoTitle": "Back on margin and many yapping | 5 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-05",
+        "url": "https://www.youtube.com/watch?v=cu2qxjXIfPc&t=4289s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "'the firm' and 'A firm' in the captions. Entry was Friday 1 May or Monday 4 May; recorded as 1 May.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-05-CRCL-long",
+    "ticker": "CRCL",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-05-04",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-05-07",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Sold with MSTR on crypto weakness"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Opening range breakout or pullback to the intraday VWAP",
+    "thesis": "Daily gapped up above the anchored VWAP from the swing high. Earnings were three days away.",
+    "outcome": "unknown",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "cu2qxjXIfPc",
+        "timestampSeconds": 3216,
+        "videoTitle": "Back on margin and many yapping | 5 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-05",
+        "url": "https://www.youtube.com/watch?v=cu2qxjXIfPc&t=3216s"
+      },
+      {
+        "videoId": "cu2qxjXIfPc",
+        "timestampSeconds": 3236,
+        "videoTitle": "Back on margin and many yapping | 5 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-05",
+        "url": "https://www.youtube.com/watch?v=cu2qxjXIfPc&t=3236s"
+      },
+      {
+        "videoId": "HbBRhvwW6tM",
+        "timestampSeconds": 915,
+        "videoTitle": "Not euphoric enough | 8 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-08",
+        "url": "https://www.youtube.com/watch?v=HbBRhvwW6tM&t=915s"
+      },
+      {
+        "videoId": "HbBRhvwW6tM",
+        "timestampSeconds": 936,
+        "videoTitle": "Not euphoric enough | 8 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-08",
+        "url": "https://www.youtube.com/watch?v=HbBRhvwW6tM&t=936s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "'circle' in the captions. He isn't sure whether he bought the ORB or the VWAP pullback. Entry day inferred from 'on Monday I bought two more'. Sold 7 May, before the earnings on Monday 11 May.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-05-COIN-long-5",
+    "ticker": "COIN",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": null,
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-05-05",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": null,
+    "thesis": "A COIN long that stopped out on 5 May.",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "cu2qxjXIfPc",
+        "timestampSeconds": 3192,
+        "videoTitle": "Back on margin and many yapping | 5 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-05",
+        "url": "https://www.youtube.com/watch?v=cu2qxjXIfPc&t=3192s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "'No coin. It just stops me out.' He says it isn't ready yet. Entry not described.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-05-08-AAOI-long-4",
+    "ticker": "AAOI",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-05-08",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-05-08",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Re-entry after the earnings gap up",
+    "thesis": "Bought back after AAOI gapped up about 10% on earnings.",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "HbBRhvwW6tM",
+        "timestampSeconds": 3722,
+        "videoTitle": "Not euphoric enough | 8 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-08",
+        "url": "https://www.youtube.com/watch?v=HbBRhvwW6tM&t=3722s"
+      },
+      {
+        "videoId": "HbBRhvwW6tM",
+        "timestampSeconds": 4803,
+        "videoTitle": "Not euphoric enough | 8 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-08",
+        "url": "https://www.youtube.com/watch?v=HbBRhvwW6tM&t=4803s"
+      },
+      {
+        "videoId": "HbBRhvwW6tM",
+        "timestampSeconds": 6662,
+        "videoTitle": "Not euphoric enough | 8 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-08",
+        "url": "https://www.youtube.com/watch?v=HbBRhvwW6tM&t=6662s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "He says AAOI was pulling back toward his stop, then that he got stopped out of AOI. The re-entry itself isn't described, so it is inferred.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-05-08-UNKNOWN-long",
+    "ticker": "UNKNOWN",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-05-08",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-05-08",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": null,
+    "thesis": "A second long that stopped out alongside AAOI on 8 May.",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "HbBRhvwW6tM",
+        "timestampSeconds": 4803,
+        "videoTitle": "Not euphoric enough | 8 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-08",
+        "url": "https://www.youtube.com/watch?v=HbBRhvwW6tM&t=4803s"
+      },
+      {
+        "videoId": "HbBRhvwW6tM",
+        "timestampSeconds": 6662,
+        "videoTitle": "Not euphoric enough | 8 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-08",
+        "url": "https://www.youtube.com/watch?v=HbBRhvwW6tM&t=6662s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "Ticker unclear: 'P with' and 'KI' in the captions.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-05-FLY-long",
+    "ticker": "FLY",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": null,
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-05-12",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Gap up above the 60-minute 9 EMA",
+    "thesis": "On 8 May he pointed to FLY gapping up above the 60-minute 9 EMA as a possible buy. By 12 May he held it and said that if it stopped him out, it stopped him out, with maybe one more try if it found support.",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "HbBRhvwW6tM",
+        "timestampSeconds": 3135,
+        "videoTitle": "Not euphoric enough | 8 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-08",
+        "url": "https://www.youtube.com/watch?v=HbBRhvwW6tM&t=3135s"
+      },
+      {
+        "videoId": "HbBRhvwW6tM",
+        "timestampSeconds": 3157,
+        "videoTitle": "Not euphoric enough | 8 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-08",
+        "url": "https://www.youtube.com/watch?v=HbBRhvwW6tM&t=3157s"
+      },
+      {
+        "videoId": "RA5jmPfRk8k",
+        "timestampSeconds": 1628,
+        "videoTitle": "Finally | 12 May 2026 ",
+        "videoType": "stream",
+        "date": "2026-05-12",
+        "url": "https://www.youtube.com/watch?v=RA5jmPfRk8k&t=1628s"
+      },
+      {
+        "videoId": "RA5jmPfRk8k",
+        "timestampSeconds": 1652,
+        "videoTitle": "Finally | 12 May 2026 ",
+        "videoType": "stream",
+        "date": "2026-05-12",
+        "url": "https://www.youtube.com/watch?v=RA5jmPfRk8k&t=1652s"
+      },
+      {
+        "videoId": "RA5jmPfRk8k",
+        "timestampSeconds": 2778,
+        "videoTitle": "Finally | 12 May 2026 ",
+        "videoType": "stream",
+        "date": "2026-05-12",
+        "url": "https://www.youtube.com/watch?v=RA5jmPfRk8k&t=2778s"
+      },
+      {
+        "videoId": "RA5jmPfRk8k",
+        "timestampSeconds": 5441,
+        "videoTitle": "Finally | 12 May 2026 ",
+        "videoType": "stream",
+        "date": "2026-05-12",
+        "url": "https://www.youtube.com/watch?v=RA5jmPfRk8k&t=5441s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "Entry day not stated. The 12 May stop is read from 'just got stopped out from Why?' late in the stream, which most likely means FLY.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-05-TSLA-long",
+    "ticker": "TSLA",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": null,
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Pullback entry within a multi-year base breakout",
+    "thesis": "Tesla had been building a huge base since late 2021, which he called a giant VCP and his main idea for the coming weeks (5 May stream). He says he followed his plan perfectly and nailed the entry on a pullback the market gave him, hoping for a multi-week move. Position about 35%, larger than his usual 25-28%. He'd sell some above 470, the unfilled gap at the prior highs.",
+    "outcome": "open",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "HbBRhvwW6tM",
+        "timestampSeconds": 3287,
+        "videoTitle": "Not euphoric enough | 8 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-08",
+        "url": "https://www.youtube.com/watch?v=HbBRhvwW6tM&t=3287s"
+      },
+      {
+        "videoId": "HbBRhvwW6tM",
+        "timestampSeconds": 3311,
+        "videoTitle": "Not euphoric enough | 8 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-08",
+        "url": "https://www.youtube.com/watch?v=HbBRhvwW6tM&t=3311s"
+      },
+      {
+        "videoId": "HbBRhvwW6tM",
+        "timestampSeconds": 3344,
+        "videoTitle": "Not euphoric enough | 8 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-08",
+        "url": "https://www.youtube.com/watch?v=HbBRhvwW6tM&t=3344s"
+      },
+      {
+        "videoId": "HbBRhvwW6tM",
+        "timestampSeconds": 5768,
+        "videoTitle": "Not euphoric enough | 8 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-08",
+        "url": "https://www.youtube.com/watch?v=HbBRhvwW6tM&t=5768s"
+      },
+      {
+        "videoId": "HbBRhvwW6tM",
+        "timestampSeconds": 5789,
+        "videoTitle": "Not euphoric enough | 8 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-08",
+        "url": "https://www.youtube.com/watch?v=HbBRhvwW6tM&t=5789s"
+      },
+      {
+        "videoId": "HbBRhvwW6tM",
+        "timestampSeconds": 6320,
+        "videoTitle": "Not euphoric enough | 8 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-08",
+        "url": "https://www.youtube.com/watch?v=HbBRhvwW6tM&t=6320s"
+      },
+      {
+        "videoId": "HbBRhvwW6tM",
+        "timestampSeconds": 6342,
+        "videoTitle": "Not euphoric enough | 8 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-08",
+        "url": "https://www.youtube.com/watch?v=HbBRhvwW6tM&t=6342s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "Entry was after 5 May (he passed on Tesla that day) and by 8 May; the exact day isn't stated. Plan from cu2qxjXIfPc@258.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-05-11-APLD-long-example",
+    "ticker": "APLD",
+    "market": "US",
+    "direction": "long",
+    "status": "reviewed",
+    "trader": "example",
+    "entryDate": "2026-05-11",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Pullback to the daily 9 EMA, 1-minute candle breakout",
+    "thesis": "APLD pulled back into the daily 9 EMA, right at the 60-minute 50 EMA and the previous swing high. He calls a 1-minute breakout there, with about a 1-1.5% stop, a really great entry he missed.",
+    "outcome": "unknown",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "NhlSoNsb5vg",
+        "timestampSeconds": 1423,
+        "videoTitle": "Free money market | 11 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-11",
+        "url": "https://www.youtube.com/watch?v=NhlSoNsb5vg&t=1423s"
+      },
+      {
+        "videoId": "NhlSoNsb5vg",
+        "timestampSeconds": 2093,
+        "videoTitle": "Free money market | 11 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-11",
+        "url": "https://www.youtube.com/watch?v=NhlSoNsb5vg&t=2093s"
+      },
+      {
+        "videoId": "NhlSoNsb5vg",
+        "timestampSeconds": 2113,
+        "videoTitle": "Free money market | 11 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-11",
+        "url": "https://www.youtube.com/watch?v=NhlSoNsb5vg&t=2113s"
+      },
+      {
+        "videoId": "NhlSoNsb5vg",
+        "timestampSeconds": 2134,
+        "videoTitle": "Free money market | 11 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-11",
+        "url": "https://www.youtube.com/watch?v=NhlSoNsb5vg&t=2134s"
+      },
+      {
+        "videoId": "NhlSoNsb5vg",
+        "timestampSeconds": 3534,
+        "videoTitle": "Free money market | 11 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-11",
+        "url": "https://www.youtube.com/watch?v=NhlSoNsb5vg&t=3534s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "Missed setup, not traded. 'ATLD' in the captions at one point.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-05-12-CRWV-long-plan",
+    "ticker": "CRWV",
+    "market": "US",
+    "direction": "long",
+    "status": "planned",
+    "trader": "Martin Luk",
+    "entryDate": null,
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": 105,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Pullback to the all-time-high anchored VWAP, the 50 EMA and the weekly 9 EMA",
+    "thesis": "CoreWeave pulled back into the anchored VWAP from the all-time high, the 50 EMA and the weekly 9 EMA. A 5-minute breakout meant a stop under 1%; a 1-minute breakout around 105 meant about 7%, or 2% account risk at a 30% position. He'd have tried two or three times around the 50 EMA.",
+    "outcome": "not-taken",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "RA5jmPfRk8k",
+        "timestampSeconds": 2402,
+        "videoTitle": "Finally | 12 May 2026 ",
+        "videoType": "stream",
+        "date": "2026-05-12",
+        "url": "https://www.youtube.com/watch?v=RA5jmPfRk8k&t=2402s"
+      },
+      {
+        "videoId": "RA5jmPfRk8k",
+        "timestampSeconds": 4775,
+        "videoTitle": "Finally | 12 May 2026 ",
+        "videoType": "stream",
+        "date": "2026-05-12",
+        "url": "https://www.youtube.com/watch?v=RA5jmPfRk8k&t=4775s"
+      },
+      {
+        "videoId": "RA5jmPfRk8k",
+        "timestampSeconds": 4796,
+        "videoTitle": "Finally | 12 May 2026 ",
+        "videoType": "stream",
+        "date": "2026-05-12",
+        "url": "https://www.youtube.com/watch?v=RA5jmPfRk8k&t=4796s"
+      },
+      {
+        "videoId": "RA5jmPfRk8k",
+        "timestampSeconds": 4816,
+        "videoTitle": "Finally | 12 May 2026 ",
+        "videoType": "stream",
+        "date": "2026-05-12",
+        "url": "https://www.youtube.com/watch?v=RA5jmPfRk8k&t=4816s"
+      },
+      {
+        "videoId": "RA5jmPfRk8k",
+        "timestampSeconds": 4836,
+        "videoTitle": "Finally | 12 May 2026 ",
+        "videoType": "stream",
+        "date": "2026-05-12",
+        "url": "https://www.youtube.com/watch?v=RA5jmPfRk8k&t=4836s"
+      },
+      {
+        "videoId": "RA5jmPfRk8k",
+        "timestampSeconds": 4859,
+        "videoTitle": "Finally | 12 May 2026 ",
+        "videoType": "stream",
+        "date": "2026-05-12",
+        "url": "https://www.youtube.com/watch?v=RA5jmPfRk8k&t=4859s"
+      },
+      {
+        "videoId": "RA5jmPfRk8k",
+        "timestampSeconds": 4911,
+        "videoTitle": "Finally | 12 May 2026 ",
+        "videoType": "stream",
+        "date": "2026-05-12",
+        "url": "https://www.youtube.com/watch?v=RA5jmPfRk8k&t=4911s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "Not taken: no buying power, even for half size. 'Core VI' and 'gold beef' in the captions.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-05-12-UNKNOWN-long",
+    "ticker": "UNKNOWN",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": null,
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-05-12",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": null,
+    "thesis": "A long that stopped out on 12 May.",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "RA5jmPfRk8k",
+        "timestampSeconds": 1677,
+        "videoTitle": "Finally | 12 May 2026 ",
+        "videoType": "stream",
+        "date": "2026-05-12",
+        "url": "https://www.youtube.com/watch?v=RA5jmPfRk8k&t=1677s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "Ticker unclear: 'EMP' in the captions, also mentioned on 11 May as a position he hoped would work.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-05-NVTS-long",
+    "ticker": "NVTS",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": null,
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Breakout",
+    "thesis": "Holding through the 12 May pullback: an orderly pullback still above the prior swing high, only the second day after the breakout, with enough upside to sit through it unless the stop hits.",
+    "outcome": "open",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "RA5jmPfRk8k",
+        "timestampSeconds": 3855,
+        "videoTitle": "Finally | 12 May 2026 ",
+        "videoType": "stream",
+        "date": "2026-05-12",
+        "url": "https://www.youtube.com/watch?v=RA5jmPfRk8k&t=3855s"
+      },
+      {
+        "videoId": "RA5jmPfRk8k",
+        "timestampSeconds": 3883,
+        "videoTitle": "Finally | 12 May 2026 ",
+        "videoType": "stream",
+        "date": "2026-05-12",
+        "url": "https://www.youtube.com/watch?v=RA5jmPfRk8k&t=3883s"
+      },
+      {
+        "videoId": "RA5jmPfRk8k",
+        "timestampSeconds": 3906,
+        "videoTitle": "Finally | 12 May 2026 ",
+        "videoType": "stream",
+        "date": "2026-05-12",
+        "url": "https://www.youtube.com/watch?v=RA5jmPfRk8k&t=3906s"
+      },
+      {
+        "videoId": "RA5jmPfRk8k",
+        "timestampSeconds": 3927,
+        "videoTitle": "Finally | 12 May 2026 ",
+        "videoType": "stream",
+        "date": "2026-05-12",
+        "url": "https://www.youtube.com/watch?v=RA5jmPfRk8k&t=3927s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "'neis' in the captions. Entry day not stated; the breakout was around 11 May.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-05-18-ARM-long",
+    "ticker": "ARM",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-05-18",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-05-19",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Panic sold on a 15-minute reversal with the market weak"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Pullback to the 21 EMA",
+    "thesis": "Bought the Monday dip into the 21 EMA, which he calls a perfect entry.",
+    "outcome": "unknown",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "603RKPXwd3Y",
+        "timestampSeconds": 290,
+        "videoTitle": "Aggressive exposure | 20 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-20",
+        "url": "https://www.youtube.com/watch?v=603RKPXwd3Y&t=290s"
+      },
+      {
+        "videoId": "603RKPXwd3Y",
+        "timestampSeconds": 314,
+        "videoTitle": "Aggressive exposure | 20 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-20",
+        "url": "https://www.youtube.com/watch?v=603RKPXwd3Y&t=314s"
+      },
+      {
+        "videoId": "603RKPXwd3Y",
+        "timestampSeconds": 690,
+        "videoTitle": "Aggressive exposure | 20 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-20",
+        "url": "https://www.youtube.com/watch?v=603RKPXwd3Y&t=690s"
+      },
+      {
+        "videoId": "603RKPXwd3Y",
+        "timestampSeconds": 4391,
+        "videoTitle": "Aggressive exposure | 20 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-20",
+        "url": "https://www.youtube.com/watch?v=603RKPXwd3Y&t=4391s"
+      },
+      {
+        "videoId": "603RKPXwd3Y",
+        "timestampSeconds": 4412,
+        "videoTitle": "Aggressive exposure | 20 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-20",
+        "url": "https://www.youtube.com/watch?v=603RKPXwd3Y&t=4412s"
+      },
+      {
+        "videoId": "603RKPXwd3Y",
+        "timestampSeconds": 4436,
+        "videoTitle": "Aggressive exposure | 20 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-20",
+        "url": "https://www.youtube.com/watch?v=603RKPXwd3Y&t=4436s"
+      }
+    ],
+    "confidence": "stated",
+    "notes": "Panic sold on 19 May on a 15-minute reversal as IWM fell below its 21 EMA. On 20 May ARM looked wonderful and he regretted it. Result not stated.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-05-19-FLY-long-2",
+    "ticker": "FLY",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-05-19",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-05-19",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Sold with everything else on 19 May"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": null,
+    "thesis": "Bought FLY again on 19 May.",
+    "outcome": "unknown",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "603RKPXwd3Y",
+        "timestampSeconds": 314,
+        "videoTitle": "Aggressive exposure | 20 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-20",
+        "url": "https://www.youtube.com/watch?v=603RKPXwd3Y&t=314s"
+      },
+      {
+        "videoId": "603RKPXwd3Y",
+        "timestampSeconds": 335,
+        "videoTitle": "Aggressive exposure | 20 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-20",
+        "url": "https://www.youtube.com/watch?v=603RKPXwd3Y&t=335s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "Sold all of it the same day in the panic selling. Result not stated.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-05-20-COIN-long",
+    "ticker": "COIN",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-05-20",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": null,
+    "thesis": "A COIN long on 20 May; if it worked he'd consider CRCL the next day.",
+    "outcome": "open",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "603RKPXwd3Y",
+        "timestampSeconds": 3773,
+        "videoTitle": "Aggressive exposure | 20 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-20",
+        "url": "https://www.youtube.com/watch?v=603RKPXwd3Y&t=3773s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "Read from 'if coin works today, then maybe tomorrow takes circle as well'. Entry inferred.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-05-20-ENPH-long-2",
+    "ticker": "ENPH",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-05-20",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Daily breakout",
+    "thesis": "ENPH broke out on 20 May; he says he also got this breakout.",
+    "outcome": "open",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "603RKPXwd3Y",
+        "timestampSeconds": 8141,
+        "videoTitle": "Aggressive exposure | 20 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-20",
+        "url": "https://www.youtube.com/watch?v=603RKPXwd3Y&t=8141s"
+      },
+      {
+        "videoId": "603RKPXwd3Y",
+        "timestampSeconds": 8162,
+        "videoTitle": "Aggressive exposure | 20 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-20",
+        "url": "https://www.youtube.com/watch?v=603RKPXwd3Y&t=8162s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "Read from 'The ENPH is actually a breakout today... I already get this also breakout'. Entry inferred.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-05-20-IONQ-long-2",
+    "ticker": "IONQ",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-05-20",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": null,
+    "thesis": "Bought IONQ on 20 May as the strongest quantum name.",
+    "outcome": "open",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "-5l8H8TBF5s",
+        "timestampSeconds": 4131,
+        "videoTitle": "Kristjan influence | 21 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-21",
+        "url": "https://www.youtube.com/watch?v=-5l8H8TBF5s&t=4131s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "'INQ' in the captions; mentioned only as already bought the day before.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-05-20-IREN-long",
+    "ticker": "IREN",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-05-20",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Weekly pullback to the 9 and 21 EMA, holding the daily 50 EMA",
+    "thesis": "IREN's weekly pulled back into the 9 and 21 EMA and the breakout candle's low, shaking people out. With the indices fading, its relative strength made this a buy; it could be day one of a trend.",
+    "outcome": "open",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "603RKPXwd3Y",
+        "timestampSeconds": 2770,
+        "videoTitle": "Aggressive exposure | 20 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-20",
+        "url": "https://www.youtube.com/watch?v=603RKPXwd3Y&t=2770s"
+      },
+      {
+        "videoId": "603RKPXwd3Y",
+        "timestampSeconds": 2792,
+        "videoTitle": "Aggressive exposure | 20 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-20",
+        "url": "https://www.youtube.com/watch?v=603RKPXwd3Y&t=2792s"
+      },
+      {
+        "videoId": "603RKPXwd3Y",
+        "timestampSeconds": 2814,
+        "videoTitle": "Aggressive exposure | 20 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-20",
+        "url": "https://www.youtube.com/watch?v=603RKPXwd3Y&t=2814s"
+      },
+      {
+        "videoId": "603RKPXwd3Y",
+        "timestampSeconds": 2834,
+        "videoTitle": "Aggressive exposure | 20 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-20",
+        "url": "https://www.youtube.com/watch?v=603RKPXwd3Y&t=2834s"
+      },
+      {
+        "videoId": "603RKPXwd3Y",
+        "timestampSeconds": 2859,
+        "videoTitle": "Aggressive exposure | 20 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-20",
+        "url": "https://www.youtube.com/watch?v=603RKPXwd3Y&t=2859s"
+      },
+      {
+        "videoId": "603RKPXwd3Y",
+        "timestampSeconds": 2893,
+        "videoTitle": "Aggressive exposure | 20 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-20",
+        "url": "https://www.youtube.com/watch?v=603RKPXwd3Y&t=2893s"
+      },
+      {
+        "videoId": "603RKPXwd3Y",
+        "timestampSeconds": 3135,
+        "videoTitle": "Aggressive exposure | 20 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-20",
+        "url": "https://www.youtube.com/watch?v=603RKPXwd3Y&t=3135s"
+      },
+      {
+        "videoId": "603RKPXwd3Y",
+        "timestampSeconds": 3162,
+        "videoTitle": "Aggressive exposure | 20 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-20",
+        "url": "https://www.youtube.com/watch?v=603RKPXwd3Y&t=3162s"
+      },
+      {
+        "videoId": "603RKPXwd3Y",
+        "timestampSeconds": 7972,
+        "videoTitle": "Aggressive exposure | 20 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-20",
+        "url": "https://www.youtube.com/watch?v=603RKPXwd3Y&t=7972s"
+      }
+    ],
+    "confidence": "stated",
+    "notes": "'Iron' in the captions.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-05-20-MU-long",
+    "ticker": "MU",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-05-20",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-05-20",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "5-minute breakout after a gap up and pullback to the daily 9 EMA",
+    "thesis": "Micron is one of the leaders; he wanted a small intraday pullback in MU or SNDK.",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "603RKPXwd3Y",
+        "timestampSeconds": 477,
+        "videoTitle": "Aggressive exposure | 20 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-20",
+        "url": "https://www.youtube.com/watch?v=603RKPXwd3Y&t=477s"
+      },
+      {
+        "videoId": "603RKPXwd3Y",
+        "timestampSeconds": 628,
+        "videoTitle": "Aggressive exposure | 20 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-20",
+        "url": "https://www.youtube.com/watch?v=603RKPXwd3Y&t=628s"
+      },
+      {
+        "videoId": "603RKPXwd3Y",
+        "timestampSeconds": 1931,
+        "videoTitle": "Aggressive exposure | 20 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-20",
+        "url": "https://www.youtube.com/watch?v=603RKPXwd3Y&t=1931s"
+      },
+      {
+        "videoId": "603RKPXwd3Y",
+        "timestampSeconds": 8162,
+        "videoTitle": "Aggressive exposure | 20 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-20",
+        "url": "https://www.youtube.com/watch?v=603RKPXwd3Y&t=8162s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "It hit his stop and then found support.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-05-20-SNDK-long",
+    "ticker": "SNDK",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-05-20",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "5-minute breakout after a gap up and pullback to the daily 9 EMA",
+    "thesis": "Bought with the memory names once they reached and broke out from the 60-minute 9 EMA.",
+    "outcome": "open",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "603RKPXwd3Y",
+        "timestampSeconds": 3233,
+        "videoTitle": "Aggressive exposure | 20 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-20",
+        "url": "https://www.youtube.com/watch?v=603RKPXwd3Y&t=3233s"
+      },
+      {
+        "videoId": "603RKPXwd3Y",
+        "timestampSeconds": 3258,
+        "videoTitle": "Aggressive exposure | 20 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-20",
+        "url": "https://www.youtube.com/watch?v=603RKPXwd3Y&t=3258s"
+      },
+      {
+        "videoId": "603RKPXwd3Y",
+        "timestampSeconds": 8162,
+        "videoTitle": "Aggressive exposure | 20 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-20",
+        "url": "https://www.youtube.com/watch?v=603RKPXwd3Y&t=8162s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "Entry inferred from 'I actually bought it on the 5-minute breakouts' about SNDK and MU.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-05-20-UNKNOWN-long",
+    "ticker": "UNKNOWN",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-05-20",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-05-20",
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": null,
+    "thesis": "An early long that stopped out as SPY stayed below the 9 EMA.",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "603RKPXwd3Y",
+        "timestampSeconds": 1753,
+        "videoTitle": "Aggressive exposure | 20 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-20",
+        "url": "https://www.youtube.com/watch?v=603RKPXwd3Y&t=1753s"
+      },
+      {
+        "videoId": "603RKPXwd3Y",
+        "timestampSeconds": 1799,
+        "videoTitle": "Aggressive exposure | 20 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-20",
+        "url": "https://www.youtube.com/watch?v=603RKPXwd3Y&t=1799s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "Ticker not named. One of three stops before his eight new entries that day.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-05-ENPH-long",
+    "ticker": "ENPH",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": null,
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": null,
+        "price": null,
+        "sizeFraction": 1,
+        "reason": "Stopped out the day after entry"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Inside day breakout",
+    "thesis": "Solar was a sector he was watching. He bought an inside-day breakout; the next day it stopped him out, then found support intraday, closed strong and lifted off.",
+    "outcome": "loss",
+    "outcomeStated": true,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "603RKPXwd3Y",
+        "timestampSeconds": 874,
+        "videoTitle": "Aggressive exposure | 20 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-20",
+        "url": "https://www.youtube.com/watch?v=603RKPXwd3Y&t=874s"
+      },
+      {
+        "videoId": "603RKPXwd3Y",
+        "timestampSeconds": 897,
+        "videoTitle": "Aggressive exposure | 20 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-20",
+        "url": "https://www.youtube.com/watch?v=603RKPXwd3Y&t=897s"
+      },
+      {
+        "videoId": "603RKPXwd3Y",
+        "timestampSeconds": 917,
+        "videoTitle": "Aggressive exposure | 20 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-20",
+        "url": "https://www.youtube.com/watch?v=603RKPXwd3Y&t=917s"
+      }
+    ],
+    "confidence": "inferred",
+    "notes": "He uses it as his own example of why he prefers pullbacks to breakouts. 'I D M P H' in the captions. Dates not stated; before 20 May.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-05-21-QBTS-long",
+    "ticker": "QBTS",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": "2026-05-21",
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-05-22",
+        "price": null,
+        "sizeFraction": 0.15,
+        "reason": "Sold 15% into strength"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": "Opening range buy on a gap down in the indices",
+    "thesis": "The indices gapped down into rising EMAs while many stocks gapped up, which he thought raised the odds for opening range breakouts. QBTS was the strongest quantum name after IONQ, especially on the weekly. He sent a market order in the first minute.",
+    "outcome": "open",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "-5l8H8TBF5s",
+        "timestampSeconds": 427,
+        "videoTitle": "Kristjan influence | 21 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-21",
+        "url": "https://www.youtube.com/watch?v=-5l8H8TBF5s&t=427s"
+      },
+      {
+        "videoId": "-5l8H8TBF5s",
+        "timestampSeconds": 440,
+        "videoTitle": "Kristjan influence | 21 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-21",
+        "url": "https://www.youtube.com/watch?v=-5l8H8TBF5s&t=440s"
+      },
+      {
+        "videoId": "-5l8H8TBF5s",
+        "timestampSeconds": 826,
+        "videoTitle": "Kristjan influence | 21 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-21",
+        "url": "https://www.youtube.com/watch?v=-5l8H8TBF5s&t=826s"
+      },
+      {
+        "videoId": "-5l8H8TBF5s",
+        "timestampSeconds": 848,
+        "videoTitle": "Kristjan influence | 21 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-21",
+        "url": "https://www.youtube.com/watch?v=-5l8H8TBF5s&t=848s"
+      },
+      {
+        "videoId": "-5l8H8TBF5s",
+        "timestampSeconds": 894,
+        "videoTitle": "Kristjan influence | 21 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-21",
+        "url": "https://www.youtube.com/watch?v=-5l8H8TBF5s&t=894s"
+      },
+      {
+        "videoId": "-5l8H8TBF5s",
+        "timestampSeconds": 4131,
+        "videoTitle": "Kristjan influence | 21 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-21",
+        "url": "https://www.youtube.com/watch?v=-5l8H8TBF5s&t=4131s"
+      },
+      {
+        "videoId": "-5l8H8TBF5s",
+        "timestampSeconds": 4152,
+        "videoTitle": "Kristjan influence | 21 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-21",
+        "url": "https://www.youtube.com/watch?v=-5l8H8TBF5s&t=4152s"
+      },
+      {
+        "videoId": "tbiHNd4CNRk",
+        "timestampSeconds": 550,
+        "videoTitle": "Be open-minded and curious | 22 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-22",
+        "url": "https://www.youtube.com/watch?v=tbiHNd4CNRk&t=550s"
+      },
+      {
+        "videoId": "tbiHNd4CNRk",
+        "timestampSeconds": 610,
+        "videoTitle": "Be open-minded and curious | 22 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-22",
+        "url": "https://www.youtube.com/watch?v=tbiHNd4CNRk&t=610s"
+      },
+      {
+        "videoId": "tbiHNd4CNRk",
+        "timestampSeconds": 796,
+        "videoTitle": "Be open-minded and curious | 22 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-22",
+        "url": "https://www.youtube.com/watch?v=tbiHNd4CNRk&t=796s"
+      }
+    ],
+    "confidence": "stated",
+    "notes": "IBKR was slow to fill and he got about 4% slippage. Stop at the low, sized so the risk was 1% of equity, higher than his usual 0.3%. 22 May: sold 15% into strength, as the lesson from giving back profits in the mid-May pullback. Trailing the rest.",
+    "priceCheck": null
+  },
+  {
+    "id": "2026-05-GFS-long",
+    "ticker": "GFS",
+    "market": "US",
+    "direction": "long",
+    "status": "taken",
+    "trader": "Martin Luk",
+    "entryDate": null,
+    "entryPrice": null,
+    "stopPrice": null,
+    "triggerLevel": null,
+    "exits": [
+      {
+        "date": "2026-05-22",
+        "price": null,
+        "sizeFraction": 0.15,
+        "reason": "Sold 15% into strength"
+      }
+    ],
+    "positionSize": null,
+    "riskPercent": null,
+    "setup": null,
+    "thesis": "A GFS long held into the late-May rally.",
+    "outcome": "open",
+    "outcomeStated": false,
+    "rMultiple": null,
+    "pnlStated": null,
+    "sources": [
+      {
+        "videoId": "tbiHNd4CNRk",
+        "timestampSeconds": 979,
+        "videoTitle": "Be open-minded and curious | 22 May 2026",
+        "videoType": "stream",
+        "date": "2026-05-22",
+        "url": "https://www.youtube.com/watch?v=tbiHNd4CNRk&t=979s"
+      }
+    ],
+    "confidence": "partial",
+    "notes": "The entry isn't described in the captioned streams; probably one of the 20 May entries. He planned to trail the rest or sell more if it got further extended. The same morning he sold 15% of another position ('kill' in the captions), not logged because the ticker is unclear.",
     "priceCheck": null
   }
 ]
