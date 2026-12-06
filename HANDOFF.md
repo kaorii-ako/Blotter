@@ -4,7 +4,7 @@ Unofficial archive of every trade Martin Luk takes, plans or reviews on YouTube 
 
 ## Current phase
 
-Phase 1, collecting sources. Blocked on YouTube's bot check until a cookies file is supplied.
+Phase 1, collecting sources. Blocked: with cookies the bot check passes, but YouTube's subtitle endpoint (api/timedtext) answers this cloud IP with HTTP 429, and the watch page gets redirected to www.google.com (likely Google's IP block page).
 
 ## Decisions (Phase 0)
 
@@ -23,7 +23,8 @@ Phase 1, collecting sources. Blocked on YouTube's bot check until a cookies file
 
 ## Open questions
 
-- YouTube asks cloud IPs to sign in. Waiting for a cookies.txt (stored at .secrets/cookies.txt, gitignored).
+- Cookies are at .secrets/cookies.txt (gitignored, this container only).
+- Subtitle downloads get 429 from the cloud IP. Options: run scripts/update.py on a home connection, or retry here later.
 
 ## Rerun the pipeline
 

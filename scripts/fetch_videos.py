@@ -78,7 +78,7 @@ def fetch_one(video, cookies):
     tmp.mkdir(parents=True, exist_ok=True)
     VTT_DIR.mkdir(parents=True, exist_ok=True)
     cmd = ytdlp_base(cookies) + [
-        "--skip-download", "--write-subs", "--write-auto-subs",
+        "--skip-download", "--ignore-no-formats-error", "--write-subs", "--write-auto-subs",
         "--sub-langs", "en", "--sub-format", "vtt",
         "--write-info-json", "--no-write-playlist-metafiles",
         "-o", f"subtitle:{VTT_DIR}/%(id)s.%(ext)s",
