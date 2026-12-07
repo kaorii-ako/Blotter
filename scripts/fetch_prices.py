@@ -25,7 +25,7 @@ for t in trades:
 
 today = date.today()
 for tk, (lo, hi) in sorted(spans.items()):
-    start = date.fromisoformat(lo) - timedelta(days=90)
+    start = date.fromisoformat(lo) - timedelta(days=400)
     end = min(date.fromisoformat(hi) + timedelta(days=45), today)
     try:
         h = yf.Ticker(tk).history(start=start.isoformat(), end=end.isoformat(), auto_adjust=False)
@@ -36,7 +36,7 @@ for tk, (lo, hi) in sorted(spans.items()):
         print("empty", tk)
         continue
     bars = [
-        {"time": i.strftime("%Y-%m-%d"), "open": round(r.Open, 4), "high": round(r.High, 4), "low": round(r.Low, 4), "close": round(r.Close, 4)}
+        {"time": i.strftime("%Y-%m-%d"), "open": round(r.Open, 4), "high": round(r.High, 4), "low": round(r.Low, 4), "close": round(r.Close, 4), "volume": int(r.Volume)}
         for i, r in h.iterrows()
     ]
     (OUT / f"{tk}.json").write_text(json.dumps(bars, separators=(",", ":")))

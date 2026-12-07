@@ -39,7 +39,18 @@ export function fmtTs(sec: number): string {
   return `${h}:${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
 }
 
-export type Bar = { time: string; open: number; high: number; low: number; close: number };
+export type Bar = { time: string; open: number; high: number; low: number; close: number; volume: number };
+export type Point = { time: string; value: number };
+export function sma(bars: Bar[], n: number): Point[] {
+  const out: Point[] = [];
+  let sum = 0;
+  bars.forEach((b, i) => {
+    sum += b.close;
+    if (i >= n) sum -= bars[i - n].close;
+    if (i >= n - 1) out.push({ time: b.time, value: +(sum / n).toFixed(4) });
+  });
+  return out;
+}
 const priceFiles = import.meta.glob<Bar[]>("../../data/prices/*.json", { eager: true, import: "default" });
 export const prices: Record<string, Bar[]> = Object.fromEntries(
   Object.entries(priceFiles).map(([p, v]) => [p.split("/").pop()!.replace(".json", ""), v]),
