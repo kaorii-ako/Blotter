@@ -1,7 +1,7 @@
 ---
 import Base from "../../layouts/Base.astro";
 import PriceChart from "../../components/PriceChart.tsx";
-import { fmtTs, linkify, ordered, prices, sortDate, tradeDates, type Trade } from "../../lib/data";
+import { fmtTs, linkify, ordered, prices, sma, sortDate, tradeDates, type Trade } from "../../lib/data";
 import "../../styles/trade.css";
 
 export function getStaticPaths() {
@@ -13,7 +13,11 @@ const tk = t.ticker || "UNKNOWN";
 const all = prices[tk] ?? [];
 const ds = tradeDates(t).sort();
 const shift = (d: string, n: number) => { const x = new Date(d); x.setDate(x.getDate() + n); return x.toISOString().slice(0, 10); };
-const bars = ds.length ? all.filter((b) => b.time >= shift(ds[0], -75) && b.time <= shift(ds[ds.length - 1], 30)) : [];
+const from = ds.length ? shift(ds[0], -120) : "", to = ds.length ? shift(ds[ds.length - 1], 40) : "";
+const inWin = (x: { time: string }) => x.time >= from && x.time <= to;
+const bars = ds.length ? all.filter(inWin) : [];
+const ma50 = sma(all, 50).filter(inWin), ma200 = sma(all, 200).filter(inWin);
+const tvUrl = `https://www.tradingview.com/chart/?symbol=${encodeURIComponent(tk)}&interval=D`;
 const lo = Math.min(...bars.map((b) => b.low)), hi = Math.max(...bars.map((b) => b.high));
 const inRange = (p: number | null) => typeof p === "number" && p >= lo * 0.8 && p <= hi * 1.2;
 const levels = [["entry", t.entryPrice], ["stop", t.stopPrice], ["trigger", t.triggerLevel]]
@@ -56,9 +60,9 @@ const oc = !t.outcomeStated ? "faint" : t.outcome === "win" ? "win" : t.outcome 
       <div class="main">
         {bars.length > 0 ? (
           <figure>
-            <PriceChart client:visible bars={bars} marks={marks} levels={levels} side={t.direction} />
+            <PriceChart client:visible bars={bars} ma50={ma50} ma200={ma200} marks={marks} levels={levels} side={t.direction} />
             <figcaption class="mono faint">
-              Daily {tk}, Yahoo Finance. Arrow marks entry, circle marks exit, by date only.
+              Daily {tk}, Yahoo Finance, with 50 and 200 day averages. Arrow marks entry, circle marks exit, by date only. <a href={tvUrl} target="_blank" rel="noreferrer">Open {tk} on TradingView</a>.
               {offScale && " His stated prices don't fit this chart's scale (likely a split or a different listing), so they aren't drawn."}
             </figcaption>
           </figure>

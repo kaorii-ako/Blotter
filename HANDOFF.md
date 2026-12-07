@@ -59,7 +59,7 @@ npm run dev        # http://localhost:4321/Blotter/
 npm run build      # static output in dist/
 ```
 
-- Data comes straight from data/*.json at build time; prices from data/prices/<TICKER>.json (`scripts/fetch_prices.py`, daily bars from Yahoo, not split-adjusted to his quotes, so chart markers go by date only and his prices are drawn only when they fit the chart's range).
+- Data comes straight from data/*.json at build time; prices from data/prices/<TICKER>.json (`scripts/fetch_prices.py`, daily bars with volume from Yahoo, starting 400 days before his first date so the 200 day average is there, not split-adjusted to his quotes, so chart markers go by date only and his prices are drawn only when they fit the chart's range).
 - Log filters live in the URL (`q`, `v` for video id, `status`, `side`, `outcome`, `conf`, `sort`). The log URL and last opened trade are kept in sessionStorage so Esc on a trade page returns to the same filtered view.
 - TanStack Table is pinned to v8; v9 changed the API.
 - No R equity curve yet: he almost never states R multiples, so there is nothing to plot.
